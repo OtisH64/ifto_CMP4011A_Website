@@ -27,7 +27,7 @@ nav.active
 
 nav #navBar{
     position: relative;
-    width: 1000px;
+    width: 1100px;
     height: 100px;
     margin: 0 auto;
     background-color: white;
@@ -82,7 +82,7 @@ nav #navBar ul li a:hover {
 }
 
 
-@media only screen and (max-width: 995px){
+@media only screen and (max-width: 1100px){
     nav #navBar{
         width: 100%;
     }
@@ -129,13 +129,24 @@ main{
     position: relative;
 }
 
-main #homePageVideo{
-    width: auto;
+main #homePageVideoContainer{
     height: 105vh;
-    display: block;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden
 }
 
-main #videoTitleContainer{
+main #homePageVideoContainer #homePageVideo{
+    width: auto;
+    display: block;
+    flex-shrink: 0.6;
+    min-width: 100%;
+    min-height: 100%
+}
+
+main #homePageVideoContainer #videoTitleContainer{
     position: absolute;
     top: 0;
     left: 0;
@@ -148,7 +159,7 @@ main #videoTitleContainer{
     text-align: center;
 }
 
-main #videoTitleContainer #videoTitle{
+main #homePageVideoContainer #videoTitleContainer #videoTitle{
     font-family: "Inclusive Sans", sans-serif;
     font-optical-sizing: auto;
     font-style: bold;
@@ -157,7 +168,7 @@ main #videoTitleContainer #videoTitle{
     color: #FFFFFA;
 }
 
-main #videoTitleContainer #videoSubtitle{
+main #homePageVideoContainer #videoTitleContainer #videoSubtitle{
     font-family: "Inclusive Sans", sans-serif;
     font-optical-sizing: auto;
     font-style: italic;
@@ -166,7 +177,7 @@ main #videoTitleContainer #videoSubtitle{
     color: #FFFFFA;
 }
 
-main #videoTitleContainer #videoGoalsLink{
+main #homePageVideoContainer #videoTitleContainer #videoGoalsLink{
     /* Glassmorphism from W3Schools */
     /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
     background: rgba(255, 255, 255, 0.20);
