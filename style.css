@@ -211,6 +211,7 @@ main section section{
     width: 95%;
     margin: 0 auto;
     display: flex;
+    margin-bottom: 60px;
 }
 
 main section section #lowerBoxTemp1{
@@ -228,4 +229,82 @@ main section section #lowerBoxTemp2{
     border-radius: 16px;
     float: left;
     margin-left: auto;
+}
+
+#contactUsHomeSegment{
+    width: 100%;
+    height: auto;
+    background-color: #2978A0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contactUsHomeSegment h2{
+    margin-top: 30px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 370;
+    font-size: 50px;
+    color: #FFFFFA;
+}
+
+#contactUsHomeSegment form{
+    width: 60%;
+}
+
+#contactUsHomeSegment form .contactInputLabel{
+    display: block;
+    margin-top: 45px;
+    margin-bottom: 7px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 18px;
+    color: #FFFFFA;
+}
+
+#contactUsHomeSegment form .oneLineContact{
+    width: 100%;
+    background-color: transparent;
+    border: 1.5px solid #FFFFFA;
+    border-radius: 10px;
+    height: 35px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 15px;
+    color: #FFFFFA;
+}
+
+#contactUsHomeSegment form .messageBoxContact{
+    width: 100%;
+    max-width: 100%;
+    min-width: 100%;
+    min-height: 50px;
+    background-color: transparent;
+    border: 1.5px solid #FFFFFA;
+    border-radius: 10px;
+    height: 80px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 15px;
+    color: #FFFFFA;
+    padding: 5px;
+}
+
+#contactUsHomeSegment form .formSubmit{
+    display: block;
+    margin: 20px auto 0;
+    padding: 5px 30px 5px 30px;
+    background-color: #FFFFFA;
+    border: none;
+    border-radius: 16px;
+
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000000;
 }
