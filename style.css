@@ -597,28 +597,6 @@ footer #footerLinks section ul li a {
     font-size: 15px;
 }
 
-footer #footerLinks section ul ul {
-    margin-left: 8px;
-}
-
-footer #footerLinks section ul ul li {
-    list-style-type:disc;
-    color: #FFFFFA;
-    margin-left: 13px;
-    margin-top: 8px;
-    margin-bottom: 8px;
-}
-
-footer section ul ul li a {
-    font-family: "Inclusive Sans", sans-serif;
-    color: #FFFFFA;
-    text-decoration: none;
-    font-optical-sizing: auto;
-    font-style: normal;
-    font-weight: 350;
-    font-size: 15px;
-}
-
 footer img {
     margin-top: 110px;
     display: block;

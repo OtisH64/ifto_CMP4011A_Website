@@ -1,7 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
         <title>if.to - Home</title>
+        <meta name="author" content="Isaac Covill">
+        <meta name="author" content="Otis Headon">
+        <meta name="author" content="Filip Rodak">
+        <meta name="author" content="Tommy Williment">
+        <meta name="keywords" content="Sustainability, Climate, Activism">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="style.css">
         <script src="scripts/app.js" defer></script>
 
@@ -40,7 +46,7 @@
         <main>
             <div id="homePageVideoContainer">
                 <video id="homePageVideo" autoplay loop muted>
-                    <source src="resources/videos/ifto Header Video.mp4" type="video/mp4"/>
+                    <source src="resources/videos/iftoHeaderVideo.mp4" type="video/mp4">
                     Your browser does not support this video.
                 </video>
                 <div id="videoTitleContainer">
@@ -66,23 +72,23 @@
                 <h2>Contact Us</h2>
                 <form method="post">
                     <div>
-                        <label class="contactInputLabel" for="firstName">First Name</label>
-                        <input class="oneLineContact" type="text" name="firstName" required>
+                        <label class="contactInputLabel" for="firstNameContact">First Name</label>
+                        <input class="oneLineContact" id="firstNameContact" type="text" name="firstName" required>
                     </div>
 
                     <div>
-                        <label class="contactInputLabel" for="lastName">Last Name</label>
-                        <input class="oneLineContact" type="text" name="lastName" required>
+                        <label class="contactInputLabel" for="lastNameContact">Last Name</label>
+                        <input class="oneLineContact" id="lastNameContact" type="text" name="lastName" required>
                     </div>
 
                     <div>
-                        <label class="contactInputLabel" for="email">Email Address</label>
-                        <input class="oneLineContact" type="email" name="email" required>
+                        <label class="contactInputLabel" for="emailContact">Email Address</label>
+                        <input class="oneLineContact" id="emailContact" type="email" name="email" required>
                     </div>
 
                     <div>
-                        <label class="contactInputLabel" for="message">Your Message</label>
-                        <textarea class="messageBoxContact" name="message" required></textarea>
+                        <label class="contactInputLabel" for="messageBoxAreaContact">Your Message</label>
+                        <textarea class="messageBoxContact" id="messageBoxAreaContact" name="message" required></textarea>
                     </div>
 
                     <input class="contactSubmit" type="submit" value="Send">
@@ -99,23 +105,23 @@
 
                     <form method="post">
                         <div id="newsletterEmail">
-                            <label for="email">Email Address</label>
-                            <input type="email" name="email" required>
+                            <label for="emailNewsletter">Email Address</label>
+                            <input id="emailNewsletter" type="email" name="email" required>
                         </div>
                         <div id="newsletterName">
                             <div class="newsletterNameSegment">
-                                <label for="firstName">First Name</label>
-                                <input type="text" name="lastName" required>
+                                <label for="firstNameNewsletter">First Name</label>
+                                <input id=firstNameNewsletter type="text" name="lastName" required>
                             </div>
                             <div class="newsletterNameSegment">
-                                <label for="lastName">Last Name</label>
-                                <input type="text" name="lastName" required>
+                                <label for="lastNameNewsletter">Last Name</label>
+                                <input id="lastNameNewsletter" type="text" name="lastName" required>
                             </div>
                         </div>
                         
                         <input id="newsletterSubmit" type="submit" value="Sign Up">
                         <div id="tosAgreement">
-                            <input type="checkbox" name="tosAgreementCheck" required>
+                            <input type="checkbox" name="tosAgreement" id="tosAgreementCheck" required>
                             <label for="tosAgreementCheck">I agree to the <a>terms and services agreement</a></label>
                         </div>
                     </form>
@@ -140,12 +146,10 @@
                     <ul>
                         <li><a href="index.html">Home</a></li>
                         <li><a href="team.html">Our Team</a></li>
-                        <li><a href="goals.html">Goals</a></li>
-                        <ul>
-                            <li><a href="sustainableCities.html">Sustainable Cities</a></li>
-                            <li><a href="lifeBelowWater.html">Life Underwater</a></li>
-                            <li><a href="cleanEnergy.html">Clean Energy</a></li>
-                        </ul>
+                        <li><a href="goals.html">Goals</a></li>   
+                        <li><a href="sustainableCities.html">Sustainable Cities</a></li>
+                        <li><a href="lifeBelowWater.html">Life Underwater</a></li>
+                        <li><a href="cleanEnergy.html">Clean Energy</a></li>
                     </ul>
                 </section>
                 <section>
@@ -162,7 +166,7 @@
                     </ul>
                 </section>
             </div>
-            <img src="resources/images/ueaLogo.png">
+            <img src="resources/images/ueaLogo.png" alt="University Of East Anglia Logo">
             <div id="footerLine"></div>
             <p id="footerCopyright">© 2026 ifto.com</p>
         </footer>
