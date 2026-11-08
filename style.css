@@ -494,3 +494,117 @@ main #newsletterHomeSegment article#newsletterDetails form #tosAgreement label a
     text-decoration: underline;
     cursor: pointer;
 }
+
+
+
+
+
+footer{
+    background-color: #2978A0;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    /* padding: 30px 10px 0px 40px; */
+}
+
+#footerTitle{
+    display: inline;
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-style: bold;
+    font-weight: 700;
+    font-size: 70px;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+
+#footerLinks{
+    display: inline;
+    float: right;
+    margin-right: 5vw;
+    margin-top: 30px;
+    margin-left: 40px;
+}
+
+footer #footerLinks section {
+    display: inline-block;
+    margin-right: 10vw;
+    vertical-align: text-top;
+}
+
+footer #footerLinks section p{
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-style: bold;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+footer #footerLinks section ul li {
+    text-decoration: none;
+    list-style-type: none;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+footer #footerLinks section ul li a {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    text-decoration: none;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 350;
+    font-size: 15px;
+}
+
+footer #footerLinks section ul ul {
+    margin-left: 8px;
+}
+
+footer #footerLinks section ul ul li {
+    list-style-type:disc;
+    color: #FFFFFA;
+    margin-left: 13px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+footer section ul ul li a {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    text-decoration: none;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 350;
+    font-size: 15px;
+}
+
+footer img {
+    margin-top: 110px;
+    display: block;
+    margin-left: 40px;
+    margin-top: 120px;
+}
+
+footer #footerLine {
+    width: 95%;
+    margin: 0 auto;
+    height: 1.5px;
+    background-color: #FFFFFA;
+    margin-top: 20px;
+}
+
+footer #footerCopyright {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-style: bold;
+    font-weight: 600;
+    font-size: 12px;
+    margin-top: 5px;
+    margin-left: 37px;
+}
