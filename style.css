@@ -39,7 +39,6 @@ nav #navBar #navTitle {
     display: inline;
     font-family: "Inclusive Sans", sans-serif;
     font-optical-sizing: auto;
-    font-style: bold;
     font-weight: 700;
     font-size: 70px;
     margin-left: 13%;
@@ -162,7 +161,6 @@ main #homePageVideoContainer #videoTitleContainer{
 main #homePageVideoContainer #videoTitleContainer #videoTitle{
     font-family: "Inclusive Sans", sans-serif;
     font-optical-sizing: auto;
-    font-style: bold;
     font-weight: 700;
     font-size: 250px;
     color: #FFFFFA;
@@ -550,7 +548,6 @@ footer{
     font-family: "Inclusive Sans", sans-serif;
     color: #FFFFFA;
     font-optical-sizing: auto;
-    font-style: bold;
     font-weight: 700;
     font-size: 70px;
     margin-top: 40px;
@@ -575,7 +572,6 @@ footer #footerLinks section p{
     font-family: "Inclusive Sans", sans-serif;
     color: #FFFFFA;
     font-optical-sizing: auto;
-    font-style: bold;
     font-weight: 600;
     font-size: 15px;
 }
@@ -616,7 +612,6 @@ footer #footerCopyright {
     font-family: "Inclusive Sans", sans-serif;
     color: #FFFFFA;
     font-optical-sizing: auto;
-    font-style: bold;
     font-weight: 600;
     font-size: 12px;
     margin-top: 5px;
