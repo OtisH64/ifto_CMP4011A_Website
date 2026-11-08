@@ -46,7 +46,7 @@ nav #navBar #navTitle {
 
 nav #navBar ul {
     display: inline;
-    margin-right: 13%;
+    margin-right: 10%;
     float: right;
     margin-top: 40px;
 }
@@ -138,9 +138,9 @@ main #homePageVideoContainer{
 }
 
 main #homePageVideoContainer #homePageVideo{
-    width: auto;
+    width: max-content;
     display: block;
-    flex-shrink: 0.6;
+    flex-shrink: 0.1;
     min-width: 100%;
     min-height: 100%
 }
@@ -165,6 +165,7 @@ main #homePageVideoContainer #videoTitleContainer #videoTitle{
     font-size: 250px;
     color: #FFFFFA;
     margin-top: 40px;
+    text-shadow: 0 0 50px #00000079;
 }
 
 main #homePageVideoContainer #videoTitleContainer #videoSubtitle{
@@ -174,12 +175,13 @@ main #homePageVideoContainer #videoTitleContainer #videoSubtitle{
     font-weight: 700;
     font-size: 38px;
     color: #FFFFFA;
+    text-shadow: 0 0 50px #00000081;
 }
 
 main #homePageVideoContainer #videoTitleContainer #videoGoalsLink{
     /* Glassmorphism from W3Schools */
     /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
-    background: rgba(255, 255, 255, 0.20);
+    background: rgba(38, 54, 65, 0.356);
     backdrop-filter: blur(10px) saturate(180%);
     -webkit-backdrop-filter: blur(10px) saturate(180%);
     border: 1px solid rgba(255, 255, 255, 0.30);
@@ -194,6 +196,8 @@ main #homePageVideoContainer #videoTitleContainer #videoGoalsLink{
     color: #FFFFFA;
     margin-top: 70px;
     cursor: pointer;
+
+    box-shadow: 0 0 50px #00000069;
 }
 
 main section #introStatsBox{
