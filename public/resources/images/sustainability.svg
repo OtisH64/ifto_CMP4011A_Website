@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512"
+     role="img"
+     aria-labelledby="title">
+  <title id="title">Wind turbine, sun and solar panel</title>
+
+  <defs>
+    <clipPath id="panel-clip">
+      <path d="M294 305H476L427 419H239Z"/>
+    </clipPath>
+  </defs>
+
+  <g fill="none" stroke="#48B396" stroke-width="15" stroke-linecap="round">
+    <circle cx="342" cy="170" r="44" stroke-width="13"/>
+    <path d="M342 70V96M342 244V270M242 170H268M416 170H442"/>
+    <path d="M276 104L290 118M394 222L408 236M408 104L394 118M290 222L276 236"/>
+  </g>
+
+  <g fill="#FFFFFF" stroke="#1686A3" stroke-width="12" stroke-linejoin="round">
+    <path d="M142 195C128 168 126 140 132 111C136 91 143 70 149 57C155 70 163 91 167 111C173 141 169 169 155 195Z"/>
+    <path d="M143 199C114 195 88 204 64 221C45 234 26 252 14 269C31 270 54 269 77 264C107 258 131 244 149 220Z"/>
+    <path d="M154 199C183 195 209 204 233 221C252 234 271 252 283 269C266 270 243 269 220 264C190 258 166 244 148 220Z"/>
+  </g>
+
+  <path d="M143 199L133 445H157L151 199Z"
+        fill="#1686A3"/>
+
+  <circle cx="147" cy="200" r="18"
+          fill="#F7FAF8" stroke="#1686A3" stroke-width="10"/>
+
+  <path d="M294 305H476L427 419H239Z"
+        fill="#F7FAF8"/>
+
+  <g clip-path="url(#panel-clip)"
+     fill="none"
+     stroke="#1686A3"
+     stroke-width="10"
+     stroke-linecap="butt">
+    <path d="M270 359H454"/>
+    <path d="M338 298L285 426"/>
+    <path d="M388 298L335 426"/>
+    <path d="M437 298L384 426"/>
+  </g>
+
+  <path d="M294 305H476L427 419H239Z"
+        fill="none"
+        stroke="#1686A3"
+        stroke-width="12"
+        stroke-linejoin="round"/>
+
+  <!-- Panel stand -->
+  <path d="M352 420V457"
+        fill="none"
+        stroke="#1686A3"
+        stroke-width="14"/>
+  <path d="M319 464L326 454H369L376 464"
+        fill="none"
+        stroke="#1686A3"
+        stroke-width="12"
+        stroke-linejoin="round"/>
+
+
+  <path d="M27 475C94 451 139 437 198 440C264 443 301 471 362 473C420 475 457 465 497 451"
+        fill="none"
+        stroke="#48B396"
+        stroke-width="14"
+        stroke-linecap="round"/>
+</svg>

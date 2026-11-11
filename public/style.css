@@ -200,37 +200,114 @@ main #homePageVideoContainer #videoTitleContainer #videoGoalsLink{
     box-shadow: 0 0 50px #00000069;
 }
 
-main section #introStatsBox{
-    width: 95%;
-    height: 460px;
+main section #homeIntroBox{
+    width: 82%;
+    height: 400px;
     background-color: #FFFFFF;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.36);
     border-radius: 16px;
-    margin: 30px auto;
+    margin: 50px auto;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+main section #homeIntroBox #homeIntroBoxText{
+    float: left;
+    width: 60%;
+}
+
+main section #homeIntroBox #homeIntroBoxText h2{
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 60px;
+    color: #000000;
+    line-height: 60px;
+
+}
+
+main section #homeIntroBox #homeIntroBoxText p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-size: 25px;
+    color: #414040;
+    margin-top: 30px;
+}
+
+main section #homeIntroBox #homeIntroBoxImage{
+    height: 100%;
+    width: 40%;
+    float: left;
+}
+
+main section #homeIntroBox #homeIntroBoxImage figure{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section #homeIntroBox #homeIntroBoxImage figure img{
+    height: 100%;
+    width: auto;
 }
 
 main section section{
-    width: 95%;
+    width: 82%;
     margin: 0 auto;
     display: flex;
     margin-bottom: 60px;
 }
 
-main section section #lowerBoxTemp1{
-    width: 48%;
-    height: 460px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.36);
-    border-radius: 16px;
-    float: left;
-    margin-right: auto;
-}
-main section section #lowerBoxTemp2{
+main section section .homeBoxSmall{
     width: 49%;
-    height: 460px;
+    height: auto;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.36);
     border-radius: 16px;
     float: left;
     margin-left: auto;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+main section section .homeBoxSmall h2{
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 30px;
+    color: #000000;
+}
+
+main section section .homeBoxSmall figure{
+    width: 100%;
+    height: 230px;
+    margin-top: 10px;
+    border-radius: 15px;
+    background-color: #006DB6;
+}
+
+main section section .homeBoxSmall p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-size: 20px;
+    color: #414040;
+    margin-top: 20px;
+}
+
+main section section .homeBoxSmall button{
+    background-color: #043E5F;
+    padding: 10px 30px 10px 30px;
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 20px;
+    color: #FFFFFA;
+    margin-top: 30px;
+    border-radius: 15px;
+    border: 0;
 }
 
 #contactUsHomeSegment{
@@ -251,6 +328,102 @@ main section section #lowerBoxTemp2{
     font-size: 45px;
     color: #FFFFFA;
 }
+
+@media only screen and (max-width: 1330px){
+    main section #homeIntroBox #homeIntroBoxText h2{
+        font-size: 50px;
+    }
+    main section #homeIntroBox #homeIntroBoxText p{
+        font-size: 20px;
+    }
+}
+@media only screen and (max-width: 1130px){
+    main section #homeIntroBox{
+        height: 300px;
+    }
+    main section #homeIntroBox #homeIntroBoxText{
+        width: 75%;
+    }
+    main section #homeIntroBox #homeIntroBoxText h2{
+        width: 85%;
+    }
+    main section #homeIntroBox #homeIntroBoxText p{
+        width: 85%;
+    }
+    main section #homeIntroBox #homeIntroBoxImage{
+        height: 80%;
+        width: 20%;
+        margin-right: 20px;
+        float: left;
+    }
+}
+@media only screen and (max-width: 1060px){
+    main section #homeIntroBox #homeIntroBoxText h2{
+        font-size: 35px;
+        line-height: 40px;
+    }
+    main section #homeIntroBox #homeIntroBoxText p{
+        font-size: 20px;
+        margin-top: 20px;
+    }
+    main section section .homeBoxSmall figure{
+        height: 200px;
+    }
+}
+@media only screen and (max-width: 850px){
+    main section section .homeBoxSmall figure{
+        height: 150px;
+    }
+}
+@media only screen and (max-width: 803px){
+    main section #homeIntroBox #homeIntroBoxImage{
+        display: none;
+    }
+    main section #homeIntroBox #homeIntroBoxText{
+        width: 100%;
+    }
+    main section #homeIntroBox #homeIntroBoxText h2{
+        width: 100%;
+    }
+    main section #homeIntroBox #homeIntroBoxText p{
+        width: 100%;
+    }
+    main section #homeIntroBox{
+        height: 300px;
+    }
+}
+@media only screen and (max-width: 730px){
+    main section section{
+        display: block;
+    }
+    main section section .homeBoxSmall{
+        float: none;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    main section section .homeBoxSmall figure{
+        height: 200px;
+    }
+}
+
+
+/* main section section{
+    width: 82%;
+    margin: 0 auto;
+    display: flex;
+    margin-bottom: 60px;
+}
+
+main section section .homeBoxSmall{
+    width: 49%;
+    height: auto;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.36);
+    border-radius: 16px;
+    float: left;
+    margin-left: auto;
+    padding: 35px;
+    box-sizing: border-box;
+} */
 
 #contactUsHomeSegment form{
     width: 60%;
