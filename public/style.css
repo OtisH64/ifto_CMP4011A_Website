@@ -286,6 +286,19 @@ main section section .homeBoxSmall figure{
     margin-top: 10px;
     border-radius: 15px;
     background-color: #006DB6;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+main section section .homeBoxSmall figure #homeAboutUsSmallImage{
+    width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    min-width: 100%;
+    min-height: 100%;
 }
 
 main section section .homeBoxSmall p{
@@ -406,25 +419,6 @@ main section section .homeBoxSmall button{
     }
 }
 
-
-/* main section section{
-    width: 82%;
-    margin: 0 auto;
-    display: flex;
-    margin-bottom: 60px;
-}
-
-main section section .homeBoxSmall{
-    width: 49%;
-    height: auto;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.36);
-    border-radius: 16px;
-    float: left;
-    margin-left: auto;
-    padding: 35px;
-    box-sizing: border-box;
-} */
-
 #contactUsHomeSegment form{
     width: 60%;
 }
@@ -510,7 +504,7 @@ main #newsletterHomeSegment article#newsletterImage{
 main #newsletterHomeSegment article#newsletterImage figure{
     width: 100%;
     height: 100%;
-        display: flex;
+    display: flex;
     justify-content: center;
     align-items: center;
     overflow: hidden;
