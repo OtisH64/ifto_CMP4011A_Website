@@ -18,3 +18,19 @@ window.addEventListener("scroll", () => {
 
 
 
+// -- Specific Goal Page Dynamic Scroll --
+
+//trying to make the background image gradually fade on scroll
+let specificGoalContainer = document.querySelector(".specificGoalMainImageContainer");
+
+if(specificGoalContainer){
+    let specificGoalContainerOffset = window.innerHeight * 0.05;
+    let specificGoalScrollTop = window.pageYOffset;
+
+    window.addEventListener("scroll", () => {
+        if(specificGoalScrollTop > specificGoalContainerOffset)
+        {
+
+        }
+    });
+}

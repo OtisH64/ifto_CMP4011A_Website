@@ -7,6 +7,9 @@ body{
     background-color: white;
 }
 
+
+/* ----- Nav Bar ----- */
+
 nav{
     position: fixed;
     top: 0;
@@ -128,13 +131,106 @@ main{
     position: relative;
 }
 
+
+
+/* ----- Page Footer ----- */
+
+footer{
+    background-color: #2978A0;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    /* padding: 30px 10px 0px 40px; */
+}
+
+#footerTitle{
+    display: inline;
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 70px;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+
+#footerLinks{
+    display: inline;
+    float: right;
+    margin-right: 5vw;
+    margin-top: 30px;
+    margin-left: 40px;
+}
+
+footer #footerLinks section {
+    display: inline-block;
+    margin-right: 10vw;
+    vertical-align: text-top;
+}
+
+footer #footerLinks section p{
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+footer #footerLinks section ul li {
+    text-decoration: none;
+    list-style-type: none;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+footer #footerLinks section ul li a {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    text-decoration: none;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 350;
+    font-size: 15px;
+}
+
+footer figure img {
+    margin-top: 110px;
+    display: block;
+    margin-left: 40px;
+    margin-top: 120px;
+}
+
+footer #footerLine {
+    width: 95%;
+    margin: 0 auto;
+    height: 1.5px;
+    background-color: #FFFFFA;
+    margin-top: 20px;
+}
+
+footer #footerCopyright {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 12px;
+    margin-top: 5px;
+    margin-left: 37px;
+}
+
+
+
+/* ----- Home Page ----- */
+
 main #homePageVideoContainer{
     height: 105vh;
     width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-    overflow: hidden
+    overflow: hidden;
 }
 
 main #homePageVideoContainer #homePageVideo{
@@ -711,96 +807,7 @@ main #newsletterHomeSegment article#newsletterDetails form #tosAgreement label a
 
 
 
-footer{
-    background-color: #2978A0;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    padding-bottom: 20px;
-    padding-top: 20px;
-    /* padding: 30px 10px 0px 40px; */
-}
-
-#footerTitle{
-    display: inline;
-    font-family: "Inclusive Sans", sans-serif;
-    color: #FFFFFA;
-    font-optical-sizing: auto;
-    font-weight: 700;
-    font-size: 70px;
-    margin-top: 40px;
-    margin-left: 40px;
-}
-
-#footerLinks{
-    display: inline;
-    float: right;
-    margin-right: 5vw;
-    margin-top: 30px;
-    margin-left: 40px;
-}
-
-footer #footerLinks section {
-    display: inline-block;
-    margin-right: 10vw;
-    vertical-align: text-top;
-}
-
-footer #footerLinks section p{
-    font-family: "Inclusive Sans", sans-serif;
-    color: #FFFFFA;
-    font-optical-sizing: auto;
-    font-weight: 600;
-    font-size: 15px;
-}
-
-footer #footerLinks section ul li {
-    text-decoration: none;
-    list-style-type: none;
-    margin-top: 8px;
-    margin-bottom: 8px;
-}
-
-footer #footerLinks section ul li a {
-    font-family: "Inclusive Sans", sans-serif;
-    color: #FFFFFA;
-    text-decoration: none;
-    font-optical-sizing: auto;
-    font-style: normal;
-    font-weight: 350;
-    font-size: 15px;
-}
-
-footer figure img {
-    margin-top: 110px;
-    display: block;
-    margin-left: 40px;
-    margin-top: 120px;
-}
-
-footer #footerLine {
-    width: 95%;
-    margin: 0 auto;
-    height: 1.5px;
-    background-color: #FFFFFA;
-    margin-top: 20px;
-}
-
-footer #footerCopyright {
-    font-family: "Inclusive Sans", sans-serif;
-    color: #FFFFFA;
-    font-optical-sizing: auto;
-    font-weight: 600;
-    font-size: 12px;
-    margin-top: 5px;
-    margin-left: 37px;
-}
-
-
-
-
-
-/* Sitemap Page */
+/* ----- Sitemap ----- */
 
 #sitemapMain{
     margin-top: 140px;
@@ -834,4 +841,88 @@ footer #footerCopyright {
     font-optical-sizing: auto;
     font-weight: 400;
     font-size: 20px;
+}
+
+
+
+/* --- Specific Goal Page Classes ---*/
+
+main .specificGoalMainImageContainer{
+    height: 105vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+    z-index: 0;
+}
+
+/* main .specificGoalMainImageContainer.fixed{
+    position: fixed;
+    z-index: 0;
+    width: 400px;
+} */
+
+main .specificGoalMainImageContainer figure img{
+    width: max-content;
+    display: block;
+    flex-shrink: 0.1;
+    min-width: 100%;
+    min-height: 100%
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 105vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer h1{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 100px;
+    color: #FFFFFA;
+    margin-top: 40px;
+    text-shadow: 0 0 50px #00000079;
+    margin-bottom: 40px;
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer{
+    width: 50vw;
+    height: auto;
+    border: 0;
+    border-radius: 16px;
+    padding: 25px;
+    background: rgba(38, 54, 65, 0.356);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 20px;
+    color: #FFFFFA;
+}
+
+main .specificGoalPageContent{
+    z-index: 1;
+    height: 1000px;
+    width: 100%;
+    position: relative;
+    background-color: #FFFFFF;
 }
