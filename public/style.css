@@ -135,7 +135,17 @@ main{
 
 /* ----- Page Footer ----- */
 
-footer{
+/*
+
+made some new footer styles as the old ones were glitchy / didnt appear correctly
+any style that is commented out has been replaced by a new style
+please forgive me for using absolute positions for absolutely everything but it makes my life so much easier as im more familiar with that
+
+- filip
+
+*/
+
+/* footer{
     background-color: #2978A0;
     width: 100%;
     max-width: 100%;
@@ -143,7 +153,7 @@ footer{
     padding-bottom: 20px;
     padding-top: 20px;
     z-index: 2;
-    /* padding: 30px 10px 0px 40px; */
+    /* padding: 30px 10px 0px 40px;
 }
 
 #footerTitle{
@@ -156,18 +166,52 @@ footer{
     margin-top: 40px;
     margin-left: 40px;
 }
+*/
 
-#footerLinks{
+footer {
+    background-color: #2978A0;
+
+    width: 100%;
+    height: 30%;
+
+    margin-bottom: 0;
+    padding-bottom: 0;
+    position: absolute;
+}
+
+#footerTitle{
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 70px;
+
+    position: absolute;
+
+    top: 20px;
+    left: 20px;
+}
+
+/* #footerLinks{
     display: inline;
     float: right;
     margin-right: 5vw;
     margin-top: 30px;
     margin-left: 40px;
+} */
+
+#footerLinks{
+    display: absolute;
+    float: right;
+
+    margin-right: 20px;
+    margin-top: 20px;
+    width: calc(100% - 350px);
 }
 
 footer #footerLinks section {
     display: inline-block;
-    margin-right: 10vw;
+    margin-right: 2vw;
     vertical-align: text-top;
 }
 
@@ -196,7 +240,7 @@ footer #footerLinks section ul li a {
     font-size: 15px;
 }
 
-footer figure img {
+/* footer figure img {
     margin-top: 110px;
     display: block;
     margin-left: 40px;
@@ -219,9 +263,58 @@ footer #footerCopyright {
     font-size: 12px;
     margin-top: 5px;
     margin-left: 37px;
+}*/
+
+footer figure img {
+    position: absolute;
+
+    top: 45px;
+    left: 180px;
 }
 
+footer #footerLine {
+    width: 95%;
+    height: 1.5px;
+    background-color: #FFFFFA;
 
+    left: 2.5%;
+    right: 2.5%;
+    bottom: 50px;
+
+    position: absolute;
+}
+
+footer #footerCopyright {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 12px;
+
+    bottom: 20px;
+    left: 2.5%;
+
+    position: absolute;
+}
+
+@media only screen and (max-width: 955px) {
+    #footerLinks {
+        width: 90%;
+        
+        display: absolute;
+        margin-top: 110px;
+    }
+
+    footer {
+        height: 40%;
+    }
+}
+
+@media only screen and (max-width: 626px) {
+    footer {
+        height: 50%;
+    }
+}
 
 /* ----- Home Page ----- */
 
@@ -934,7 +1027,7 @@ main #container #titleContainer {
 
     margin-left: auto;
     margin-right: auto;
-    margin-top: 200px;
+    margin-top: 150px;
     
     /* Glassmorphism from W3Schools */
     /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
@@ -968,9 +1061,10 @@ main #container #goalButtonsContainer {
     width: 60vw;
     height: 60%;
     margin-top: 100px;
-    margin-bottom: 200px;
+    margin-bottom: 0;
     margin-left: auto;
     margin-right: auto;
+    padding: 0;
 
     display: flex;
     align-items: center;
@@ -978,7 +1072,7 @@ main #container #goalButtonsContainer {
 }
 
 main #container #goalButtonsContainer .goalButton {
-    height: 90%;
+    height: 80%;
     width: 30%;
     margin: auto;
 
@@ -1045,13 +1139,14 @@ main #container #goalButtonsContainer .goalButton h2 {
     line-height: 2;
 }
 
-main #bgContainer {
+#bgContainer {
     position: fixed;
 
     top: 0;
     margin: 0;
     width: 100%;
     height: 200%;
+    z-index: -1;
 
     animation: parallax linear both;
     animation-timeline: view();
@@ -1062,7 +1157,7 @@ main #bgContainer {
     to   { transform: translateY(-30%); }
 }
 
-main #bgContainer .goalsbg {
+#bgContainer .goalsbg {
     width: 100%;
     height: 100%;
     margin: 0;
@@ -1071,29 +1166,29 @@ main #bgContainer .goalsbg {
     position: absolute;
 }
 
-main #bgContainer #sustainableCitiesImage {
+#bgContainer #sustainableCitiesImage {
     opacity: 0;
     transition: 0.5s;
 }
 
-main:has(#sustainableCityButton:hover) #bgContainer #sustainableCitiesImage {
+:has(#sustainableCityButton:hover) #bgContainer #sustainableCitiesImage {
     opacity: 1;
 }
 
-main #bgContainer #lifeUnderwaterImage {
+#bgContainer #lifeUnderwaterImage {
     opacity: 0;
     transition: 0.5s;
 }
 
-main:has(#lifeUnderwaterButton:hover) #bgContainer #lifeUnderwaterImage {
+:has(#lifeUnderwaterButton:hover) #bgContainer #lifeUnderwaterImage {
     opacity: 1;
 }
 
-main #bgContainer #cleanEnergyImage {
+#bgContainer #cleanEnergyImage {
     opacity: 0;
     transition: 0.5s;
 }
 
-main:has(#cleanEnergyButton:hover) #bgContainer #cleanEnergyImage {
+:has(#cleanEnergyButton:hover) #bgContainer #cleanEnergyImage {
     opacity: 1;
 }
