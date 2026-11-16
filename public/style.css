@@ -135,14 +135,25 @@ main{
 
 /* ----- Page Footer ----- */
 
-footer{
+/*
+
+made some new footer styles as the old ones were glitchy / didnt appear correctly
+any style that is commented out has been replaced by a new style
+please forgive me for using absolute positions for absolutely everything but it makes my life so much easier as im more familiar with that
+
+- filip
+
+*/
+
+/* footer{
     background-color: #2978A0;
     width: 100%;
     max-width: 100%;
     height: auto;
     padding-bottom: 20px;
     padding-top: 20px;
-    /* padding: 30px 10px 0px 40px; */
+    z-index: 2;
+    /* padding: 30px 10px 0px 40px;
 }
 
 #footerTitle{
@@ -155,18 +166,52 @@ footer{
     margin-top: 40px;
     margin-left: 40px;
 }
+*/
 
-#footerLinks{
+footer {
+    background-color: #2978A0;
+
+    width: 100%;
+    height: 30%;
+
+    margin-bottom: 0;
+    padding-bottom: 0;
+    position: absolute;
+}
+
+#footerTitle{
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 70px;
+
+    position: absolute;
+
+    top: 20px;
+    left: 20px;
+}
+
+/* #footerLinks{
     display: inline;
     float: right;
     margin-right: 5vw;
     margin-top: 30px;
     margin-left: 40px;
+} */
+
+#footerLinks{
+    display: absolute;
+    float: right;
+
+    margin-right: 20px;
+    margin-top: 20px;
+    width: calc(100% - 350px);
 }
 
 footer #footerLinks section {
     display: inline-block;
-    margin-right: 10vw;
+    margin-right: 2vw;
     vertical-align: text-top;
 }
 
@@ -195,7 +240,7 @@ footer #footerLinks section ul li a {
     font-size: 15px;
 }
 
-footer figure img {
+/* footer figure img {
     margin-top: 110px;
     display: block;
     margin-left: 40px;
@@ -218,9 +263,58 @@ footer #footerCopyright {
     font-size: 12px;
     margin-top: 5px;
     margin-left: 37px;
+}*/
+
+footer figure img {
+    position: absolute;
+
+    top: 45px;
+    left: 180px;
 }
 
+footer #footerLine {
+    width: 95%;
+    height: 1.5px;
+    background-color: #FFFFFA;
 
+    left: 2.5%;
+    right: 2.5%;
+    bottom: 50px;
+
+    position: absolute;
+}
+
+footer #footerCopyright {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 12px;
+
+    bottom: 20px;
+    left: 2.5%;
+
+    position: absolute;
+}
+
+@media only screen and (max-width: 955px) {
+    #footerLinks {
+        width: 90%;
+        
+        display: absolute;
+        margin-top: 110px;
+    }
+
+    footer {
+        height: 40%;
+    }
+}
+
+@media only screen and (max-width: 626px) {
+    footer {
+        height: 50%;
+    }
+}
 
 /* ----- Home Page ----- */
 
@@ -844,7 +938,6 @@ main #newsletterHomeSegment article#newsletterDetails form #tosAgreement label a
 }
 
 
-
 /* --- Specific Goal Page Classes ---*/
 
 main .specificGoalMainImageContainer{
@@ -903,12 +996,6 @@ main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMai
     border: 0;
     border-radius: 16px;
     padding: 25px;
-    background: rgba(38, 54, 65, 0.356);
-    backdrop-filter: blur(10px) saturate(180%);
-    -webkit-backdrop-filter: blur(10px) saturate(180%);
-    border: 1px solid rgba(255, 255, 255, 0.30);
-    border-radius: 16px;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
 }
 
 main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer p{
@@ -925,4 +1012,183 @@ main .specificGoalPageContent{
     width: 100%;
     position: relative;
     background-color: #FFFFFF;
+}
+
+/* --- initial goals page --- */
+
+main #container {
+    width: 100vw;
+    height: 150vh;
+}
+
+main #container #titleContainer {
+    width: 50%;
+    height: 200px;
+
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 150px;
+    
+    /* Glassmorphism from W3Schools */
+    /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
+    background: rgba(38, 54, 65, 0.356);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+main #container #titleContainer #title {
+    margin-top: 20px;
+    text-align: center;
+
+    font-family: "Inclusive Sans", sans-serif;
+    font-size: 40px;
+    color: #FFFFFF;
+}
+
+main #container #titleContainer #description {
+    margin: 20px;
+    text-align: center;
+
+    font-family: "Inclusive Sans", sans-serif;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+main #container #goalButtonsContainer {
+    width: 60vw;
+    height: 60%;
+    margin-top: 100px;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main #container #goalButtonsContainer .goalButton {
+    height: 80%;
+    width: 30%;
+    margin: auto;
+
+    list-style: none;
+
+    transition: 0.3s;
+
+    position: relative;
+}
+
+main #container #goalButtonsContainer .goalButton:hover {
+    height: 95%;
+    width: 35%;
+    margin: auto;
+
+    list-style: none;
+}
+
+main #container #goalButtonsContainer .goalButton img {
+    height: 100%;
+    width: 100%;
+
+    object-fit: cover;
+    display: block;
+
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+    -webkit-filter: brightness(1);
+    transition: 0.3s;
+}
+
+main #container #goalButtonsContainer:hover .goalButton img {
+    -webkit-filter: brightness(0.5);
+}
+
+main #container #goalButtonsContainer .goalButton:hover img {
+    -webkit-filter: brightness(1);
+}
+
+main #container #goalButtonsContainer .goalButton h2 {
+    text-align: center;
+
+    font-family: "Inclusive Sans", sans-serif;
+    font-size: 30px;
+    color: #ffffff;
+
+    /* Glassmorphism from W3Schools */
+    /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
+    background: rgba(38, 54, 65, 0.356);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+    position: absolute;
+    top: 0px;
+    left: 20px;
+    right: 20px;
+    margin: 0;
+    margin-top: 20px;
+    line-height: 2;
+}
+
+#bgContainer {
+    position: fixed;
+
+    top: 0;
+    margin: 0;
+    width: 100%;
+    height: 200%;
+    z-index: -1;
+
+    animation: parallax linear both;
+    animation-timeline: view();
+}
+
+@keyframes parallax {
+    from { transform: translateY(0%); }
+    to   { transform: translateY(-30%); }
+}
+
+#bgContainer .goalsbg {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+
+    object-fit: cover;
+    position: absolute;
+}
+
+#bgContainer #sustainableCitiesImage {
+    opacity: 0;
+    transition: 0.5s;
+}
+
+:has(#sustainableCityButton:hover) #bgContainer #sustainableCitiesImage {
+    opacity: 1;
+}
+
+#bgContainer #lifeUnderwaterImage {
+    opacity: 0;
+    transition: 0.5s;
+}
+
+:has(#lifeUnderwaterButton:hover) #bgContainer #lifeUnderwaterImage {
+    opacity: 1;
+}
+
+#bgContainer #cleanEnergyImage {
+    opacity: 0;
+    transition: 0.5s;
+}
+
+:has(#cleanEnergyButton:hover) #bgContainer #cleanEnergyImage {
+    opacity: 1;
 }
