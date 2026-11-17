@@ -324,17 +324,23 @@ main section section .homeBoxSmall button{
 }
 
 #contactUsHomeSegment{
-    width: 100%;
+    width: 60%;
     height: auto;
-    margin-bottom: 100px;
+    margin-top: 100px;
+    margin-left:300px; 
+    margin-bottom: 50px;
     background-color: #2978A0;
     display: flex;
     flex-direction: column;
     align-items: center;
+    border:solid;
+    border-color:#fffefe;
+    border-width: 5px;
+    border-radius: 16px;
 }
 
 #contactUsHomeSegment h2{
-    margin-top: 30px;
+    
     font-family: "Poppins", sans-serif;
     font-optical-sizing: auto;
     font-weight: 370;
@@ -480,6 +486,43 @@ main section section .homeBoxSmall button{
     margin-bottom: 30px;
     cursor: pointer;
 }
+#FAQsegment{
+    width: 80%;
+    margin-left:160px;
+    background-color: #FFFFFF;
+    align-items: center;
+    height:auto;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    border: solid;
+    border-color: #000000;
+    border-radius: 16px;
+}
+#FAQsegment h2{
+    margin-top: 30px;
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 370;
+    font-size: 45px;
+    color: #000000;
+    text-align: center;
+}
+.FAQbutton{
+    display: block;
+    width:80%;
+    height:50px;
+    padding: 5px 20px 5px 20px;
+    margin: 10px auto 0;
+    background-color: #e2ebf0;
+    border-color:#FFFFFA;
+    font-family: "Poppins", sans-serif;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    color: #000000;
+}
+
 
 main #newsletterHomeSegment{
     width: 90%;
@@ -834,4 +877,79 @@ footer #footerCopyright {
     font-optical-sizing: auto;
     font-weight: 400;
     font-size: 20px;
+}
+/* --- Specific Goal Page Classes ---*/
+
+main .specificGoalMainImageContainer{
+    height: 105vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+    z-index: 0;
+}
+
+/* main .specificGoalMainImageContainer.fixed{
+    position: fixed;
+    z-index: 0;
+    width: 400px;
+} */
+
+main .specificGoalMainImageContainer figure img{
+    width: max-content;
+    display: block;
+    flex-shrink: 0.1;
+    min-width: 100%;
+    min-height: 100%
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 105vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer h1{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 100px;
+    color: #FFFFFA;
+    margin-top: 40px;
+    text-shadow: 0 0 50px #00000079;
+    margin-bottom: 40px;
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer{
+    width: 50vw;
+    height: auto;
+    border: 0;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 20px;
+    color: #FFFFFA;
+}
+
+main .specificGoalPageContent{
+    z-index: 1;
+    height: 1000px;
+    width: 100%;
+    position: relative;
+    background-color: #FFFFFF;
 }
