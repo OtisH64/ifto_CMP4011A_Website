@@ -35,6 +35,50 @@ if(specificGoalContainer){
     });
 }
 
-document.getElementById('hamburger').addEventListener('click', () => {
-	document.querySelector('nav #navBarFlyout').classList.add('shownav');
+
+// -- Flyout Hamburger Menu --
+
+const hamburgerMenu = document.getElementById('hamburger');
+const flyoutmenu = document.getElementById('navBarFlyout');
+let hamburgerOpen = false;
+hamburgerMenu.addEventListener('click', () => {
+    if(hamburgerOpen == false)
+    {
+        hamburgerMenu.style.transform = 'rotate(90deg)';
+        flyoutmenu.style.display = 'block';
+        hamburgerMenu.src = "resources/images/close.svg";
+        hamburgerOpen = true;
+
+        window.onresize = function(){
+            if (window.innerWidth > 630)
+            {
+                hamburgerMenu.style.transform = 'rotate(-180deg)';
+                flyoutmenu.style.display = 'none';
+                hamburgerMenu.src = "resources/images/hamburgerMenu.svg";
+                hamburgerOpen = false;
+            }
+        };
+    }
+    else
+    {
+        hamburgerMenu.style.transform = 'rotate(-180deg)';
+        flyoutmenu.style.display = 'none';
+        hamburgerMenu.src = "resources/images/hamburgerMenu.svg";
+        hamburgerOpen = false;
+    }
+});
+
+flyoutmenu.addEventListener('click', () => {
+    hamburgerMenu.style.transform = 'rotate(-180deg)';
+    flyoutmenu.style.display = 'none';
+    hamburgerMenu.src = "resources/images/hamburgerMenu.svg";
+    hamburgerOpen = false;
+});
+
+const flyoutNavLinks = document.getElementsByClassName("flyoutNavLink");
+flyoutmenu.addEventListener('click', () => {
+    hamburgerMenu.style.transform = 'rotate(-180deg)';
+    flyoutmenu.style.display = 'none';
+    hamburgerMenu.src = "resources/images/hamburgerMenu.svg";
+    hamburgerOpen = false;
 });
