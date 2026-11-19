@@ -1,0 +1,35 @@
+/* ----- Sitemap ----- */
+
+#sitemapMain{
+    margin-top: 140px;
+    margin-left: 13vw;
+    width: 800px;
+    overflow-x: hidden;
+}
+
+#sitemapMain h1{
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 40px;
+    color: #000000;
+    font-style: normal;
+}
+
+#sitemapMain ul{
+    list-style: none;
+}
+
+#sitemapMain ul li{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+#sitemapMain ul li a{
+    color: #006DB6;
+    text-decoration: underline;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 20px;
+}

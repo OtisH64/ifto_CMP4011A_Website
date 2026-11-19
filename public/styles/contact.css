@@ -1,0 +1,122 @@
+#contactUsHomeSegment{
+    width: 60%;
+    height: auto;
+    margin-top: 100px;
+    margin-left:300px; 
+    margin-bottom: 50px;
+    background-color: #2978A0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border:solid;
+    border-color:#fffefe;
+    border-width: 5px;
+    border-radius: 16px;
+}
+
+#contactUsHomeSegment h2{
+    
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 370;
+    font-size: 45px;
+    color: #FFFFFA;
+}
+
+#contactUsHomeSegment form{
+    width: 60%;
+}
+
+#contactUsHomeSegment form .contactInputLabel{
+    display: block;
+    margin-top: 45px;
+    margin-bottom: 7px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 18px;
+    color: #FFFFFA;
+}
+
+#contactUsHomeSegment form .oneLineContact{
+    width: 100%;
+    background-color: transparent;
+    border: 1.5px solid #FFFFFA;
+    border-radius: 10px;
+    height: 35px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 15px;
+    color: #FFFFFA;
+}
+
+#contactUsHomeSegment form .messageBoxContact{
+    width: 100%;
+    max-width: 100%;
+    min-width: 100%;
+    max-height: 700px;
+    min-height: 50px;
+    background-color: transparent;
+    border: 1.5px solid #FFFFFA;
+    border-radius: 10px;
+    height: 80px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 15px;
+    color: #FFFFFA;
+    padding: 5px;
+}
+
+#contactUsHomeSegment form .contactSubmit{
+    display: block;
+    margin: 20px auto 0;
+    padding: 5px 30px 5px 30px;
+    background-color: #FFFFFA;
+    border: none;
+    border-radius: 16px;
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000000;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+#FAQsegment{
+    width: 80%;
+    margin-left:160px;
+    background-color: #FFFFFF;
+    align-items: center;
+    height:auto;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    border: solid;
+    border-color: #000000;
+    border-radius: 16px;
+}
+#FAQsegment h2{
+    margin-top: 30px;
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 370;
+    font-size: 45px;
+    color: #000000;
+    text-align: center;
+}
+.FAQbutton{
+    display: block;
+    width:80%;
+    height:50px;
+    padding: 5px 20px 5px 20px;
+    margin: 10px auto 0;
+    background-color: #e2ebf0;
+    border-color:#FFFFFA;
+    font-family: "Poppins", sans-serif;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    color: #000000;
+}
