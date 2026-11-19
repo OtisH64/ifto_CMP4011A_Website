@@ -1069,7 +1069,7 @@ main .specificGoalMainImageContainer .specificGoalMainContainer h1{
     font-family: "Inclusive Sans", sans-serif;
     font-optical-sizing: auto;
     font-weight: 700;
-    font-size: 100px;
+    font-size: clamp(48px, 8vw, 100px);
     color: #FFFFFA;
     margin-top: 40px;
     text-shadow: 0 0 50px #00000079;
@@ -1094,10 +1094,11 @@ main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMai
 
 main .specificGoalPageContent{
     z-index: 1;
-    height: 1000px;
+    height: auto;
     width: 100%;
     position: relative;
     background-color: #FFFFFF;
+    padding: 80px 0px 80px 0px;
 }
 
 /* --- initial goals page --- */
@@ -1273,4 +1274,330 @@ main #container #goalButtonsContainer .goalButton h2 {
 
 :has(#cleanEnergyButton:hover) #bgContainer #cleanEnergyImage {
     opacity: 1;
+}
+
+
+
+
+/* ----- Life Below Water Page ----- */
+
+main #lifeStatsSegment{
+    width: 82%;
+    margin: 0 auto;
+}
+
+main #lifeStatsSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+main #lifeStatsSegment #lifeStatsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+main #lifeStatsSegment #lifeStatsContainer .lifeStatCard{
+    width: 23%;
+    padding: 30px 10px 30px 10px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    border: 2px solid #2978A0;
+    border-radius: 16px;
+    text-align: center;
+}
+
+main #lifeStatsSegment #lifeStatsContainer .lifeStatCard h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 50px;
+    color: #043E5F;
+}
+
+main #lifeStatsSegment #lifeStatsContainer .lifeStatCard p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 18px;
+    color: #414040;
+    margin-top: 10px;
+}
+
+@media only screen and (max-width: 1060px){
+    main #lifeStatsSegment h2{
+        font-size: 35px;
+    }
+    main #lifeStatsSegment #lifeStatsContainer .lifeStatCard h3{
+        font-size: 40px;
+    }
+}
+
+@media only screen and (max-width: 803px){
+    main #lifeStatsSegment #lifeStatsContainer .lifeStatCard{
+        width: 48%;
+    }
+    main .specificGoalMainImageContainer .specificGoalMainContainer h1{
+        font-size: 70px;
+    }
+    main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer{
+        width: 85vw;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #lifeStatsSegment #lifeStatsContainer .lifeStatCard{
+        width: 100%;
+    }
+    main #lifeStatsSegment h2{
+        font-size: 28px;
+    }
+    main .specificGoalMainImageContainer .specificGoalMainContainer h1{
+        font-size: 50px;
+    }
+    main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer p{
+        font-size: 16px;
+    }
+}
+
+/* --- Threats Section --- */
+
+main #lifeThreatsSegment{
+    width: 82%;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+main #lifeThreatsSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+main #lifeThreatsSegment .lifeThreatRow{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+main #lifeThreatsSegment .lifeThreatRowReverse{
+    flex-direction: row-reverse;
+}
+
+main #lifeThreatsSegment .lifeThreatRow figure{
+    width: 48%;
+    height: 350px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+main #lifeThreatsSegment .lifeThreatRow figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+main #lifeThreatsSegment .lifeThreatRow .lifeThreatText{
+    width: 48%;
+}
+
+main #lifeThreatsSegment .lifeThreatRow .lifeThreatText h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: #000000;
+}
+
+main #lifeThreatsSegment .lifeThreatRow .lifeThreatText p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 20px;
+    color: #414040;
+    margin-top: 15px;
+}
+
+@media only screen and (max-width: 1060px){
+    main #lifeThreatsSegment h2{
+        font-size: 35px;
+    }
+    main #lifeThreatsSegment .lifeThreatRow figure{
+        height: 280px;
+    }
+    main #lifeThreatsSegment .lifeThreatRow .lifeThreatText h3{
+        font-size: 26px;
+    }
+    main #lifeThreatsSegment .lifeThreatRow .lifeThreatText p{
+        font-size: 18px;
+    }
+}
+
+@media only screen and (max-width: 803px){
+    main #lifeThreatsSegment .lifeThreatRow{
+        flex-direction: column;
+    }
+    main #lifeThreatsSegment .lifeThreatRow figure{
+        width: 100%;
+        height: 250px;
+    }
+    main #lifeThreatsSegment .lifeThreatRow .lifeThreatText{
+        width: 100%;
+        margin-top: 20px;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #lifeThreatsSegment h2{
+        font-size: 28px;
+    }
+}
+
+/* --- Targets Section --- */
+
+main #lifeTargetsSegment{
+    width: 82%;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+main #lifeTargetsSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard{
+    width: 48%;
+    padding: 20px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    border: 2px solid #2978A0;
+    border-radius: 16px;
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard summary{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: #043E5F;
+    cursor: pointer;
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 18px;
+    color: #414040;
+    margin-top: 15px;
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard[open]{
+    background-color: #e2ebf0;
+}
+
+@media only screen and (max-width: 1060px){
+    main #lifeTargetsSegment h2{
+        font-size: 35px;
+    }
+    main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard summary{
+        font-size: 20px;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #lifeTargetsSegment h2{
+        font-size: 28px;
+    }
+    main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard{
+        width: 100%;
+    }
+}
+
+/* --- Progress Timeline Section --- */
+
+main #lifeProgressSegment{
+    width: 82%;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+main #lifeProgressSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+main #lifeProgressSegment #lifeTimeline{
+    border-left: 3px solid #2978A0;
+    margin-left: 10px;
+    padding-left: 30px;
+}
+
+main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry{
+    position: relative;
+    margin-bottom: 40px;
+}
+
+main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry::before{
+    content: "";
+    position: absolute;
+    left: -42px;
+    top: 7px;
+    width: 16px;
+    height: 16px;
+    background-color: #FFFFFF;
+    border: 3px solid #2978A0;
+    border-radius: 50%;
+}
+
+main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #043E5F;
+}
+
+main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 18px;
+    color: #414040;
+    margin-top: 5px;
+    width: 70%;
+}
+
+@media only screen and (max-width: 1060px){
+    main #lifeProgressSegment h2{
+        font-size: 35px;
+    }
+}
+
+@media only screen and (max-width: 803px){
+    main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #lifeProgressSegment h2{
+        font-size: 28px;
+    }
+    main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
+        font-size: 16px;
+    }
 }
