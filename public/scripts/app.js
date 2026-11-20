@@ -49,6 +49,9 @@ hamburgerMenu.addEventListener('click', () => {
         hamburgerMenu.src = "resources/images/close.svg";
         hamburgerOpen = true;
 
+        document.documentElement.style.overflowY = "hidden";
+        document.body.style.overflowY = "hidden";
+
         window.onresize = function(){
             if (window.innerWidth > 630)
             {
@@ -56,6 +59,9 @@ hamburgerMenu.addEventListener('click', () => {
                 flyoutmenu.style.display = 'none';
                 hamburgerMenu.src = "resources/images/hamburgerMenu.svg";
                 hamburgerOpen = false;
+
+                document.documentElement.style.overflowY = "";
+                document.body.style.overflowY = "";
             }
         };
     }
@@ -65,6 +71,9 @@ hamburgerMenu.addEventListener('click', () => {
         flyoutmenu.style.display = 'none';
         hamburgerMenu.src = "resources/images/hamburgerMenu.svg";
         hamburgerOpen = false;
+
+        document.documentElement.style.overflowY = "";
+        document.body.style.overflowY = "";
     }
 });
 
@@ -73,6 +82,8 @@ flyoutmenu.addEventListener('click', () => {
     flyoutmenu.style.display = 'none';
     hamburgerMenu.src = "resources/images/hamburgerMenu.svg";
     hamburgerOpen = false;
+    document.documentElement.style.overflowY = "";
+    document.body.style.overflowY = "";
 });
 
 const flyoutNavLinks = document.getElementsByClassName("flyoutNavLink");
@@ -81,4 +92,6 @@ flyoutmenu.addEventListener('click', () => {
     flyoutmenu.style.display = 'none';
     hamburgerMenu.src = "resources/images/hamburgerMenu.svg";
     hamburgerOpen = false;
+    document.documentElement.style.overflowY = "";
+    document.body.style.overflowY = "";
 });
