@@ -9,6 +9,8 @@ footer {
     margin-bottom: 0;
     padding-bottom: 0;
     position: absolute;
+
+    z-index: 5;
 }
 
 #sustainableCitiesFooter{
