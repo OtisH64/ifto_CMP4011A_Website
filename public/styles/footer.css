@@ -44,7 +44,7 @@ footer {
 
     margin-right: 20px;
     margin-top: 20px;
-    width: calc(100% - 350px);
+    width: calc(100% - 250px);
 }
 
 footer #footerLinks section {
@@ -106,8 +106,8 @@ footer #footerCopyright {
 footer figure img {
     position: absolute;
 
-    top: 45px;
-    left: 180px;
+    bottom: 70px;
+    left: 20px;
 }
 
 footer #footerLine {
