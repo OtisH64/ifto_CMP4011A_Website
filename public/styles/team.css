@@ -63,6 +63,16 @@ main #teamMembersContainer .teamMember div {
     position: relative;
 }
 
+main #teamMembersContainer .teamMember.left div {
+    animation: fadeinleft linear(0, 0.1, 0.9, 0.95, 0.99, 1) both;
+    animation-timeline: view();
+}
+
+main #teamMembersContainer .teamMember.right div {
+    animation: fadeinright linear(0, 0.1, 0.9, 0.95, 0.99, 1) both;
+    animation-timeline: view();
+}
+
 main #teamMembersContainer .teamMember img {
     height: 80%;
     aspect-ratio: 1;
@@ -137,6 +147,30 @@ main #teamMembersContainer .teamMember.right p {
 @keyframes parallax {
     from { transform: translateY(30%); }
     to   { transform: translateY(-30%); }
+}
+
+@keyframes fadeinleft {
+    from {
+        transform: translateX(-150px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeinright {
+    from {
+        transform: translateX(150px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0px);
+        opacity: 1;
+    }
 }
 
 /* responsive */
