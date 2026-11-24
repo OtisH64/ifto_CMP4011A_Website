@@ -12,7 +12,7 @@ main #teamImageContainer {
 
 main #teamImageContainer figure img {
     width: 100vw;
-    height: 100vh;
+    height: 130vh;
 
     object-fit: cover;
 }
@@ -20,9 +20,12 @@ main #teamImageContainer figure img {
 main #teamImageContainer h1 {
     font-family: "Inclusive Sans", sans-serif;
     font-weight: 700;
-    font-size: 100px;
+    font-size: 150px;
+
     color: #ffffff;
     text-shadow: 0 0 50px #000000;
+    -webkit-text-stroke-color: #8a8a8a;
+    -webkit-text-stroke-width: 1px;
 
     position: absolute;
     text-align: center;
@@ -30,7 +33,7 @@ main #teamImageContainer h1 {
 
     left: 0%;
     right: 0%;
-    top: 45%;
+    top: 35%;
 }
 
 /* team member element */
@@ -145,8 +148,8 @@ main #teamMembersContainer .teamMember.right p {
 /* parallax effect */
 
 @keyframes parallax {
-    from { transform: translateY(30%); }
-    to   { transform: translateY(-30%); }
+    from { transform: translateY(30%)}
+    to   { transform: translateY(-30%)}
 }
 
 @keyframes fadeinleft {
