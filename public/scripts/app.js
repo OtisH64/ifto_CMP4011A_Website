@@ -1,5 +1,6 @@
 
 //  -- Navbar --
+
 //tutorial for this code: https://www.youtube.com/watch?v=_IRSvzxmRj8
 let lastScrollTop = 0;
 let navbar = document.querySelector("nav")
@@ -95,3 +96,45 @@ flyoutmenu.addEventListener('click', () => {
     document.documentElement.style.overflowY = "";
     document.body.style.overflowY = "";
 });
+
+
+
+// -- Home page newsletter form submit --
+let newsletterForm = document.getElementById("newsletterHomePageForm");
+let newsletterEmail = document.getElementById("emailNewsletter");
+let newsletterFirstname = document.getElementById("firstNameNewsletter");
+let newsletterLastname = document.getElementById("lastNameNewsletter");
+// let newsletterTOSAgreement = document.getElementById("tosAgreementCheck");
+// let newsletterConfirmMessage = document.querySelector('#newsletterConfirmMessage');
+
+if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastname)
+{
+    newsletterForm.addEventListener('submit', (e)=>{
+        console.log("1 - Submit listnener activated")
+        e.preventDefault();
+        const newsletterFormBody = {
+            email:newsletterEmail.value,
+            firstname:newsletterFirstname.value,
+            lastname:newsletterLastname.value
+        };
+
+        console.log("2 - Body defined")
+
+        const newsletterRequestHeaders = {
+            "Content-Type": "application/json"
+        };
+
+        console.log("3 - Headers defined")
+
+        fetch('/newsletterSubmit', {
+			method: 'POST',
+			headers: newsletterRequestHeaders, 
+			body: JSON.stringify(newsletterFormBody)})
+			.then(response => response.json())
+			.then((responsedata) => {
+				console.log(responsedata);
+				// confirmMessage.textContent = `Hi ${responsedata.name}, your message has
+				// 	been received, we will contact you at ${responsedata.email}`;
+		});
+    });
+}
