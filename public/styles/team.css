@@ -48,6 +48,31 @@ main #teamMembersContainer .teamMember {
     position: relative;
 }
 
+main #teamMembersContainer .teamMember div {
+    width: 80%;
+    height: 80%;
+
+    background-color: #ffffff;
+
+    border-radius: 20px;
+    box-shadow: 0 0 20px #0000006d;
+
+    top: 10%;
+    left: 10%;
+
+    position: relative;
+}
+
+main #teamMembersContainer .teamMember.left div {
+    animation: fadeinleft linear(0, 0.1, 0.9, 0.95, 0.99, 1) both;
+    animation-timeline: view();
+}
+
+main #teamMembersContainer .teamMember.right div {
+    animation: fadeinright linear(0, 0.1, 0.9, 0.95, 0.99, 1) both;
+    animation-timeline: view();
+}
+
 main #teamMembersContainer .teamMember img {
     height: 80%;
     aspect-ratio: 1;
@@ -77,21 +102,21 @@ main #teamMembersContainer .teamMember p {
 
 main #teamMembersContainer .teamMember.left img {
     top: 10%;
-    left: 10%;
+    left: 5cqh;
 }
 
 main #teamMembersContainer .teamMember.left h1 {
     text-align: left;
 
-    top: 15%;
-    left: calc(10% + 500px);
+    top: 10%;
+    left: calc(5cqh + 400px);
 }
 
 main #teamMembersContainer .teamMember.left p {
     text-align: left;
 
     top: 50%;
-    left: calc(10% + 500px);
+    left: calc(5cqh + 400px);
     right: 10%;
 }
 
@@ -99,21 +124,21 @@ main #teamMembersContainer .teamMember.left p {
 
 main #teamMembersContainer .teamMember.right img {
     top: 10%;
-    right: 10%;
+    right: 5cqh;
 }
 
 main #teamMembersContainer .teamMember.right h1 {
     text-align: right;
 
     top: 10%;
-    right: calc(10% + 500px);
+    right: calc(5cqh + 400px);
 }
 
 main #teamMembersContainer .teamMember.right p {
     text-align: right;
 
     top: 50%;
-    right: calc(10% + 500px);
+    right: calc(5cqh + 400px);
     left: 10%;
 }
 
@@ -122,4 +147,64 @@ main #teamMembersContainer .teamMember.right p {
 @keyframes parallax {
     from { transform: translateY(30%); }
     to   { transform: translateY(-30%); }
+}
+
+@keyframes fadeinleft {
+    from {
+        transform: translateX(-150px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeinright {
+    from {
+        transform: translateX(150px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+/* responsive */
+
+@media only screen and (max-width: 1173px) {
+    main #teamMembersContainer .teamMember:is(.left, .right) {
+        height: 100vh;
+        width: 100%;
+
+        position: relative;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) img {
+        top: 5%;
+        right: 0;
+        left: 0;
+        margin: 0 auto;
+        max-width: 35vh;
+        max-height: 35vh;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) h1 {
+        text-align: center;
+
+        top: calc(10% + 350px);
+        right: 10%;
+        left: 10%;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) p {
+        text-align: center;
+
+        top: calc(30% + 350px);
+        right: 10%;
+        left: 10%;
+    }
 }
