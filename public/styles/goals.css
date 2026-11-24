@@ -991,3 +991,100 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
         font-size: 16px;
     }
 }
+
+/* ----- Clean Energy Page ----- */
+.EnergyTargets{
+    width: 82%;
+    margin: 0 auto;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    border:solid;
+    border-width: 2px;
+    border-radius: 16px;
+    align-items: center;
+    padding: 20px;
+}
+.EnergyTargets h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.EnergyTargets #EnergyGoalsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.EnergyGoal{
+    width: 45%;
+    padding: 20px;
+    height:200px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    border: 2px solid #2978A0;
+    border-radius: 16px;
+}
+.EnergyGoal h4{
+    font-family:'Courier New', Courier, monospace;
+    font-weight:800;
+    padding:5px;
+    font-size: 20px
+}
+.EnergyGoal p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 18px;
+    color: #414040;
+    margin-top: 15px;
+}
+#EnergyStats{
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    align-items: center;
+    padding: 20px;
+    background-color: #facb75;
+}
+#EnergyStats h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+    text-align: center;
+}
+#EnergyStatsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+#EnergyStatsContainer .EnergyStatComponent{
+    width: 33%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    border: solid;
+    border-width: 2px;
+    border-radius: 16px;
+    text-align: center;
+}
+#EnergyStatsContainer .EnergyStatComponent h4{
+    font-family:'Courier New', Courier, monospace;
+    font-weight:800;
+    padding:5px;
+    font-size: 35px;
+    color: #0f2278;
+}
+#EnergyStatsContainer .EnergyStatComponent p{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size:20px;
+    color: #414040;
+}
+    
+
