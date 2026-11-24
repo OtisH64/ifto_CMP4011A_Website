@@ -138,3 +138,39 @@ main #teamMembersContainer .teamMember.right p {
     from { transform: translateY(30%); }
     to   { transform: translateY(-30%); }
 }
+
+/* responsive */
+
+@media only screen and (max-width: 1173px) {
+    main #teamMembersContainer .teamMember:is(.left, .right) {
+        height: 100vh;
+        width: 100%;
+
+        position: relative;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) img {
+        top: 5%;
+        right: 0;
+        left: 0;
+        margin: 0 auto;
+        max-width: 35vh;
+        max-height: 35vh;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) h1 {
+        text-align: center;
+
+        top: calc(10% + 350px);
+        right: 10%;
+        left: 10%;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) p {
+        text-align: center;
+
+        top: calc(30% + 350px);
+        right: 10%;
+        left: 10%;
+    }
+}
