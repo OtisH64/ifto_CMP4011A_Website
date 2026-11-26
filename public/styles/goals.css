@@ -1016,12 +1016,12 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    align-items: flex-start;
+
 }
 .EnergyGoal{
     width: 45%;
     padding: 20px;
-    height:200px;
+    min-height: 150px;
     box-sizing: border-box;
     margin-bottom: 20px;
     border: 2px solid #2978A0;
@@ -1047,7 +1047,7 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
     margin-bottom: 80px;
     align-items: center;
     padding: 20px;
-    background-color: #facb75;
+    background-color: #f7f2d9;
 }
 #EnergyStats h3{
     font-family: "Poppins", sans-serif;
@@ -1061,13 +1061,14 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    align-items: flex-start;
+
 }
 #EnergyStatsContainer .EnergyStatComponent{
-    width: 33%;
+    width: 30%;
     padding: 10px;
     box-sizing: border-box;
     margin-bottom: 20px;
+    margin-right: 30px;
     border: solid;
     border-width: 2px;
     border-radius: 16px;
@@ -1086,5 +1087,95 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
     font-size:20px;
     color: #414040;
 }
-    
+#EnergyFuture {
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    align-items: center;
+    padding: 20px;
+}
+#EnergyFuture h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+    text-align: center;
+}
+#EnergyFuture #EnergyFutureIntroduction{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 450;
+    font-size:20px;
+    text-align:center;
+    margin-bottom: 30px;
+}
+#EnergyFutureContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
 
+
+}
+#EnergyFuture .EnergyFutureComponent{
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+#EnergyFuture .EnergyFutureImage{
+    width: 50%;
+    height: 400px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    margin-left:50px;
+}
+
+#EnergyFuture .EnergyFutureComponent p{
+    width: 50%;
+    margin-top: 60px;
+    margin-left: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size:20px;
+    color: #414040;
+}
+    
+@media only screen and (max-width: 730px){
+
+    #EnergyGoalsContainer {
+        flex-direction: column;
+    }
+    #EnergyGoalsContainer .EnergyGoal{
+        width:90%;
+    }
+}
+@media only screen and (max-width: 916px){
+    #EnergyStatsContainer {
+        flex-direction: column;
+    }
+    #EnergyStatsContainer .EnergyStatComponent{ 
+        width: 90%;
+    }
+    #EnergyStatsContainer .EnergyStatComponent{ 
+        margin-bottom: 15px;
+    }
+}
+@media only screen and (max-width: 980px){
+
+    #EnergyFuture .EnergyFutureComponent{
+        display:block;
+        text-align:center;
+    }
+    #EnergyFuture .EnergyFutureComponent p{
+        margin: auto;
+        width:80%;
+    }
+    #EnergyFuture .EnergyFutureComponent .EnergyFutureImage{
+        width:80%;
+    }
+}
