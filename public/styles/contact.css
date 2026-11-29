@@ -1,8 +1,9 @@
 #contactUsHomeSegment{
-    width: 60%;
+    width: 80%;
     height: auto;
     margin-top: 100px;
-    margin-left:300px; 
+    margin-left:auto;
+    margin-right:auto; 
     margin-bottom: 50px;
     background-color: #2978A0;
     display: flex;
@@ -86,7 +87,8 @@
 }
 #FAQsegment{
     width: 80%;
-    margin-left:160px;
+    margin-left:auto;
+    margin-right:auto;
     background-color: #FFFFFF;
     align-items: center;
     height:auto;

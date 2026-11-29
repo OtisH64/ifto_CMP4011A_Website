@@ -1,0 +1,18 @@
+{
+    "Filip": {
+        "img": "resources/images/filip.jpg",
+        "description": "hi im filip"
+    },
+    "Otis": {
+        "img": "resources/images/otis.jpg",
+        "description": "hi im otis"
+    },
+    "Isaac": {
+        "img": "resources/images/isaac.png",
+        "description": "hi im isaac"
+    },
+    "Tommy": {
+        "img": "resources/images/tommy.png",
+        "description": "hi im tommy"
+    }
+}
