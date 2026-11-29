@@ -15,10 +15,12 @@ app.listen(port, () => {
     console.log(`myapp is listening on port ${port}!`);
 });
 
+app.use(express.json());
+
 app.post("/newsletterSubmit", (req, res) =>{
     console.log(req.body);
     let email = req.body.email;
     let firstname = req.body.firstname;
     let lastname = req.body.lastname;
-    res.json({email:email, fistname:firstname, lastname:lastname});
+    res.json({email:email, firstname:firstname, lastname:lastname});
 });

@@ -407,7 +407,7 @@ main #newsletterHomeSegment article#newsletterDetails{
     margin-left: auto;
 }
 
-main #newsletterHomeSegment article#newsletterDetails p{
+main #newsletterHomeSegment article#newsletterDetails h3{
     font-family: "Inclusive Sans", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
@@ -481,7 +481,6 @@ main #newsletterHomeSegment article#newsletterDetails form #newsletterName{
 
 main #newsletterHomeSegment article#newsletterDetails form #newsletterName .newsletterNameSegment{
     flex: 1;
-    /* min-width: 0; */
     display: flex;
     flex-direction: column;
 }
@@ -507,12 +506,29 @@ main #newsletterHomeSegment article#newsletterDetails form #newsletterName .news
     font-size: 15px;
     padding: 0px 5px 0px 5px;
 }
+/* width: 85%; */
+main #newsletterHomeSegment article#newsletterDetails form #newsletterConfirmContainer{
+    width: 85%;
+    height: auto;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterConfirmContainer #confirmMessage{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 13px;
+    text-align: start;
+    font-style: italic;  
+}
 
 main #newsletterHomeSegment article#newsletterDetails form #newsletterSubmit{
     font-family: "Poppins", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
-    margin-top: 60px;
+    margin-top: 30px;
     font-size: 22px;
     padding: 7px 50px 7px 50px;
     border-radius: 25px;
