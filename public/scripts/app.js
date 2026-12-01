@@ -1,7 +1,5 @@
 
 //  -- Navbar --
-
-//tutorial for this code: https://www.youtube.com/watch?v=_IRSvzxmRj8
 let lastScrollTop = 0;
 let navbar = document.querySelector("nav")
 window.addEventListener("scroll", () => {
@@ -19,20 +17,15 @@ window.addEventListener("scroll", () => {
 
 
 
-// -- Specific Goal Page Dynamic Scroll --
+// -- Specific Goal Page Blur Image on scroll --
 
-//trying to make the background image gradually fade on scroll
 let specificGoalContainer = document.querySelector(".specificGoalMainImageContainer");
 
 if(specificGoalContainer){
-    let specificGoalContainerOffset = window.innerHeight * 0.05;
-    let specificGoalScrollTop = window.pageYOffset;
-
     window.addEventListener("scroll", () => {
-        if(specificGoalScrollTop > specificGoalContainerOffset)
-        {
-
-        }
+        let num = (window.scrollY/window.innerHeight)*5;
+        specificGoalContainer.style.filter = 'blur('
+        + num + 'px)'
     });
 }
 
