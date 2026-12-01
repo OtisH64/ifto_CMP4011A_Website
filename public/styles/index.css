@@ -73,6 +73,12 @@ main #homePageVideoContainer #videoTitleContainer #videoGoalsLink{
     box-shadow: 0 0 50px #00000069;
 }
 
+@media only screen and (max-width: 470px){
+    main #homePageVideoContainer #videoTitleContainer #videoTitle{
+        font-size: 200px;
+    }
+}
+
 main section #homeIntroBox{
     width: 82%;
     height: 400px;
