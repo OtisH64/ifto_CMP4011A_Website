@@ -1,18 +1,26 @@
-{
-    "Filip": {
+[
+    {
+        "name": "Filip",
         "img": "resources/images/filip.jpg",
-        "description": "hi im filip"
+        "description": "Filip Rodak<br/>ID: 9485948753<br/>Resposible for:<br/>- Team page<br/>- Goals summary page<br/>- JSONification",
+        "align": "left"
     },
-    "Otis": {
+    {
+        "name": "Otis",
         "img": "resources/images/otis.jpg",
-        "description": "hi im otis"
+        "description": "hi im otis",
+        "align": "right"
     },
-    "Isaac": {
+    {
+        "name": "Isaac",
         "img": "resources/images/isaac.png",
-        "description": "hi im isaac"
+        "description": "hi im isaac",
+        "align": "left"
     },
-    "Tommy": {
+    {
+        "name": "Tommy",
         "img": "resources/images/tommy.png",
-        "description": "hi im tommy"
+        "description": "hi im tommy",
+        "align": "right"
     }
-}
+]
