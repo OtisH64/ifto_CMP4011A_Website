@@ -10,6 +10,7 @@ main .specificGoalMainImageContainer{
     position: sticky;
     top: 0;
     z-index: 0;
+    
 }
 
 /* main .specificGoalMainImageContainer.fixed{

@@ -1,7 +1,5 @@
 
 //  -- Navbar --
-
-//tutorial for this code: https://www.youtube.com/watch?v=_IRSvzxmRj8
 let lastScrollTop = 0;
 let navbar = document.querySelector("nav")
 window.addEventListener("scroll", () => {
@@ -19,20 +17,15 @@ window.addEventListener("scroll", () => {
 
 
 
-// -- Specific Goal Page Dynamic Scroll --
+// -- Specific Goal Page Blur Image on scroll --
 
-//trying to make the background image gradually fade on scroll
 let specificGoalContainer = document.querySelector(".specificGoalMainImageContainer");
 
 if(specificGoalContainer){
-    let specificGoalContainerOffset = window.innerHeight * 0.05;
-    let specificGoalScrollTop = window.pageYOffset;
-
     window.addEventListener("scroll", () => {
-        if(specificGoalScrollTop > specificGoalContainerOffset)
-        {
-
-        }
+        let num = (window.scrollY/window.innerHeight)*5;
+        specificGoalContainer.style.filter = 'blur('
+        + num + 'px)'
     });
 }
 
@@ -146,6 +139,58 @@ if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastna
                 newsletterFirstname.disabled = false;
                 newsletterLastname.disabled = false;
                 newsletterTOSAgreement.disabled = false;
+		});
+    });
+}
+
+
+// -- Contact us page form submit --
+let contactForm = document.getElementById("contactForm");
+let contactEmail = document.getElementById("emailContact");
+let contactFirstname = document.getElementById("firstNameContact");
+let contactLastname = document.getElementById("lastNameContact");
+let contactMessageBox = document.getElementById("messageBoxAreaContact");
+let contactSubmitButton = document.querySelector(".contactSubmit");
+
+if (contactForm && contactEmail && contactFirstname && contactLastname && 
+    contactMessageBox)
+{
+    contactForm.addEventListener('submit', (e)=>{
+
+        contactSubmitButton.disabled = true;
+        contactEmail.disabled = true;
+        contactFirstname.disabled = true;
+        contactLastname.disabled = true;
+        contactMessageBox.disabled = true;
+
+        e.preventDefault();
+        const contactFormBody = {
+            email:contactEmail.value,
+            firstname:contactFirstname.value,
+            lastname:contactLastname.value,
+            message:contactMessageBox.value
+        };
+
+        const contactRequestHeaders = {
+            "Content-Type": "application/json"
+        };
+
+        fetch('/contactSubmit', {
+			method: 'POST',
+			headers: contactRequestHeaders, 
+			body: JSON.stringify(contactFormBody)})
+			.then(response => response.json())
+			.then((responsedata) => {
+				console.log(responsedata);
+				document.getElementById("contactConfirmMessage").textContent = 
+                    `* Hi ${responsedata.firstname}, your contact message has been submitted, 
+                    we will email you at ${responsedata.email}`
+            
+                contactSubmitButton.disabled = false;
+                contactEmail.disabled = false;
+                contactFirstname.disabled = false;
+                contactLastname.disabled = false;
+                contactMessageBox.disabled = false;
 		});
     });
 }

@@ -70,6 +70,18 @@
     padding: 5px;
 }
 
+#contactUsHomeSegment form #contactConfirmMessage{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 13px;
+    text-align: start;
+    font-style: italic; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #fffffac9;
+}
+
 #contactUsHomeSegment form .contactSubmit{
     display: block;
     margin: 20px auto 0;
