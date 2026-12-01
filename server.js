@@ -17,6 +17,7 @@ app.listen(port, () => {
 
 app.use(express.json());
 
+//Post handler for newsletter sign-up form
 app.post("/newsletterSubmit", (req, res) =>{
     console.log(req.body);
     let email = req.body.email;
@@ -24,6 +25,8 @@ app.post("/newsletterSubmit", (req, res) =>{
     let lastname = req.body.lastname;
     res.json({email:email, firstname:firstname, lastname:lastname});
 });
+
+//Post handler for contact form
 app.post("/contactSubmit", (req, res) =>{
     console.log(req.body);
     let firstname = req.body.firstname;

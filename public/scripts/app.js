@@ -149,16 +149,18 @@ if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastna
 		});
     });
 }
+
+
 // -- Contact us page form submit --
 let contactForm = document.getElementById("contactForm");
 let contactEmail = document.getElementById("emailContact");
 let contactFirstname = document.getElementById("firstNameContact");
 let contactLastname = document.getElementById("lastNameContact");
-let messageBoxContact = document.getElementById("messageBoxAreaContact");
-let contactSubmitButton = document.getElementById("contactSubmit");
+let contactMessageBox = document.getElementById("messageBoxAreaContact");
+let contactSubmitButton = document.querySelector(".contactSubmit");
 
 if (contactForm && contactEmail && contactFirstname && contactLastname && 
-    messageBoxContact)
+    contactMessageBox)
 {
     contactForm.addEventListener('submit', (e)=>{
 
@@ -166,14 +168,14 @@ if (contactForm && contactEmail && contactFirstname && contactLastname &&
         contactEmail.disabled = true;
         contactFirstname.disabled = true;
         contactLastname.disabled = true;
-        contactMessageBoxContact.disabled = true;
+        contactMessageBox.disabled = true;
 
         e.preventDefault();
         const contactFormBody = {
             email:contactEmail.value,
             firstname:contactFirstname.value,
             lastname:contactLastname.value,
-            message:contactMessageBoxContact.value
+            message:contactMessageBox.value
         };
 
         const contactRequestHeaders = {
@@ -187,7 +189,7 @@ if (contactForm && contactEmail && contactFirstname && contactLastname &&
 			.then(response => response.json())
 			.then((responsedata) => {
 				console.log(responsedata);
-				document.getElementById("confirmMessage").textContent = 
+				document.getElementById("contactConfirmMessage").textContent = 
                     `* Hi ${responsedata.firstname}, your contact message has been submitted, 
                     we will email you at ${responsedata.email}`
             
@@ -195,7 +197,7 @@ if (contactForm && contactEmail && contactFirstname && contactLastname &&
                 contactEmail.disabled = false;
                 contactFirstname.disabled = false;
                 contactLastname.disabled = false;
-                contactMessageBoxContact.disabled = false;
+                contactMessageBox.disabled = false;
 		});
     });
 }
