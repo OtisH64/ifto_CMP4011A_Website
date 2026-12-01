@@ -24,3 +24,11 @@ app.post("/newsletterSubmit", (req, res) =>{
     let lastname = req.body.lastname;
     res.json({email:email, firstname:firstname, lastname:lastname});
 });
+app.post("/contactSubmit", (req, res) =>{
+    console.log(req.body);
+    let firstname = req.body.firstname;
+    let lastname = req.body.lastname;
+    let email = req.body.email;
+    let message = req.body.message;
+    res.json({email:email, firstname:firstname, lastname:lastname, message:message});
+});
