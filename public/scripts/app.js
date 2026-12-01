@@ -104,13 +104,21 @@ let newsletterForm = document.getElementById("newsletterHomePageForm");
 let newsletterEmail = document.getElementById("emailNewsletter");
 let newsletterFirstname = document.getElementById("firstNameNewsletter");
 let newsletterLastname = document.getElementById("lastNameNewsletter");
-// let newsletterTOSAgreement = document.getElementById("tosAgreementCheck");
+let newsletterTOSAgreement = document.getElementById("tosAgreementCheck");
 // let newsletterConfirmMessage = document.querySelector('#newsletterConfirmMessage');
+let newsletterSubmitButton = document.getElementById("newsletterSubmit");
 
-if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastname)
+if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastname && 
+    newsletterTOSAgreement)
 {
     newsletterForm.addEventListener('submit', (e)=>{
-        console.log("1 - Submit listnener activated")
+
+        newsletterSubmitButton.disabled = true;
+        newsletterEmail.disabled = true;
+        newsletterFirstname.disabled = true;
+        newsletterLastname.disabled = true;
+        newsletterTOSAgreement.disabled = true;
+
         e.preventDefault();
         const newsletterFormBody = {
             email:newsletterEmail.value,
@@ -118,13 +126,9 @@ if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastna
             lastname:newsletterLastname.value
         };
 
-        console.log("2 - Body defined")
-
         const newsletterRequestHeaders = {
             "Content-Type": "application/json"
         };
-
-        console.log("3 - Headers defined")
 
         fetch('/newsletterSubmit', {
 			method: 'POST',
@@ -133,8 +137,15 @@ if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastna
 			.then(response => response.json())
 			.then((responsedata) => {
 				console.log(responsedata);
-				// confirmMessage.textContent = `Hi ${responsedata.name}, your message has
-				// 	been received, we will contact you at ${responsedata.email}`;
+				document.getElementById("confirmMessage").textContent = 
+                    `* Hi ${responsedata.firstname}, your newsletter registration has been submitted, 
+                    we will email you at ${responsedata.email}`
+            
+                newsletterSubmitButton.disabled = false;
+                newsletterEmail.disabled = false;
+                newsletterFirstname.disabled = false;
+                newsletterLastname.disabled = false;
+                newsletterTOSAgreement.disabled = false;
 		});
     });
 }

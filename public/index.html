@@ -124,7 +124,7 @@
                     </figure>
                 </article>
                 <article id="newsletterDetails">
-                    <p>Want to receive updates about current <br> news and events?</p>
+                    <h3>Want to receive updates about current <br> news and events?</h3>
                     <h2>Sign Up for our Newsletter</h2>
 
                     <form id="newsletterHomePageForm" method="post" action="/newsletterSubmit">
@@ -135,12 +135,16 @@
                         <div id="newsletterName">
                             <div class="newsletterNameSegment">
                                 <label for="firstNameNewsletter">First Name</label>
-                                <input id=firstNameNewsletter type="text" name="lastName" required>
+                                <input id=firstNameNewsletter type="text" name="firstName" required>
                             </div>
                             <div class="newsletterNameSegment">
                                 <label for="lastNameNewsletter">Last Name</label>
                                 <input id="lastNameNewsletter" type="text" name="lastName" required>
                             </div>
+                        </div>
+
+                        <div id="newsletterConfirmContainer">
+                            <p id="confirmMessage"></p>
                         </div>
                         
                         <input id="newsletterSubmit" type="submit" value="Sign Up">

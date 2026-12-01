@@ -361,15 +361,48 @@ main #container #goalButtonsContainer .goalButton h2 {
     margin-bottom: 50px;
 }
 
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
 
-.specificGoalPageContent #sustainableCitiesImpact article h4{
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats h4{
     font-family: "Poppins", sans-serif;
     font-weight: 600;
     font-size: 35px;
     color: #104430;
 }
 
-.specificGoalPageContent #sustainableCitiesImpact article p{
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats p{
+    font-family: "Inclusive-Sans", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #77A38A;
+    margin-bottom: 60px;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower{
+    display: flex;
+    flex-direction: column;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower h4{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 35px;
+    color: #104430;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower p{
     font-family: "Inclusive-Sans", sans-serif;
     font-weight: 600;
     font-size: 20px;
@@ -394,6 +427,59 @@ main #container #goalButtonsContainer .goalButton h2 {
     object-fit: cover;
     border-radius: 10px;
 }
+
+@media only screen and (max-width: 3200px){
+    .specificGoalPageContent #sustainableCitiesImpact article{
+        margin-left: 50px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact figure{
+        width: 55%;
+    }
+}
+
+@media only screen and (max-width: 780px){
+    .specificGoalPageContent #sustainableCitiesImpact{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact figure{
+        width: 85%;
+        height: 200px;
+        margin-bottom: 40px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article{
+        width: 85%;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper{
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats{
+        margin-right: 25px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats p{
+        font-size: 15px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower{
+        flex-direction: row;
+        align-items: baseline;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower h4{
+        flex-direction: row;
+        font-size: 50px;
+        margin-right: 25px;
+    }
+  
+}
+
 
 .specificGoalPageContent #sustainableCitiesTimeline{
     width: 100%;
@@ -427,13 +513,11 @@ main #container #goalButtonsContainer .goalButton h2 {
     width: 97%;
     display: flex;
     flex-direction: row;
-    /* background-color: #A5A8A7; */
 }
 
 .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo{
     height: 100%;
     width: 49%;
-    /* background-color: #043E5F; */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -442,7 +526,6 @@ main #container #goalButtonsContainer .goalButton h2 {
 .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard{
     height: 19.5%;
     width: 96%;
-    /* background-color: #045f13; */
     margin-top: 6px;
     display: flex;
     flex-direction: row;
@@ -451,14 +534,12 @@ main #container #goalButtonsContainer .goalButton h2 {
 .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCardEmpty{
     height: 19.5%;
     width: 96%;
-    /* background-color: #FFFFFA; */
     margin-top: 6px;
 }
 
 .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard figure{
     width: 45%;
     height: 100%;
-    /* background-color: #5f0441; */
 }
 
 .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard .imageRight{
@@ -481,7 +562,6 @@ main #container #goalButtonsContainer .goalButton h2 {
     width: 52%;
     height: 98%;
     margin-top: 5px;
-    /* background-color: #2978A0; */
 }
 
 .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard .timelineCardText h4{
@@ -549,33 +629,38 @@ main #container #goalButtonsContainer .goalButton h2 {
 }
 
 @media only screen and (max-width: 1160px){
-    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer{
-        height: 1700px;
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineBarContainer{
+        display: none;
+        position: relative;
+    }
+
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo{
+        width: 100%;
+        position: absolute;
+        height: 1100px;
     }
 
     .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        height: auto;
+        height: 200px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineInfoLeft .timelineCard{
+        margin-bottom: 300px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineInfoRight .timelineCard{
+        margin-top: 250px;
+        margin-bottom: 50px;
     }
 
     .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCardEmpty{
-        height: 400px;
-        background-color: #000000;
+        height: 0px;
     }
-
-
-    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard figure{
-        width: 100%;
-    }
-
-    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard .timelineCardText{
-        width: 100%;
+    
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer{
+        margin-bottom: 100px;
     }
 }
-
-
 
 
 .specificGoalPageContent #sustainableCitiesContact{
@@ -698,6 +783,7 @@ main #lifeStatsSegment #lifeStatsContainer .lifeStatCard{
     border: 2px solid #2978A0;
     border-radius: 16px;
     text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 
 main #lifeStatsSegment #lifeStatsContainer .lifeStatCard h3{
@@ -871,11 +957,11 @@ main #lifeTargetsSegment #lifeTargetsContainer{
 
 main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard{
     width: 48%;
-    padding: 20px;
     box-sizing: border-box;
     margin-bottom: 20px;
     border: 2px solid #2978A0;
     border-radius: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 
 main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard summary{
@@ -884,6 +970,8 @@ main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard summary{
     font-size: 22px;
     color: #043E5F;
     cursor: pointer;
+    padding: 20px;
+    user-select: none;
 }
 
 main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard p{
@@ -891,7 +979,7 @@ main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard p{
     font-weight: 350;
     font-size: 18px;
     color: #414040;
-    margin-top: 15px;
+    padding: 0px 20px 20px 20px;
 }
 
 main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard[open]{
