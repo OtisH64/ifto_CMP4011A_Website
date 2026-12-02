@@ -14,7 +14,7 @@ const limiter = rateLimit({
     windowMs: 60 * 60 * 1000, 
     message: "Too many requests"
 });
-app.use(limiter);
+//app.use(limiter);
 
 const formLimiter = rateLimit({
     max: 5,
