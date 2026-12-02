@@ -3,6 +3,17 @@ const { default: rateLimit } = require("express-rate-limit");
 const app = express();
 const port = 8080;
 
+// const fs = require('fs');
+// const http = require('http');
+// const https = require('https');
+// const serverKey = fs.readFileSync('sslcert/server.key', 'utf8');
+// const serverCert = fs.readFileSync('sslcert/server.crt', 'utf8');
+
+// var credentials = {key: serverKey, cert: serverCert};
+// var httpsServer = https.createServer(credentials, app)
+// httpsServer.listen(port)
+
+
 //DoS Attack prevention - limiting size of data transfer
 app.use(express.urlencoded({ extend: true }));
 app.use(express.json({ limit: "10kb" }));
@@ -35,6 +46,7 @@ app.get("/", (req, res) => {
 app.listen(port, () => {
     console.log(`myapp is listening on port ${port}!`);
 });
+
 
 app.use(express.json());
 
