@@ -16,7 +16,6 @@ window.addEventListener("scroll", () => {
 })
 
 
-
 // -- Specific Goal Page Blur Image on scroll --
 
 let specificGoalContainer = document.querySelector(".specificGoalMainImageContainer");
