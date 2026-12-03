@@ -100,6 +100,7 @@ let newsletterTOSAgreement = document.getElementById("tosAgreementCheck");
 // let newsletterConfirmMessage = document.querySelector('#newsletterConfirmMessage');
 let newsletterSubmitButton = document.getElementById("newsletterSubmit");
 
+//Form validation to ensure all fields have data and are not empty strings
 if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastname && 
     newsletterTOSAgreement)
 {
@@ -126,19 +127,29 @@ if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastna
 			method: 'POST',
 			headers: newsletterRequestHeaders, 
 			body: JSON.stringify(newsletterFormBody)})
-			.then(response => response.json())
+			.then(response => {
+                if (!response.ok) {
+                    throw new Error ("Newsetter registration failed");
+                }
+                return response.json();
+            })
 			.then((responsedata) => {
 				console.log(responsedata);
 				document.getElementById("confirmMessage").textContent = 
                     `* Hi ${responsedata.firstname}, your newsletter registration has been submitted, 
-                    we will email you at ${responsedata.email}`
-            
-                newsletterSubmitButton.disabled = false;
-                newsletterEmail.disabled = false;
-                newsletterFirstname.disabled = false;
-                newsletterLastname.disabled = false;
-                newsletterTOSAgreement.disabled = false;
-		});
+                    we will email you at ${responsedata.email}`;
+		})
+        .catch( () => {
+            document.getElementById("confirmMessage").textContent = 
+                    "* Registration failed. Please try again";
+        })
+        .finally(() => {
+            newsletterSubmitButton.disabled = false;
+            newsletterEmail.disabled = false;
+            newsletterFirstname.disabled = false;
+            newsletterLastname.disabled = false;
+            newsletterTOSAgreement.disabled = false;
+        });
     });
 }
 
@@ -151,6 +162,7 @@ let contactLastname = document.getElementById("lastNameContact");
 let contactMessageBox = document.getElementById("messageBoxAreaContact");
 let contactSubmitButton = document.querySelector(".contactSubmit");
 
+//Form validation to ensure all fields have data and are not empty stringa
 if (contactForm && contactEmail && contactFirstname && contactLastname && 
     contactMessageBox)
 {
@@ -178,18 +190,30 @@ if (contactForm && contactEmail && contactFirstname && contactLastname &&
 			method: 'POST',
 			headers: contactRequestHeaders, 
 			body: JSON.stringify(contactFormBody)})
-			.then(response => response.json())
+			.then(response => {
+                if (!response.ok){
+                    throw new Error ("Failed to submit message")
+                }
+                return response.json();
+            })
 			.then((responsedata) => {
 				console.log(responsedata);
 				document.getElementById("contactConfirmMessage").textContent = 
-                    `* Hi ${responsedata.firstname}, your contact message has been submitted, 
-                    we will email you at ${responsedata.email}`
+                    `* Hi ${responsedata.firstname}, your message has been submitted, 
+                    we will reply to you at ${responsedata.email}`
             
-                contactSubmitButton.disabled = false;
-                contactEmail.disabled = false;
-                contactFirstname.disabled = false;
-                contactLastname.disabled = false;
-                contactMessageBox.disabled = false;
-		});
+                
+		})
+        .catch(() => {
+            document.getElementById("contactConfirmMessage").textContent = 
+                    "Message failed to send. Please try again";
+        })
+        .finally(() => {
+            contactSubmitButton.disabled = false;
+            contactEmail.disabled = false;
+            contactFirstname.disabled = false;
+            contactLastname.disabled = false;
+            contactMessageBox.disabled = false;
+        });
     });
 }

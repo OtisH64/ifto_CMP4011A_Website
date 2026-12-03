@@ -52,19 +52,37 @@ app.use(express.json());
 
 //Post handler for newsletter sign-up form
 app.post("/newsletterSubmit", formLimiter, (req, res) =>{
-    console.log(req.body);
-    let email = req.body.email;
-    let firstname = req.body.firstname;
-    let lastname = req.body.lastname;
-    res.json({email:email, firstname:firstname, lastname:lastname});
+    //Server-side data validation
+    if(req.body.email.length > 0 && req.body.firstname.length > 0 && req.body.lastname.length > 0)
+    {
+        console.log(req.body);
+        let email = req.body.email;
+        let firstname = req.body.firstname;
+        let lastname = req.body.lastname;
+        res.json({email:email, firstname:firstname, lastname:lastname});
+    }
+    //Returns an error to client side to display the message on the web page
+    else {
+        res.status(400).json({error: "All fields are required"});
+    }
+    
 });
 
 //Post handler for contact form
 app.post("/contactSubmit", formLimiter, (req, res) =>{
-    console.log(req.body);
-    let firstname = req.body.firstname;
-    let lastname = req.body.lastname;
-    let email = req.body.email;
-    let message = req.body.message;
-    res.json({email:email, firstname:firstname, lastname:lastname, message:message});
+     //Server-side data validation
+    if(req.body.firstname.length > 0 && req.body.lastname.length > 0 
+        && req.body.email.length > 0 && req.body.message.length > 0)
+    {
+        console.log(req.body);
+        let firstname = req.body.firstname;
+        let lastname = req.body.lastname;
+        let email = req.body.email;
+        let message = req.body.message;
+        res.json({email:email, firstname:firstname, lastname:lastname, message:message});
+    }
+    //Returns an error to client side to display the message on the web page
+    else {
+        res.status(400).json({error: "All fields are required"});
+    } 
 });
