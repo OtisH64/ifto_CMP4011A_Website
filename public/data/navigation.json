@@ -1,7 +1,83 @@
 {
-    "Home": "index.html",
-    "Our Team": "team.html",
-    "About Us": "about.html",
-    "Goals": "goals.html",
-    "Contact": "contact.html"
+    "Home": {
+        "url": "index.html",
+        "category": "Site Pages",
+        "onNavbar": true,
+        "onSitemap": true
+    },
+
+    "Our Team": {
+        "url": "team.html",
+        "category": "Site Pages",
+        "onNavbar": true,
+        "onSitemap": true
+    },
+
+    "About Us": {
+        "url": "about.html",
+        "category": "Site Pages",
+        "onNavbar": true,
+        "onSitemap": true
+    },
+
+    "Goals": {
+        "url": "goals.html",
+        "category": "Site Pages",
+        "onNavbar": true,
+        "onSitemap": true,
+
+        "subpages": {
+            "Sustainable Cities": {
+                "url": "sustainableCities.html",
+                "category": "Site Pages",
+                "onSitemap": true
+            },
+
+            "Life Below Water": {
+                "url": "lifeBelowWater.html",
+                "category": "Site Pages",
+                "onSitemap": true
+            },
+
+            "Clean Energy": {
+                "url": "cleanEnergy.html",
+                "category": "Site Pages",
+                "onSitemap": true
+            }
+        }
+    },
+
+    "Contact": {
+        "url": "contact.html",
+        "category": "Help",
+        "onNavbar": true,
+        "onSitemap": true
+    },
+
+    "Newsletter Sign Up": {
+        "url": "index.html#newsletterHomeSegment",
+        "category": "Services",
+        "onSitemap": true
+    },
+
+    "Sitemap": {
+        "url": "sitemap.html",
+        "category": "Help"
+    },
+
+    "Privacy Policy": {
+        "category": "Resources"
+    },
+
+    "Terms and Conditions": {
+        "category": "Resources"
+    },
+
+    "Cookie Policy": {
+        "category": "Resources"
+    },
+
+    "Accessibility Statement": {
+        "category": "Resources"
+    }
 }
