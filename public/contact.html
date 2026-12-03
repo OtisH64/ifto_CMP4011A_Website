@@ -29,7 +29,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
         <script src="scripts/app.js" defer></script>
-
+        <script src="scripts/content.js" defer></script>
     
     </head>
     <body>
@@ -58,51 +58,54 @@
 
         <main>
             <section id="contactUsHomeSegment">
-                <h2>Contact Us</h2>
+                <!-- <h2>Contact Us</h2> -->
                 <form id = "contactForm" method="post" action ="/contactSubmit">
                     <div>
-                        <label class="contactInputLabel" for="firstNameContact">First Name</label>
+                        <label class="contactInputLabel" for="firstNameContact" id="firstNameLabel"></label>
                         <input class="oneLineContact" id="firstNameContact" type="text" name="firstName" required>
                     </div>
 
                     <div>
-                        <label class="contactInputLabel" for="lastNameContact">Last Name</label>
+                        <label class="contactInputLabel" for="lastNameContact" id="lastNameLabel"></label>
                         <input class="oneLineContact" id="lastNameContact" type="text" name="lastName" required>
                     </div>
 
                     <div>
-                        <label class="contactInputLabel" for="emailContact">Email Address</label>
+                        <label class="contactInputLabel" for="emailContact" id="emailLabel"></label>
                         <input class="oneLineContact" id="emailContact" type="email" name="email" required>
                     </div>
 
                     <div>
-                        <label class="contactInputLabel" for="messageBoxAreaContact">Your Message</label>
+                        <label class="contactInputLabel" for="messageBoxAreaContact" id="messageLabel"></label>
                         <textarea class="messageBoxContact" id="messageBoxAreaContact" name="message" required></textarea>
                     </div>
                     <p id="contactConfirmMessage"></p>
                     <input class="contactSubmit" type="submit" value="Send">
                 </form>
             </section>
-            <section id ="FAQsegment">
-                <h2>Frequently Asked Questions</h2>
+
+            <section id="FAQsegment">
+                <!-- <h2>Frequently Asked Questions</h2>
+
                 <details class="FAQbutton">
-                            <summary>What is the purpose of IFTO?</summary>
-                            <p>IFTOs goal is to develop more sustainable practices across the UK</p>
-                        </details>
+                    <summary>What is the purpose of if.to?</summary>
+                    <p>if.to's goal is to develop more sustainable practices across the UK</p>
+                </details>
+                
                 <details class="FAQbutton">
-                            <summary>What work is IFTO doing?</summary>
-                            <p>We are working on several different areas such as sustainable cities, life below water, and clean energy.</p>
-                        </details>
+                    <summary>What work is if.to doing?</summary>
+                    <p>We are working on several different areas such as sustainable cities, life below water, and clean energy.</p>
+                </details>
+                
                 <details class="FAQbutton">
-                            <summary>How can I get involved with IFTO?</summary>
-                            <p>You can get involved by volunteering, donating, or participating in our events and initiatives.</p>
-                        </details>
+                    <summary>How can I get involved with if.to?</summary>
+                    <p>You can get involved by volunteering, donating, or participating in our events and initiatives.</p>
+                </details> -->
             </section>
             
-
-
         </main>
-<footer>
+
+        <footer>
             <p id="footerTitle">if.to</p>
             <div id="footerLinks">
                 <section>

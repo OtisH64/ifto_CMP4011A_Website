@@ -1,0 +1,29 @@
+[
+    {
+        "name": "Sustainable Cities",
+        "image": "resources/images/pexels-liuuu-_61-2383408-32630838.jpg",
+        "backgroundImage": "resources/images/pexels-anh-nguyen-517648218-40305429.jpg",
+        "data": {
+            "url": "sustainableCities.html"
+        }
+    },
+
+    {
+        "name": "Clean Energy",
+        "image": "resources/images/pexels-hoinommm-20581387.jpg",
+        "backgroundImage": "resources/images/pexels-skylake-18829033.jpg",
+        "data": {
+            "url": "cleanEnergy.html"
+        }
+    },
+
+    {
+        "name": "Life Below Water",
+        "image": "resources/images/pexels-merilisdayoff-26764712.jpg",
+        "backgroundImage": "resources/images/pexels-maahidphotos-4747780.jpg",
+        "data": {
+            "url": "lifeBelowWater.html"
+        }
+    }
+
+]
