@@ -162,3 +162,14 @@ nav #navBarFlyout ul li a{
     }
     
 }
+
+/* Providing scaling for larger screens */
+@media only screen and (min-width: 1800px)
+{
+    nav #navBar{
+        width: 65%;
+    }
+    nav #navBarFlyout ul li a{
+        font-size: 60px;
+    }
+}

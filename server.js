@@ -21,7 +21,7 @@ app.use(express.json({ limit: "10kb" }));
 //Importing rate limit to set a max amount of requests a user can make
 //Limits how many requests can be made to the server in general (e.g. resetting a page)
 const limiter = rateLimit({
-    max: 200,
+    max: 1000,
     windowMs: 60 * 60 * 1000, 
     message: "Too many requests"
 });
