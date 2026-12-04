@@ -126,19 +126,20 @@ if (newsletterForm && newsletterEmail && newsletterFirstname && newsletterLastna
         fetch('/newsletterSubmit', {
 			method: 'POST',
 			headers: newsletterRequestHeaders, 
-			body: JSON.stringify(newsletterFormBody)})
-			.then(response => {
-                if (!response.ok) {
-                    throw new Error ("Newsetter registration failed");
-                }
-                return response.json();
-            })
-			.then((responsedata) => {
-				console.log(responsedata);
-				document.getElementById("confirmMessage").textContent = 
-                    `* Hi ${responsedata.firstname}, your newsletter registration has been submitted, 
-                    we will email you at ${responsedata.email}`;
-		})
+			body: JSON.stringify(newsletterFormBody)
+        })
+        .then(response => {
+            if (!response.ok) {
+                throw new Error ("Newsetter registration failed");
+            }
+            return response.json();
+        })
+        .then((responsedata) => {
+            console.log(responsedata);
+            document.getElementById("confirmMessage").textContent = 
+                `* Hi ${responsedata.firstname}, your newsletter registration has been submitted, 
+                we will email you at ${responsedata.email}`;
+        })
         .catch( () => {
             document.getElementById("confirmMessage").textContent = 
                     "* Registration failed. Please try again";
@@ -189,21 +190,20 @@ if (contactForm && contactEmail && contactFirstname && contactLastname &&
         fetch('/contactSubmit', {
 			method: 'POST',
 			headers: contactRequestHeaders, 
-			body: JSON.stringify(contactFormBody)})
-			.then(response => {
-                if (!response.ok){
-                    throw new Error ("Failed to submit message")
-                }
-                return response.json();
-            })
-			.then((responsedata) => {
-				console.log(responsedata);
-				document.getElementById("contactConfirmMessage").textContent = 
-                    `* Hi ${responsedata.firstname}, your message has been submitted, 
-                    we will reply to you at ${responsedata.email}`
-            
-                
-		})
+			body: JSON.stringify(contactFormBody)
+        })
+        .then(response => {
+            if (!response.ok){
+                throw new Error ("Failed to submit message")
+            }
+            return response.json();
+        })
+        .then((responsedata) => {
+            console.log(responsedata);
+            document.getElementById("contactConfirmMessage").textContent = 
+                `* Hi ${responsedata.firstname}, your message has been submitted, 
+                we will reply to you at ${responsedata.email}`         
+        })
         .catch(() => {
             document.getElementById("contactConfirmMessage").textContent = 
                     "Message failed to send. Please try again";
