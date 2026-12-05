@@ -1,11 +1,9 @@
 const express = require("express");
-const { default: rateLimit } = require("express-rate-limit");
+const rateLimit = require("express-rate-limit");
 const app = express();
 const port = 8080;
 const path = require('path');
 
-
-app.use(express.static("public"));
 app.use(express.json());
 
 //DoS Attack prevention - limiting size of data transfer
@@ -16,19 +14,22 @@ app.use(express.json({ limit: "10kb" }));
 
 //Importing rate limit to set a max amount of requests a user can make
 //Limits how many requests can be made to the server per IP address (e.g. resetting a page)
-// const limiter = rateLimit({
-//     max: 5,
-//     windowMs: 60 * 1000, 
-//     message: "Too many requests"
-// });
-//app.use(limiter);
+const limiter = rateLimit({
+    limit: 500,
+    windowMs: 60 * 1000, 
+    message: "Too many requests"
+});
+app.use(limiter);
 
 const formLimiter = rateLimit({
-    max: 5,
+    limit: 5,
     windowMs: 60 * 60 * 1000, 
     message: "Too many requests",
 });
 
+
+
+app.use(express.static("public"));
 
 app.get("/", (req, res) => {
     res.sendFile(path.join(__dirname, "public", "index.html"), (err)=>{
