@@ -1,27 +1,27 @@
 {
     "Home": {
-        "url": "index.html",
+        "url": "/",
         "category": "Site Pages",
         "onNavbar": true,
         "onSitemap": true
     },
 
     "Our Team": {
-        "url": "team.html",
+        "url": "/team",
         "category": "Site Pages",
         "onNavbar": true,
         "onSitemap": true
     },
 
     "About Us": {
-        "url": "about.html",
+        "url": "/about",
         "category": "Site Pages",
         "onNavbar": true,
         "onSitemap": true
     },
 
     "Goals": {
-        "url": "goals.html",
+        "url": "/goals",
         "category": "Site Pages",
         "onNavbar": true,
         "onSitemap": true,

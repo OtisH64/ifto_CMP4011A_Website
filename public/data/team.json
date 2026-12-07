@@ -1,26 +1,36 @@
-[
-    {
-        "name": "Filip",
-        "img": "resources/images/filip.jpg",
-        "description": "Filip Rodak<br/>ID: 9485948753<br/>Resposible for:<br/>- Team page<br/>- Goals summary page<br/>- JSONification",
-        "align": "left"
+{
+    "meta": {
+        "title": "if.to - Our Team"
     },
-    {
-        "name": "Otis",
-        "img": "resources/images/otis.jpg",
-        "description": "hi im otis",
-        "align": "right"
+    "hero": {
+        "title": "Our Team",
+        "imageSrc": "resources/images/groupm2_team_photo.jpeg",
+        "imageAlt": "An image of the members behind the if.to organisation"
     },
-    {
-        "name": "Isaac",
-        "img": "resources/images/isaac.png",
-        "description": "hi im isaac",
-        "align": "left"
-    },
-    {
-        "name": "Tommy",
-        "img": "resources/images/tommy.png",
-        "description": "hi im tommy",
-        "align": "right"
-    }
-]
+    "members": [
+        {
+            "name": "Filip",
+            "description": "Project Resposibilities\n- Team Page\n - Initial Goal Page",
+            "imageSrc": "resources/images/filip.jpg",
+            "imageAlt": "Team member photo of Filip"
+        },
+        {
+            "name": "Otis",
+            "description": "Project Resposibilities\n- Home Page\n - Sustainable Cities Page",
+            "imageSrc": "resources/images/otis.jpg",
+            "imageAlt": "Team member photo of Otis"
+        },
+        {
+            "name": "Isaac",
+            "description": "Project Resposibilities\n- Contact Page\n - Clean Energy Page",
+            "imageSrc": "resources/images/isaac.png",
+            "imageAlt": "Team member photo of Isaac"
+        },
+        {
+            "name": "Tommy",
+            "description": "Project Resposibilities\n- About Us Page\n - Life Below Water Page",
+            "imageSrc": "resources/images/tommy.png",
+            "imageAlt": "Team member photo of Tommy"
+        }
+    ]
+}

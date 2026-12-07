@@ -1,0 +1,42 @@
+{
+    "meta": {
+        "title": "if.to - Sitemap"
+    },
+    "sitemap": {
+        "title": "Sitemap"
+    }, 
+    "sitemapContent": [
+        {
+            "linkLabel": "Home",
+            "linkHref": "/"
+        },
+        {
+            "linkLabel": "Our Team",
+            "linkHref": "/team"
+        },
+        {
+            "linkLabel": "About Us",
+            "linkHref": "/about"
+        },
+        {
+            "linkLabel": "Goals",
+            "linkHref": "/goals"
+        },
+        {
+            "linkLabel": "Sustainable Cities",
+            "linkHref": "/sustainableCities"
+        },
+        {
+            "linkLabel": "Life Below Water",
+            "linkHref": "/lifeBelowWater"
+        },
+        {
+            "linkLabel": "Clean Energy",
+            "linkHref": "/cleanEnergy"
+        }, 
+        {
+            "linkLabel": "Contact Us",
+            "linkHref": "/contact"
+        }
+    ]
+}

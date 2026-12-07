@@ -16,19 +16,6 @@ window.addEventListener("scroll", () => {
 })
 
 
-// -- Specific Goal Page Blur Image on scroll --
-
-let specificGoalContainer = document.querySelector(".specificGoalMainImageContainer");
-
-if(specificGoalContainer){
-    window.addEventListener("scroll", () => {
-        let num = (window.scrollY/window.innerHeight)*5;
-        specificGoalContainer.style.filter = 'blur('
-        + num + 'px)'
-    });
-}
-
-
 // -- Flyout Hamburger Menu --
 
 const hamburgerMenu = document.getElementById('hamburger');
@@ -88,7 +75,6 @@ flyoutmenu.addEventListener('click', () => {
     document.documentElement.style.overflowY = "";
     document.body.style.overflowY = "";
 });
-
 
 
 // -- Home page newsletter form submit --
@@ -215,5 +201,18 @@ if (contactForm && contactEmail && contactFirstname && contactLastname &&
             contactLastname.disabled = false;
             contactMessageBox.disabled = false;
         });
+    });
+}
+
+
+// -- Specific Goal Page Blur Image on scroll --
+
+let specificGoalContainer = document.querySelector(".specificGoalMainImageContainer");
+
+if(specificGoalContainer){
+    window.addEventListener("scroll", () => {
+        let num = (window.scrollY/window.innerHeight)*5;
+        specificGoalContainer.style.filter = 'blur('
+        + num + 'px)'
     });
 }

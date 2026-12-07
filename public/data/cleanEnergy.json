@@ -1,0 +1,74 @@
+{
+    "meta": {
+        "title": "if.to - Clean Energy"
+    },
+    "hero": {
+        "title": "Affordable and Clean Energy", 
+        "text": "Energy powers so much of what we do. it runs our cities, our farms and so much more. with fossil fuels speeding our planet into crisis with rising global temperatures, time is running out for humans to find a more sustainable, more reliable clean alternative. that's why we must stive to innovate and power our future.",
+        "imageSrc": "resources/images/pexels-aliakdemir-30037320.jpg",
+        "imageAlt": "An image of a wind turbine"
+    },
+    "targetsTitle": {
+        "title": "Targets"
+    },
+    "targets": [
+        {
+            "subTitle": "7.1", 
+            "information": "By 2030, ensure universal access to affordable, reliable and modern energy services"
+        },
+        {
+            "subTitle": "7.2", 
+            "information": "By 2030, increase substantially the share of renewable energy in the global energy mix"
+        },
+        {
+            "subTitle": "7.3", 
+            "information": "By 2030, double the global rate of improvement in energy efficiency"
+        },
+        {
+            "subTitle": "7.a", 
+            "information": "By 2030, enhance international cooperation to facilitate access to clean energy research and technology, and promote investment in energy infrastructure and clean energy technology"
+        },
+        {
+            "subTitle": "7.b", 
+            "information": "By 2030, expand infrastructure and upgrade technology for supplying modern and sustainable energy services for all in developing countries in accordance with their respective programmes of support"
+        }
+    ], 
+    "energyStatsTitle": {
+        "title": "Energy Statistics"
+    },
+    "energyStats": [
+        {
+            "subTitle": "7", 
+            "information": "Gt CO2 emissions reduced from doubling energy efficiency by 2030"
+        },
+        {
+            "subTitle": "1.800 bn", 
+            "information": "USD annual investment needed to double energy effiency by 2030"
+        },
+        {
+            "subTitle": "4.5m", 
+            "information": "Additional jobs created by 2030"
+        }
+    ], 
+    "futureEnergyHeader": {
+        "title": "Future of Clean Energy", 
+        "subTitle": "How we can help achieve a more sustainable future?"
+    },
+    "futureEnergyEntries": [
+        {
+            "imageSrc": "resources/images/pexels-michael-pointner-134459625-18306342.jpg",
+            "imageAlt": "An image of a solar panel",
+            "text": "Solar farms are large areas of panels that capture energy from sunlight. these panels covert this sunlight into electricity providing a renewable source of power without releasing harmful emissions."
+        },
+        {
+            "imageSrc": "resources/images/pexels-paul-voie-9869132.jpg",
+            "imageAlt": "An image of a wind turbine",
+            "text": "Wind farms generate electricity using the power of the wind. as their blades turn a generator coverts their movement into clean, renewable energy."
+        },
+        {
+            "imageSrc": "resources/images/pexels-orlando-s-197680330-35259449.jpg",
+            "imageAlt": "An image of a hydroelectric dam",
+            "text": "Using the flow of water, large turbines connected to generators are turned converting the energy of the sea into clean and renewable electricity."
+        }
+    ]
+}

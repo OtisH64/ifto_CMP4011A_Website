@@ -1,38 +1,30 @@
-[
-    {
-        "name": "Sustainable Cities",
-        "image": "resources/images/pexels-liuuu-_61-2383408-32630838.jpg",
-        "backgroundImage": "resources/images/pexels-anh-nguyen-517648218-40305429.jpg",
-        "data": {
-            "url": "sustainableCities.html",
-            "heroImage": "resources/images/chris_czermak_sustainable_city.jpg",
-            "heroImageAlt": "An image of a sustainable city",
-            "description": "bla bla bla something something veritope something"
-        }
+{
+    "meta": {
+        "title": "if.to - Our Goals"
     },
-
-    {
-        "name": "Clean Energy",
-        "image": "resources/images/pexels-hoinommm-20581387.jpg",
-        "backgroundImage": "resources/images/pexels-skylake-18829033.jpg",
-        "data": {
-            "url": "cleanEnergy.html",
-            "heroImage": "resources/images/pexels-aliakdemir-30037320.jpg",
-            "heroImageAlt": "An image of a wind turbine",
-            "description": "bla bla bla something something veritope something"
-        }
+    "header": {
+        "title": "Our Goals",
+        "text": "At if.to, our focus is on 3 of the UN Sustainable Development Goals. Click on a card to read about how we are working towards these goals."
     },
+    "goals": [
+        {
+            "title": "Sustainable Cities",
+            "imageSrc": "resources/images/pexels-liuuu-_61-2383408-32630838.jpg",
+            "imageAlt": "An image of a modern city skyline.",
+            "imageHref": "/sustainableCities"
+        },
+        {
+            "title": "Life Below Water",
+            "imageSrc": "resources/images/pexels-merilisdayoff-26764712.jpg",
+            "imageAlt": "An image of a turtle swimming underwater",
+            "imageHref": "/lifeBelowWater"
 
-    {
-        "name": "Life Below Water",
-        "image": "resources/images/pexels-merilisdayoff-26764712.jpg",
-        "backgroundImage": "resources/images/pexels-maahidphotos-4747780.jpg",
-        "data": {
-            "url": "lifeBelowWater.html",
-            "heroImage": "resources/images/franziska_stier-underwater.jpg",
-            "heroImageAlt": "An image of fish swimming under water",
-            "description": "Our oceans cover most of our planet, feed billions of people and produce much of the oxygen we breathe. But plastic, warming waters and overfishing are pushing marine life to its limits. Life Below Water is about protecting the seas so they can keep protecting us."
+        },
+        {
+            "title": "Clean Energy",
+            "imageSrc": "resources/images/pexels-hoinommm-20581387.jpg",
+            "imageAlt": "An image of a set of wind turbines",
+            "imageHref": "/cleanEnergy"
         }
-    }
-
-]
+    ]
+}

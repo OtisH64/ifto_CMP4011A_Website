@@ -1,0 +1,63 @@
+{
+    "meta": {
+        "title": "if.to - Home"
+    },
+    "hero": {
+        "title": "if.to",
+        "subtitle": "Investing for\nTommorow's Outcome",
+        "goalsLinkLabel": "See Our Goals >",
+        "goalsLinkSrc": "/goals",
+        "videoSrc": "resources/videos/iftoHeaderVideo.mp4"
+    }, 
+    "intro": {
+        "title": "A sustainable future starts with us",
+        "text": "At if.to, we're dedicated to restoring marine ecosystems, helping cities to become more sustainable and progressing in the development of clean energy.",
+        "imageSrc": "resources/images/sustainability.svg",
+        "imageAlt": "An image depicting sustainability"
+    }, 
+    "linkCards": [
+        {
+            "title": "Meet the team",
+            "imageSrc": "resources/images/groupm2_team_photo.jpeg", 
+            "imageAlt": "An image of the team members behind ifto",
+            "text": "Discover more about the members behind if.to's climate movement.",
+            "linkLabel": "Our Team ->",
+            "linkHref": "/team"
+        },
+        {
+            "title": "About Us",
+            "imageSrc": "resources/images/pexels_turtle_1866808.jpg", 
+            "imageAlt": "An image of a tutrle underwater",
+            "text": "Find out more about if.to, including our journey as a non-profit organisation.",
+            "linkLabel": "Read More ->",
+            "linkHref": "/about"
+        }
+    ],
+    "homeContact": {
+        "title": "Contact Us", 
+        "text": "Have a question about if.to and want to get in touch?", 
+        "linkLabel": "Contact Us",
+        "linkHref": "/contact",
+        "subText": "...or email us directly at",
+        "subEmail": "info@ifto.com"
+    }, 
+    "homeFAQ": {
+        "title": "FAQs", 
+        "text": "See frequently asked questions by other members of the public...", 
+        "linkLabel": "FAQs", 
+        "linkHref": "/contact#FAQsegment"
+    },
+    "newsletter": {
+        "imageSrc": "resources/images/sustainable_city_CalvinSeng.png",
+        "imageAlt": "An image of a sustainable city", 
+        "superTitle": "Want to receive updates about current\nnews and events?", 
+        "title": "Sign Up for our Newsletter", 
+        "emailLabel": "Email Address", 
+        "firstNameLabel": "First Name",
+        "lastNameLabel": "Last Name", 
+        "buttonLabel": "Sign Up",
+        "tosLabel": "I agree to the ", 
+        "tosLabelLink": "terms and services agreement"
+    }
+
+}

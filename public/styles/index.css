@@ -48,6 +48,7 @@ main #homePageVideoContainer #videoTitleContainer #videoSubtitle{
     font-size: 38px;
     color: #FFFFFA;
     text-shadow: 0 0 50px #00000081;
+    white-space: pre-line;
 }
 
 main #homePageVideoContainer #videoTitleContainer #videoGoalsLink{
@@ -197,17 +198,25 @@ main section section .homeBoxSmall p{
     margin-top: 20px;
 }
 
-main section section .homeBoxSmall button{
+main section section .homeBoxSmall .homeBoxSmallLinkContainer{
     background-color: #043E5F;
     padding: 10px 30px 10px 30px;
+    margin-top: 30px;
+    border-radius: 15px;
+    width: 150px;
+    border: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main section section .homeBoxSmall a{
     font-family: "Poppins", sans-serif;
     font-optical-sizing: auto;
     font-weight: 600;
     font-size: 20px;
     color: #FFFFFA;
-    margin-top: 30px;
-    border-radius: 15px;
-    border: 0;
+    text-decoration: none;
 }
 
 @media only screen and (max-width: 1330px){
@@ -421,6 +430,7 @@ main #newsletterHomeSegment article#newsletterDetails h3{
     text-align: center;
     color: #000000;
     margin-top: 60px;
+    white-space: pre-line;
 }
 
 main #newsletterHomeSegment article#newsletterDetails h2{
@@ -568,10 +578,17 @@ main #newsletterHomeSegment article#newsletterDetails form #tosAgreement label{
     margin-top: 1px;
 }
 
-main #newsletterHomeSegment article#newsletterDetails form #tosAgreement label a{
+main #newsletterHomeSegment article#newsletterDetails form #tosAgreement a{
     font-style: italic;
     text-decoration: underline;
     cursor: pointer;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 12px;
+    display: inline;
+    margin-top: 1px;
+    margin-left: 4px;
 }
 
 @media only screen and (max-width: 950px){

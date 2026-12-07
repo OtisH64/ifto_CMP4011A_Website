@@ -1,0 +1,84 @@
+{
+    "meta": {
+        "title": "if.to - Sustainable Cities"
+    },
+    "hero": {
+        "title": "Sustainable Cities", 
+        "text": "Cities are home to Billions of people across the globe, they are the beating heart of civilisation. But rapid growth, mass carbon emissions and ever rising energy consumption means cities are becoming toxic for our world. that's why we must build sustainable cities to provide a cleaner, greener and safer place to live.",
+        "imageSrc": "resources/images/chris_czermak_sustainable_city.jpg",
+        "imageAlt": "An image of a sustainable city"
+    },
+    "intro": {
+        "title": "How does if.to help our cities?",
+        "text": "We support greener urban spaces, reducing pollution and encouraging a more eco-friendly way of life. through collaboration with our partners we also strive to innovate and create new ways of building sustainable cities."
+    },
+    "impact": {
+        "superTitle": "Our Impact", 
+        "title": "Measuring Success",
+        "imageSrc": "resources/images/aknazar_arysbek_sustainable_city.jpg",
+        "imageAlt": "An image of a skyscraper surrounded by leaves and branches"
+    },
+    "impactStats": [
+        {
+            "value": "120+",
+            "text": "Cities supported worldwide"
+        },
+        {
+            "value": "£8.7M",
+            "text": "In funding raised to aid sustainable development"
+        }
+    ],
+    "impactLowerStat": {
+        "value": "4.8M",
+        "text": "People Impacted"
+    }, 
+    "timelineHeader": {
+        "title": "A Clear Path to Healthier, Greener Cities", 
+        "subTitle": "A set of illustrated examples of our impactful developments (UK)"
+    },
+    "timelineCards": [
+        {
+            "year": "2021",
+            "title": "Safer cycling routes in Leeds",
+            "description": "We helped add protected bike lanes to make everyday journeys safer and cleaner.",
+            "imageSrc": "resources/images/alain_rouiller_cycling_routes.jpg", 
+            "imageAlt": "An image of a person riding a bike"
+        },
+        {
+            "year": "2023",
+            "title": "Bristol community Solar",
+            "description": "Provided aid to local groups to bring shared solar power to neighborhood buildings.",
+            "imageSrc": "resources/images/manny_becerra_solar_scheme.jpg", 
+            "imageAlt": "An image of a set of solar panels"
+        },
+        {
+            "year": "2025",
+            "title": "Leeds cleaner public transport",
+            "description": "Helped improve bus routes and support funding for electric buses, reducing emissions from everyday journeys.",
+            "imageSrc": "resources/images/fiona_feng_transport_scheme.jpg", 
+            "imageAlt": "An image of a green bus"
+        },
+        {
+            "year": "2022",
+            "title": "Glasgow cleaner heating",
+            "description": "Funded community buildings to improve energy efficiency and switch to low-carbon heating.",
+            "imageSrc": "resources/images/alpha_innotec_heating_scheme.jpg", 
+            "imageAlt": "An image of a set of heating units"
+        },
+        {
+            "year": "2025",
+            "title": "Greener streets in Norwich",
+            "description": "Planted trees in green lacking areas to provide shade and improve public spaces.",
+            "imageSrc": "resources/images/jonathan_j_castellon_greener_streets_scheme.jpg", 
+            "imageAlt": "An image of a road with trees at bordering side"
+        }
+    ],
+    "contact": {
+        "title": "Lets make your city more sustainable", 
+        "text": "Planning a project or exploring what's possible for your community? Contact our team to discuss support for your city and let us help you put your plans into action.", 
+        "linkLabel": "Get in touch", 
+        "linkHref": "/contact", 
+        "imageSrc": "resources/images/gabor_molnar_sustainable_city.jpg", 
+        "imageAlt": "An upwards view of a sustainable city"
+    }
+}

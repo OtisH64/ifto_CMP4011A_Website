@@ -1,0 +1,121 @@
+{
+    "meta": {
+        "title": "if.to - Life Below Water"
+    },
+    "hero": {
+        "title": "Life Below Water", 
+        "text": "Our oceans cover most of our planet, feed billions of people and produce much of the oxygen we breathe. But plastic, warming waters and overfishing are pushing marine life to its limits. Life Below Water is about protecting the seas so they can keep protecting us.",
+        "imageSrc": "resources/images/franziska_stier-underwater.jpg",
+        "imageAlt": "An image of fish swimming under water"
+    },
+    "intro": {
+        "title": "The ocean in numbers"
+    },
+    "statistics": [
+        {
+            "value": "70%",
+            "text": "of the Earth's surface is covered by ocean"
+        },
+        {
+            "value": "1 in 3",
+            "text": "fish stocks are being caught faster then they can recover"
+        },
+        {
+            "value": "11m",
+            "text": "tonnes of plastic wash into the sea every year"
+        },
+        {
+            "value": "50%",
+            "text": "of the world's coral reefs have been damaged or lost"
+        }
+    ], 
+    "threatsTitle": {
+        "title": "What's threatening our oceans?"
+    },
+    "threats": [
+        {
+            "imageSrc": "resources/images/naja_bertolt_jensen_underwater.jpg",
+            "imageAlt": "Plastic Ocean",
+            "subtitle": "Plastic Pollution",
+            "description": "Bags, bottles and packaging don't disappear when we throw them away. Much of it ends up in rivers and then the sea, where it breaks down into tiny microplastics. Turtles mistake bags for jellyfish, seabirds feed plastic to their chicks, and microplastics have now been found in the deepest parts of the ocean."
+        },
+        {
+            "imageSrc": "resources/images/joan_li_underwater.jpg",
+            "imageAlt": "Coral Bleaching",
+            "subtitle": "Warming Seas",
+            "description": "The ocean absorbs a huge amount of the carbon dioxide and heat we release, and it's changing the water. Warmer seas cause corals to turn white and die in a process called bleaching, while more acidic water makes it harder for shellfish and corals to build their shells and skeletons."
+        },
+        {
+            "imageSrc": "resources/images/paul_einerhand_underwater.jpg",
+            "imageAlt": "Fishing Trawler",
+            "subtitle": "Overfishing",
+            "description": "Modern fishing fleets can catch fish far faster than populations can grow back. Huge nets also trap dolphins, sharks and turtles by accident, and some methods drag along the seabed, destroying habitats that took centuries to form. Without change, many popular fish species could collapse."
+        }
+    ],
+    "targetsTitle": {
+        "title": "The targets"
+    },
+    "targets": [
+        {
+            "summary": "14.1 Reduce Marine Pollution",
+            "description": "Cut the amount of plastic, sewage and chemical waste reaching the sea, especially from rivers and coastal towns."
+        }, 
+        {
+            "summary": "14.2 Protect Coastal Ecosystems",
+            "description": "Look after mangroves, seagrass meadows and reefs, which shelter young fish and protect coastlines from storms."
+        },
+        {
+            "summary": "14.3 Tackle Ocean Acidification",
+            "description": "Reduce carbon emissions and monitor ocean chemistry so we can understand and slow the changes happening below the surface."
+        },
+        {
+            "summary": "14.4 End Overfishing",
+            "description": "Set fair catch limits, stop illegal fishing and give fish populations the time they need to recover."
+        },
+        {
+            "summary": "14.5 Create Marine Protected Areas",
+            "description": "Set aside areas of ocean where fishing and drilling are limited, giving wildlife a safe place to thrive."
+        },
+        {
+            "summary": "14.6 Stop Harmful Fishing Subsidies",
+            "description": "End government payments that encourage fleets to fish more than the ocean can handle."
+        },
+        {
+            "summary": "14.7 Support Island Communities",
+            "description": "Help small island nations earn a fair living from fishing and tourism without damaging their seas."
+        },
+        {
+            "summary": "14.a Invest in Ocean Science",
+            "description": "Fund research and share technology so every country can study and protect its own waters."
+        },
+        {
+            "summary": "14.b Back Small-Scale Fishers",
+            "description": "Make sure local fishing families can access the sea and sell their catch, rather than being pushed out by large fleets."
+        },
+        {
+            "summary": "14.c Strengthen Ocean Law",
+            "description": "Encourage countries to sign up to and enforce international agreements that protect the high seas."
+        }
+    ],
+    "progressTitle": {
+        "title": "Our progress so far"
+    },
+    "progress": [
+        {
+            "year": "2022",
+            "information": "if.to held its first beach clean-up in Norfolk. Over 40 volunteers collected more than 300kg of litter in a single afternoon."
+        },
+        {
+            "year": "2023",
+            "information": "We launched our Plastic-Free Schools workshop, teaching over 2,000 pupils how their everyday choices affect the ocean."
+        },
+        {
+            "year": "2024",
+            "information": "We partnered with local fishmongers and restaurants to promote sustainably caught seafood across East Anglia."
+        },
+        {
+            "year": "2025",
+            "information": "Our #SaveOurSeas online campaign reached over 100,000 people and encouraged thousands to cut down on single-use plastic."
+        }
+    ]
+}

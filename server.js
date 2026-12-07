@@ -59,21 +59,21 @@ app.get("/goals", (req, res) => {
     });
 });
 
-app.get("/goals/sustainablecities", (req, res) => {
+app.get("/sustainableCities", (req, res) => {
     res.sendFile(path.join(__dirname, "public", "sustainableCities.html"), (err)=>{
         if (err)
             console.log(err);
     });
 });
 
-app.get("/goals/lifebelowwater", (req, res) => {
+app.get("/lifeBelowWater", (req, res) => {
     res.sendFile(path.join(__dirname, "public", "lifeBelowWater.html"), (err)=>{
         if (err)
             console.log(err);
     });
 });
 
-app.get("/goals/cleanenergy", (req, res) => {
+app.get("/cleanEnergy", (req, res) => {
     res.sendFile(path.join(__dirname, "public", "cleanEnergy.html"), (err)=>{
         if (err)
             console.log(err);

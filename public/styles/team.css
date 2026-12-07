@@ -84,7 +84,7 @@ main #teamMembersContainer .teamMember img {
     position: absolute;
 }
 
-main #teamMembersContainer .teamMember h1 {
+main #teamMembersContainer .teamMember h2 {
     font-family: "Inclusive Sans", sans-serif;
     font-weight: 700;
     font-size: 70px;
@@ -109,7 +109,7 @@ main #teamMembersContainer .teamMember.left img {
     left: 5cqh;
 }
 
-main #teamMembersContainer .teamMember.left h1 {
+main #teamMembersContainer .teamMember.left h2 {
     text-align: left;
 
     top: 10%;
@@ -118,7 +118,7 @@ main #teamMembersContainer .teamMember.left h1 {
 
 main #teamMembersContainer .teamMember.left p {
     text-align: left;
-
+    white-space: pre-line;
     top: 50%;
     left: calc(5cqh + 400px);
     right: 10%;
@@ -131,7 +131,7 @@ main #teamMembersContainer .teamMember.right img {
     right: 5cqh;
 }
 
-main #teamMembersContainer .teamMember.right h1 {
+main #teamMembersContainer .teamMember.right h2 {
     text-align: right;
 
     top: 10%;
@@ -140,7 +140,7 @@ main #teamMembersContainer .teamMember.right h1 {
 
 main #teamMembersContainer .teamMember.right p {
     text-align: right;
-
+    white-space: pre-line;
     top: 50%;
     right: calc(5cqh + 400px);
     left: 10%;
@@ -197,7 +197,7 @@ main #teamMembersContainer .teamMember.right p {
         height: 60cqw;
     }
 
-    main #teamMembersContainer .teamMember:is(.left, .right) h1 {
+    main #teamMembersContainer .teamMember:is(.left, .right) h2 {
         text-align: center;
 
         top: calc(5% + 60cqw);
@@ -207,7 +207,7 @@ main #teamMembersContainer .teamMember.right p {
 
     main #teamMembersContainer .teamMember:is(.left, .right) p {
         text-align: center;
-
+        white-space: pre-line;
         top: calc(20% + 60cqw);
         right: 10%;
         left: 10%;

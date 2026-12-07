@@ -1,0 +1,43 @@
+{
+    "meta": {
+        "title": "if.to - About"
+    },
+    "hero": {
+        "title": "About Us",
+        "text": "We're if.to, short for Investing For Tomorrow's Outcome. We're a small team on a big mission: helping people understand, and act on, the challenges facing our oceans, our cities and our energy.",
+        "imageSrc": "resources/images/camylla_battani_aboutUsPage.jpg", 
+        "imageAlt": "A group of people placing their hands in the middle"
+    },
+    "aboutIntro": {
+        "title": "Who we are",
+        "textPara1": "if.to started in 2018, when a group of students in Norwich realised that most people had heard of climate change but had no idea what they could actually do about it. What began as a single beach clean-up on the Norfolk coast has grown into a not-for-profit organisation running events, school workshops and online campaigns across East Anglia.", 
+        "textPara2": "We focus on three of the UN's Sustainable Development Goals: Life Below Water, Sustainable Cities and Clean Energy. We believe they're closely connected, and that small changes made by lots of people can add up to something big.",
+        "imageSrc": "resources/images/zac_wolff_aboutUsPage.jpg",
+        "imageAlt": "An image of a windfarm"
+    },
+    "backgroundInfoTitle": {
+        "title": "What drives us"
+    },
+    "backgroundInfoCards": [
+        {
+            "title": "Our Mission",
+            "text": "To make sustainability simple to understand and easy to act on, by turning big global goals into small everyday steps anyone can take."
+        },
+        {
+            "title": "Our Vision",
+            "text": "A future where clean energy powers our homes, our cities are built for both people and nature, and our oceans are full of life again."
+        },
+        {
+            "title": "Our Values",
+            "text": "We're honest about the problems and positive about the solutions, and we believe everyone, whatever their age or background, has a part to play."
+        }
+    ],
+    "getInvolved": {
+        "title": "Want to get involved?",
+        "text": "Whether you'd like to volunteer at an event, bring a workshop to your school or just ask us a question, we'd love to hear from you.",
+        "contactLinkLabel": "Contact Us",
+        "contactLinkHref": "/contact",
+        "teamLinkLabel": "Meet the Team",
+        "teamLinkHref": "/team"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "meta": {
+        "title": "if.to - Contact Us"
+    },
+    "contactForm": {
+        "title": "Contact Us",
+        "firstname": "First Name",
+        "lastname": "Last Name", 
+        "emailAddress": "Email Address",
+        "message": "Your Message", 
+        "buttonLabel": "Send"
+    },
+    "FAQsTitle": {
+        "title": "Frequently Asked Questions"
+    },
+    "FAQsInfo": [
+        {
+            "summary": "What is the purpose of IFTO?",
+            "text": "IFTOs goal is to develop more sustainable practices across the UK"
+        },
+        {
+            "summary": "What work is IFTO doing?",
+            "text": "We are working on several different areas such as sustainable cities, life below water, and clean energy."
+        },
+        {
+            "summary": "How can I get involved with IFTO?",
+            "text": "You can get involved by volunteering, donating, or participating in our events and initiatives."
+        }
+    ]
+}

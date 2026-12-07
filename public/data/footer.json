@@ -1,0 +1,82 @@
+{
+    "footerInfo": {
+        "title": "if.to",
+        "imageSrc": "resources/images/ueaLogo.png",
+        "imageHref": "University Of East Anglia Logo", 
+        "copyright": "© 2026 ifto.com"
+    }, 
+    "footerLinks": [
+        {
+            "title": "Resources", 
+            "links": [
+                {
+                    "linkLabel": "Privacy Policy",
+                    "linkHref": ""
+                },
+                {
+                    "linkLabel": "Terms and Conditions",
+                    "linkHref": ""
+                },
+                {
+                    "linkLabel": "Cookie Policy",
+                    "linkHref": ""
+                },
+                {
+                    "linkLabel": "Accessibility Statement",
+                    "linkHref": ""
+                }
+            ]
+        },
+        {
+            "title": "Site Pages", 
+            "links": [
+                {
+                    "linkLabel": "Home",
+                    "linkHref": "/"
+                },
+                {
+                    "linkLabel": "Our Team",
+                    "linkHref": "/team"
+                },
+                {
+                    "linkLabel": "Goals",
+                    "linkHref": "/goals"
+                },
+                {
+                    "linkLabel": "Sustainable Cities",
+                    "linkHref": "/sustainableCities"
+                },
+                {
+                    "linkLabel": "Life Below Water",
+                    "linkHref": "/lifeBelowWater"
+                },
+                {
+                    "linkLabel": "Clean Energy",
+                    "linkHref": "/cleanEnergy"
+                }
+            ]
+        },
+        {
+            "title": "Services", 
+            "links": [
+                {
+                    "linkLabel": "Newsletter Sign Up",
+                    "linkHref": "/"
+                }
+            ]
+        },
+        {
+            "title": "Help", 
+            "links": [
+                {
+                    "linkLabel": "Contact Us",
+                    "linkHref": "/contact"
+                },
+                {
+                    "linkLabel": "Sitemap",
+                    "linkHref": "/sitemap"
+                }
+            ]
+        }
+    ]
+}

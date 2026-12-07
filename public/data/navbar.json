@@ -1,0 +1,16 @@
+{
+    "navContent": {
+        "title": "if.to", 
+        "homeLinkLabel": "Home",
+        "homeLinkHref": "/",
+        "teamLinkLabel": "Our Team", 
+        "teamLinkHref": "/team",
+        "aboutUsLinkLabel": "About Us",
+        "aboutUsLinkHref": "/about",
+        "goalsLinkLabel": "Goals", 
+        "goalsLinkHref": "/goals",
+        "contactLinkLabel": "Contact", 
+        "contactLinkHref": "/contact",
+        "hamburgerSrc": "resources/images/hamburgerMenu.svg"
+    }
+}
