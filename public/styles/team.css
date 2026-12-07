@@ -50,6 +50,7 @@ main #teamMembersContainer .teamMember {
     background-color: #ffffff;
 
     position: relative;
+    container-type: size;
 }
 
 main #teamMembersContainer .teamMember div {
@@ -106,43 +107,43 @@ main #teamMembersContainer .teamMember p {
 
 main #teamMembersContainer .teamMember.left img {
     top: 10%;
-    left: 5cqh;
+    left: 10cqh;
 }
 
 main #teamMembersContainer .teamMember.left h1 {
     text-align: left;
 
     top: 10%;
-    left: calc(5cqh + 400px);
+    left: calc(85cqh + 50px);
 }
 
 main #teamMembersContainer .teamMember.left p {
     text-align: left;
 
     top: 50%;
-    left: calc(5cqh + 400px);
-    right: 10%;
+    left: calc(85cqh + 50px);
+    right: 10cqh;
 }
 
 /* image on the right */
 
 main #teamMembersContainer .teamMember.right img {
     top: 10%;
-    right: 5cqh;
+    right: 10cqh;
 }
 
 main #teamMembersContainer .teamMember.right h1 {
     text-align: right;
 
     top: 10%;
-    right: calc(5cqh + 400px);
+    right: calc(85cqh + 50px);
 }
 
 main #teamMembersContainer .teamMember.right p {
     text-align: right;
 
     top: 50%;
-    right: calc(5cqh + 400px);
+    right: calc(85cqh + 50px);
     left: 10%;
 }
 
