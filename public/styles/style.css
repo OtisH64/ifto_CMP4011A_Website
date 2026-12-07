@@ -17,49 +17,10 @@ main{
     position: relative;
 }
 
-
-
-/* ----- Page Footer ----- */
-
-/*
-
-made some new footer styles as the old ones were glitchy / didnt appear correctly
-any style that is commented out has been replaced by a new style
-please forgive me for using absolute positions for absolutely everything but it makes my life so much easier as im more familiar with that
-
-- filip
-
-*/
-
-/* footer{
-    background-color: #2978A0;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    padding-bottom: 20px;
-    padding-top: 20px;
-    z-index: 2;
-    /* padding: 30px 10px 0px 40px;
+/* Providing scaling for larger screens */
+@media only screen and (min-width: 1500px)
+{
+    body{
+        zoom: 1.1;
+    }
 }
-
-#footerTitle{
-    display: inline;
-    font-family: "Inclusive Sans", sans-serif;
-    color: #FFFFFA;
-    font-optical-sizing: auto;
-    font-weight: 700;
-    font-size: 70px;
-    margin-top: 40px;
-    margin-left: 40px;
-}
-*/
-
-
-
-
-
-
-
-
-
-

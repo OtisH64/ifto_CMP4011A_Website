@@ -540,6 +540,34 @@ function loadInitialGoals(data) {
     };
 };
 
+//-- goals header --//
+
+function loadGoalsHeader(data) {
+    for (index in data.goals) {
+        let pageData = data.goals[index];
+
+        if (pageData.data.url == data.page) {
+            let heroImageContainer = document.querySelector("#specificGoalMainImageContainer figure");
+            let titleContainer = document.querySelector("#specificGoalMainContainer");
+            let textContainer = document.querySelector("#specificGoalMainTextContainer");
+
+            let heroImage = document.createElement("img");
+            heroImage.src = pageData.data.heroImage;
+            heroImageContainer.appendChild(heroImage);
+
+            let header
+
+            continue;
+        };
+    };
+}
+
+//-- clean energy page --//
+
+function loadCleanEnergy(data) {
+    
+}
+
 //-- load content --//
 
 /*
@@ -621,6 +649,13 @@ let contentList = {
         //     "json": ["data/navigation.json"],
         //     "loader": loadNavbar
         // }
+    ],
+
+    "cleanEnergy.html": [
+        {
+            "json": [],
+            "loader": loadCleanEnergy
+        }
     ]
 };
 
