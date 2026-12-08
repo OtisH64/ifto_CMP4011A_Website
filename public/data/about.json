@@ -4,14 +4,14 @@
     },
     "hero": {
         "title": "About Us",
-        "text": "We're if.to, short for Investing For Tomorrow's Outcome. We're a small team on a big mission: helping people understand, and act on, the challenges facing our oceans, our cities and our energy.",
+        "text": "We're if.to, short for Investing For Tomorrow's Outcome. We're a small team on a big mission: helping people understand, and act on, the challenges facing our oceans, cities and energy.",
         "imageSrc": "resources/images/camylla_battani_aboutUsPage.jpg", 
         "imageAlt": "A group of people placing their hands in the middle"
     },
     "aboutIntro": {
         "title": "Who we are",
-        "textPara1": "if.to started in 2018, when a group of students in Norwich realised that most people had heard of climate change but had no idea what they could actually do about it. What began as a single beach clean-up on the Norfolk coast has grown into a not-for-profit organisation running events, school workshops and online campaigns across East Anglia.", 
-        "textPara2": "We focus on three of the UN's Sustainable Development Goals: Life Below Water, Sustainable Cities and Clean Energy. We believe they're closely connected, and that small changes made by lots of people can add up to something big.",
+        "textPara1": "Our organisation started in 2018, when a group of students in Norwich realised that most people had heard of climate change but had no idea what they could actually do about it. What began as a single beach clean-up on the Norfolk coast has grown into a non-profit organisation running events, school workshops and online campaigns across East Anglia.", 
+        "textPara2": "We focus on three of the United Nations' Sustainable Development Goals: Life Below Water, Sustainable Cities and Clean Energy. We believe that they're closely connected, and that small changes made by lots of people can add up to something big.",
         "imageSrc": "resources/images/zac_wolff_aboutUsPage.jpg",
         "imageAlt": "An image of a windfarm"
     },

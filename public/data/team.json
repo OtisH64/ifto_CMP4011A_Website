@@ -10,25 +10,25 @@
     "members": [
         {
             "name": "Filip",
-            "description": "Project Resposibilities\n- Team Page\n - Initial Goal Page",
+            "description": "Project Responsibilities\n- Team Page\n - Initial Goal Page",
             "imageSrc": "resources/images/filip.jpg",
             "imageAlt": "Team member photo of Filip"
         },
         {
             "name": "Otis",
-            "description": "Project Resposibilities\n- Home Page\n - Sustainable Cities Page",
+            "description": "Project Responsibilities\n- Home Page\n - Sustainable Cities Page",
             "imageSrc": "resources/images/otis.jpg",
             "imageAlt": "Team member photo of Otis"
         },
         {
             "name": "Isaac",
-            "description": "Project Resposibilities\n- Contact Page\n - Clean Energy Page",
+            "description": "Project Responsibilities\n- Contact Page\n - Clean Energy Page",
             "imageSrc": "resources/images/isaac.png",
             "imageAlt": "Team member photo of Isaac"
         },
         {
             "name": "Tommy",
-            "description": "Project Resposibilities\n- About Us Page\n - Life Below Water Page",
+            "description": "Project Responsibilities\n- About Us Page\n - Life Below Water Page",
             "imageSrc": "resources/images/tommy.png",
             "imageAlt": "Team member photo of Tommy"
         }

@@ -4,13 +4,13 @@
     },
     "hero": {
         "title": "Sustainable Cities", 
-        "text": "Cities are home to Billions of people across the globe, they are the beating heart of civilisation. But rapid growth, mass carbon emissions and ever rising energy consumption means cities are becoming toxic for our world. that's why we must build sustainable cities to provide a cleaner, greener and safer place to live.",
+        "text": "Cities are home to billions of people across the globe, they are the beating heart of civilisation. But rapid growth leads to mass carbon emissions and ever rising energy consumption, meaning cities are becoming toxic for our world. That's why we must build sustainable cities to provide a cleaner, greener and safer place to live.",
         "imageSrc": "resources/images/chris_czermak_sustainable_city.jpg",
         "imageAlt": "An image of a sustainable city"
     },
     "intro": {
         "title": "How does if.to help our cities?",
-        "text": "We support greener urban spaces, reducing pollution and encouraging a more eco-friendly way of life. through collaboration with our partners we also strive to innovate and create new ways of building sustainable cities."
+        "text": "We support greener urban spaces, reducing pollution and encouraging a more eco-friendly way of life. Through collaboration with our partners we also strive to innovate and create new ways of building sustainable cities."
     },
     "impact": {
         "superTitle": "Our Impact", 
@@ -68,7 +68,7 @@
         {
             "year": "2025",
             "title": "Greener streets in Norwich",
-            "description": "Planted trees in green lacking areas to provide shade and improve public spaces.",
+            "description": "Planted trees in areas lacking green spaceto provide shade and improve public spaces.",
             "imageSrc": "resources/images/jonathan_j_castellon_greener_streets_scheme.jpg", 
             "imageAlt": "An image of a road with trees at bordering side"
         }
