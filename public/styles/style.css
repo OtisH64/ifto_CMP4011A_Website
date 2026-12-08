@@ -844,8 +844,8 @@ main #newsletterHomeSegment article#newsletterDetails form #tosAgreement a{
 /* --- Team Page --- */
 
 main #teamImageContainer {
-    height: 105vh;
-    width: 100vw;
+    height: 106vh;
+    width: 95vw;
 
     position: fixed;
     padding: 0;
@@ -1028,6 +1028,10 @@ main #teamMembersContainer .teamMember.right p {
 @media only screen and (max-width: 1173px) {
     * {
         overflow: 0;
+    }
+
+    main #teamImageContainer {
+        height: 120vh;
     }
 
     main #teamMembersContainer .teamMember:is(.left, .right) {
