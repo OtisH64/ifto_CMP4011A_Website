@@ -2636,7 +2636,7 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
     align-items: center;
     padding: 20px;
 }
-.EnergyTargets h3{
+.EnergyTargets h2{
     font-family: "Poppins", sans-serif;
     font-weight: 600;
     font-size: 40px;
@@ -2659,7 +2659,7 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
     border: 2px solid #2978A0;
     border-radius: 16px;
 }
-.EnergyGoal h4{
+.EnergyGoal h3{
     font-family:'Courier New', Courier, monospace;
     font-weight:800;
     padding:5px;
@@ -2681,7 +2681,7 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
     padding: 20px;
     background-color: #f7f2d9;
 }
-#EnergyStats h3{
+#EnergyStats h2{
     font-family: "Poppins", sans-serif;
     font-weight: 600;
     font-size: 40px;
@@ -2706,7 +2706,7 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
     border-radius: 16px;
     text-align: center;
 }
-#EnergyStatsContainer .EnergyStatComponent h4{
+#EnergyStatsContainer .EnergyStatComponent h3{
     font-family:'Courier New', Courier, monospace;
     font-weight:800;
     padding:5px;
@@ -2727,7 +2727,7 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
     align-items: center;
     padding: 20px;
 }
-#EnergyFuture h3{
+#EnergyFuture h2{
     font-family: "Poppins", sans-serif;
     font-weight: 600;
     font-size: 40px;

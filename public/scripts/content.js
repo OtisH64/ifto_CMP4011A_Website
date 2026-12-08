@@ -592,7 +592,7 @@ async function loadCleanEnergyPageContent() {
 
     //Targets Segment
     const targetsSection = document.querySelector(".EnergyTargets");
-    targetsSection.querySelector("h3").textContent = data.targetsTitle.title;
+    targetsSection.querySelector("h2").textContent = data.targetsTitle.title;
 
     const allTargetArticles = targetsSection.querySelectorAll(".EnergyGoal");
     let index = 0;
@@ -602,7 +602,7 @@ async function loadCleanEnergyPageContent() {
             break;
         }
         const targetGoal = allTargetArticles[index];
-        targetGoal.querySelector("h4").textContent = item.subTitle;
+        targetGoal.querySelector("h3").textContent = item.subTitle;
         targetGoal.querySelector("p").textContent = item.information;
         index++;
     }
@@ -610,7 +610,7 @@ async function loadCleanEnergyPageContent() {
 
     //Energy Statistics Segment
     const energyStatsSection  = document.querySelector("#EnergyStats");
-    energyStatsSection.querySelector("h3").textContent = data.energyStatsTitle.title;
+    energyStatsSection.querySelector("h2").textContent = data.energyStatsTitle.title;
 
     const allEnergyStatArticles = energyStatsSection.querySelectorAll(".EnergyStatComponent");
     let indexStats = 0;
@@ -620,7 +620,7 @@ async function loadCleanEnergyPageContent() {
             break;
         }
         const energyStat = allEnergyStatArticles[indexStats];
-        energyStat.querySelector("h4").textContent = item.subTitle;
+        energyStat.querySelector("h3").textContent = item.subTitle;
         energyStat.querySelector("p").textContent = item.information;
         indexStats++;
     }
@@ -628,7 +628,7 @@ async function loadCleanEnergyPageContent() {
 
     //Clean Energy Future Section
     const futureEnergySection  = document.querySelector("#EnergyFuture");
-    futureEnergySection.querySelector("h3").textContent = data.futureEnergyHeader.title;
+    futureEnergySection.querySelector("h2").textContent = data.futureEnergyHeader.title;
     futureEnergySection.querySelector("#EnergyFutureIntroduction").textContent = data.futureEnergyHeader.subTitle;
 
     const allEnergyFutureArticles = futureEnergySection.querySelectorAll(".EnergyFutureComponent");
