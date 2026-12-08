@@ -129,6 +129,9 @@ async function loadHomePageContent() {
     //Intro Card
     document.querySelector("#homeIntroBox #homeIntroBoxText h2").textContent = data.intro.title;
     document.querySelector("#homeIntroBox #homeIntroBoxText p").textContent = data.intro.text;
+    document.querySelector("#homeIntroBox figure img").src = data.intro.imageSrc;
+    document.querySelector("#homeIntroBox figure img").alt = data.intro.imageAlt;
+
 
     //Sub-link Cards:
     const allLinkCards = document.querySelectorAll(".homeBoxSmall");
