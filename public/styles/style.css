@@ -837,7 +837,7 @@ main #newsletterHomeSegment article#newsletterDetails form #tosAgreement a{
 
 main #teamImageContainer {
     height: 106vh;
-    width: 95vw;
+    width: 100vw;
 
     position: fixed;
     padding: 0;
