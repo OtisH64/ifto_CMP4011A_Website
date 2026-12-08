@@ -1,0 +1,2802 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: white;
+    max-width: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+main{
+    width: 100%;
+    height: auto;
+    z-index: 1;
+    position: relative;
+}
+
+/* Providing scaling for larger screens */
+@media only screen and (min-width: 1500px)
+{
+    body{
+        zoom: 1.1;
+    }
+}
+
+
+
+/* ----- Home Page ----- */
+
+main #homePageVideoContainer{
+    height: 105vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+main #homePageVideoContainer #homePageVideo{
+    width: max-content;
+    display: block;
+    flex-shrink: 0.1;
+    min-width: 100%;
+    min-height: 100%
+}
+
+main #homePageVideoContainer #videoTitleContainer{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 105vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main #homePageVideoContainer #videoTitleContainer #videoTitle{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 250px;
+    color: #FFFFFA;
+    margin-top: 40px;
+    text-shadow: 0 0 50px #00000079;
+}
+
+main #homePageVideoContainer #videoTitleContainer #videoSubtitle{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 38px;
+    color: #FFFFFA;
+    text-shadow: 0 0 50px #00000081;
+    white-space: pre-line;
+}
+
+main #homePageVideoContainer #videoTitleContainer #videoGoalsLink{
+    /* Glassmorphism from W3Schools */
+    /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
+    background: rgba(38, 54, 65, 0.356);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    
+    text-decoration: none;
+    padding: 10px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 25px;
+    color: #FFFFFA;
+    margin-top: 70px;
+    cursor: pointer;
+
+    box-shadow: 0 0 50px #00000069;
+}
+
+@media only screen and (max-width: 470px){
+    main #homePageVideoContainer #videoTitleContainer #videoTitle{
+        font-size: 200px;
+    }
+}
+
+main section #homeIntroBox{
+    width: 82%;
+    height: 400px;
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.36);
+    border-radius: 16px;
+    margin: 50px auto;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+main section #homeIntroBox #homeIntroBoxText{
+    float: left;
+    width: 60%;
+}
+
+main section #homeIntroBox #homeIntroBoxText h2{
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 60px;
+    color: #000000;
+    line-height: 60px;
+
+}
+
+main section #homeIntroBox #homeIntroBoxText p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-size: 25px;
+    color: #414040;
+    margin-top: 30px;
+}
+
+main section #homeIntroBox #homeIntroBoxImage{
+    height: 100%;
+    width: 40%;
+    float: left;
+}
+
+main section #homeIntroBox #homeIntroBoxImage figure{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section #homeIntroBox #homeIntroBoxImage figure img{
+    height: 100%;
+    width: auto;
+}
+
+main section section{
+    width: 82%;
+    margin: 0 auto;
+    display: flex;
+    margin-bottom: 60px;
+}
+
+main section section .homeBoxSmall{
+    width: 49%;
+    height: auto;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.36);
+    border-radius: 16px;
+    float: left;
+    margin-left: auto;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+main section section .homeBoxSmall h2{
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 30px;
+    color: #000000;
+}
+
+main section section .homeBoxSmall figure{
+    width: 100%;
+    height: 230px;
+    margin-top: 10px;
+    border-radius: 15px;
+    background-color: #006DB6;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+main section section .homeBoxSmall figure #homeAboutUsSmallImage{
+    width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+main section section .homeBoxSmall figure #homeTeamMembersSmallImage{
+    width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    /* min-width: 100%;
+    min-height: 100%; */
+}
+
+main section section .homeBoxSmall p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-size: 20px;
+    color: #414040;
+    margin-top: 20px;
+}
+
+main section section .homeBoxSmall .homeBoxSmallLinkContainer{
+    background-color: #043E5F;
+    padding: 10px 30px 10px 30px;
+    margin-top: 30px;
+    border-radius: 15px;
+    width: 150px;
+    border: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main section section .homeBoxSmall a{
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 20px;
+    color: #FFFFFA;
+    text-decoration: none;
+}
+
+@media only screen and (max-width: 1330px){
+    main section #homeIntroBox #homeIntroBoxText h2{
+        font-size: 50px;
+    }
+    main section #homeIntroBox #homeIntroBoxText p{
+        font-size: 20px;
+    }
+}
+@media only screen and (max-width: 1130px){
+    main section #homeIntroBox{
+        height: 300px;
+    }
+    main section #homeIntroBox #homeIntroBoxText{
+        width: 75%;
+    }
+    main section #homeIntroBox #homeIntroBoxText h2{
+        width: 85%;
+    }
+    main section #homeIntroBox #homeIntroBoxText p{
+        width: 85%;
+    }
+    main section #homeIntroBox #homeIntroBoxImage{
+        height: 80%;
+        width: 20%;
+        margin-right: 20px;
+        float: left;
+    }
+}
+@media only screen and (max-width: 1060px){
+    main section #homeIntroBox #homeIntroBoxText h2{
+        font-size: 35px;
+        line-height: 40px;
+    }
+    main section #homeIntroBox #homeIntroBoxText p{
+        font-size: 20px;
+        margin-top: 20px;
+    }
+    main section section .homeBoxSmall figure{
+        height: 200px;
+    }
+}
+@media only screen and (max-width: 850px){
+    main section section .homeBoxSmall figure{
+        height: 150px;
+    }
+}
+@media only screen and (max-width: 803px){
+    main section #homeIntroBox #homeIntroBoxImage{
+        display: none;
+    }
+    main section #homeIntroBox #homeIntroBoxText{
+        width: 100%;
+    }
+    main section #homeIntroBox #homeIntroBoxText h2{
+        width: 100%;
+    }
+    main section #homeIntroBox #homeIntroBoxText p{
+        width: 100%;
+    }
+    main section #homeIntroBox{
+        height: 300px;
+    }
+}
+@media only screen and (max-width: 730px){
+    main section section{
+        display: block;
+    }
+    main section section .homeBoxSmall{
+        float: none;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    main section section .homeBoxSmall figure{
+        height: 200px;
+    }
+}
+
+
+
+#contactUsFAQHomeSegment{
+    width: 100%;
+    height: auto;
+    margin-top: 100px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 50px;
+    background-color: #2978A0;
+    display: flex;
+    flex-direction: row;
+    /* padding: 80px 10vw 80px 10vw; */
+    padding: 80px 0px 80px 0px;
+
+}
+
+#contactUsFAQHomeSegment article{ 
+    width: 40%;
+    height: auto;
+    /* background-color: #216E45; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+}
+
+#contactUsFAQHomeSegment article h2{  
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 370;
+    font-size: 45px;
+    color: #FFFFFA;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+#contactUsFAQHomeSegment article p{
+    font-family: "Inclusive-Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 370;
+    font-size: 20px;
+    color: #FFFFFA;
+    text-align: center;
+}
+
+#contactUsFAQHomeSegment article a{
+    padding: 5px 30px 5px 30px;
+    background-color: #FFFFFA;
+    border: none;
+    border-radius: 16px;
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000000;
+    margin-bottom: 30px;
+    cursor: pointer;
+    margin-top: 30px;
+    text-decoration: none;
+}
+
+#contactUsFAQHomeSegment article p#contactUsHomeEmail{
+    text-decoration: underline;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+@media only screen and (max-width: 730px){
+    #contactUsFAQHomeSegment{
+        flex-direction: column;
+    }
+    #contactUsFAQHomeSegment article{ 
+        width: 90%;
+    }
+    #contactUsFAQHomeSegment article#contactUsSegment{ 
+        margin-bottom: 150px;
+    }
+}
+
+
+main #newsletterHomeSegment{
+    width: 90%;
+    height: 600px;
+    margin: 0 auto;
+    display: flex;
+    margin-bottom: 100px;
+}
+
+main #newsletterHomeSegment article{
+    width: 48%;
+    height: 100%;
+    float: left;
+}
+
+main #newsletterHomeSegment article#newsletterImage{
+    margin-right: auto;
+    background-color: #FFFFFF;
+
+}
+
+main #newsletterHomeSegment article#newsletterImage figure{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+
+main #newsletterHomeSegment article#newsletterImage figure img{
+    width: auto;
+    height: 100%;
+    flex-shrink: 0;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+main #newsletterHomeSegment article#newsletterDetails{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+}
+
+main #newsletterHomeSegment article#newsletterDetails h3{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+    color: #000000;
+    margin-top: 60px;
+    white-space: pre-line;
+}
+
+main #newsletterHomeSegment article#newsletterDetails h2{
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 30px;
+    text-align: center;
+    color: #000000;
+    margin-top: 15px;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form {
+    width: 100%;
+    height: auto;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin-top: 60px;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterEmail{
+    width: 85%;
+    height: auto;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterEmail label{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+    color: #000000;
+    display: block;
+    margin-bottom: 5px;
+    align-self: flex-start;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterEmail input{
+    width: 98%;
+    height: 40px;
+    background-color: transparent;
+    border: 2px #000000 solid;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 15px;
+    padding: 0px 5px 0px 5px;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterName{
+    width: 85%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterName .newsletterNameSegment{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterName .newsletterNameSegment label{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 16px;
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterName .newsletterNameSegment input{
+    width: 100%;
+    box-sizing: border-box;
+    height: 40px;
+    background-color: transparent;
+    border: 2px #000000 solid;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 15px;
+    padding: 0px 5px 0px 5px;
+}
+/* width: 85%; */
+main #newsletterHomeSegment article#newsletterDetails form #newsletterConfirmContainer{
+    width: 85%;
+    height: auto;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterConfirmContainer #confirmMessage{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 13px;
+    text-align: start;
+    font-style: italic;  
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #newsletterSubmit{
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    margin-top: 30px;
+    font-size: 22px;
+    padding: 7px 50px 7px 50px;
+    border-radius: 25px;
+    border: 0;
+    cursor: pointer;
+    background-color: #D9D9D9;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #tosAgreement{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    margin-top: 30px;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #tosAgreement input{
+    margin-right: 10px;
+    flex: 1;
+    width: 15px;
+    height: 15px;
+    float: left;
+    accent-color: #216E45;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #tosAgreement label{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 12px;
+    display: inline;
+    margin-top: 1px;
+}
+
+main #newsletterHomeSegment article#newsletterDetails form #tosAgreement a{
+    font-style: italic;
+    text-decoration: underline;
+    cursor: pointer;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 12px;
+    display: inline;
+    margin-top: 1px;
+    margin-left: 4px;
+}
+
+@media only screen and (max-width: 950px){
+    main #newsletterHomeSegment{
+        position: relative;
+        width: 100%;
+
+    }
+    main #newsletterHomeSegment article#newsletterImage{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+    }
+    main #newsletterHomeSegment article#newsletterImage figure img{
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    main #newsletterHomeSegment article#newsletterDetails{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 1;
+        height: auto;
+        width: 80%;
+        background: rgba(255, 255, 255, 0.20);
+        backdrop-filter: blur(10px) saturate(180%);
+        -webkit-backdrop-filter: blur(10px) saturate(180%);
+        border: 2px solid rgba(236, 232, 232, 0.3);
+        border-radius: 16px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    }
+    main #newsletterHomeSegment article#newsletterDetails form #tosAgreement{
+        margin-bottom: 30px;
+    }
+
+}
+
+
+
+
+main #teamImageContainer {
+    height: 100vh;
+    width: 100vw;
+
+    position: fixed;
+    padding: 0;
+
+    overflow: hidden;
+
+    animation: parallax linear both;
+    animation-timeline: view();
+}
+
+main #teamImageContainer figure img {
+    width: 100vw;
+    height: 130vh;
+
+    object-fit: cover;
+}
+
+main #teamImageContainer h1 {
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 700;
+    font-size: 150px;
+
+    color: #ffffff;
+    text-shadow: 0 0 50px #000000;
+    -webkit-text-stroke-color: #8a8a8a;
+    -webkit-text-stroke-width: 1px;
+
+    position: absolute;
+    text-align: center;
+    margin: 0 auto;
+
+    left: 0%;
+    right: 0%;
+    top: 35%;
+}
+
+/* team member element */
+
+main #teamMembersContainer {
+    padding-top: 100vh;
+}
+
+main #teamMembersContainer .teamMember {
+    height: 50vh;
+    width: 100%;
+
+    background-color: #ffffff;
+
+    position: relative;
+    container-type: size;
+}
+
+main #teamMembersContainer .teamMember div {
+    width: 80%;
+    height: 80%;
+
+    background-color: #ffffff;
+
+    border-radius: 20px;
+    box-shadow: 0 0 20px #0000006d;
+
+    top: 10%;
+    left: 10%;
+
+    position: relative;
+}
+
+main #teamMembersContainer .teamMember.left div {
+    animation: fadeinleft linear(0, 0.1, 0.9, 0.95, 0.99, 1) both;
+    animation-timeline: view();
+}
+
+main #teamMembersContainer .teamMember.right div {
+    animation: fadeinright linear(0, 0.1, 0.9, 0.95, 0.99, 1) both;
+    animation-timeline: view();
+}
+
+main #teamMembersContainer .teamMember img {
+    height: 80%;
+    aspect-ratio: 1;
+
+    position: absolute;
+}
+
+main #teamMembersContainer .teamMember h2 {
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 700;
+    font-size: 70px;
+    color: #000000;
+
+    position: absolute;
+}
+
+main #teamMembersContainer .teamMember p {
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #000000;
+
+    position: absolute;
+}
+
+/* image on the left */
+
+main #teamMembersContainer .teamMember.left img {
+    top: 10%;
+    left: 10cqh;
+}
+
+main #teamMembersContainer .teamMember.left h2 {
+    text-align: left;
+
+    top: 10%;
+    left: calc(85cqh + 50px);
+}
+
+main #teamMembersContainer .teamMember.left p {
+    text-align: left;
+    white-space: pre-line;
+    top: 50%;
+    left: calc(85cqh + 50px);
+    right: 10cqh;
+}
+
+/* image on the right */
+
+main #teamMembersContainer .teamMember.right img {
+    top: 10%;
+    right: 10cqh;
+}
+
+main #teamMembersContainer .teamMember.right h2 {
+    text-align: right;
+
+    top: 10%;
+    right: calc(85cqh + 50px);
+}
+
+main #teamMembersContainer .teamMember.right p {
+    text-align: right;
+    white-space: pre-line;
+    top: 50%;
+    right: calc(85cqh + 50px);
+    left: 10%;
+}
+
+/* parallax effect */
+
+@keyframes parallax {
+    from { transform: translateY(30%)}
+    to   { transform: translateY(-30%)}
+}
+
+@keyframes fadeinleft {
+    from {
+        transform: translateX(-150px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeinright {
+    from {
+        transform: translateX(150px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+/* responsive */
+
+@media only screen and (max-width: 1173px) {
+    * {
+        overflow: 0;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) {
+        height: 100vh;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) img {
+        top: 5%;
+        right: 5%;
+        left: 5%;
+        margin: 0 auto;
+        width: 60cqw;
+        height: 60cqw;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) h2 {
+        text-align: center;
+
+        top: calc(5% + 60cqw);
+        right: 10%;
+        left: 10%;
+    }
+
+    main #teamMembersContainer .teamMember:is(.left, .right) p {
+        text-align: center;
+        white-space: pre-line;
+        top: calc(20% + 60cqw);
+        right: 10%;
+        left: 10%;
+    }
+
+    main #teamImageContainer h1 {
+        font-size: 120px;
+        top: 25%;
+    }
+
+    main #teamMembersContainer .teamMember.left div {
+        animation: none;
+    }
+
+    main #teamMembersContainer .teamMember.right div {
+        animation: none;
+    }
+}
+
+
+
+
+/* ----- About Us Page ----- */
+
+/* --- Hero Banner --- */
+
+main #aboutHeroContainer{
+    width: 100%;
+    height: 105vh;
+    position: relative;
+    overflow: hidden;
+}
+
+main #aboutHeroContainer figure{
+    width: 100%;
+    height: 100%;
+}
+
+main #aboutHeroContainer figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+main #aboutHeroContainer #aboutHeroText{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.35);
+    padding-bottom: 5vh;
+    box-sizing: border-box;
+}
+
+main #aboutHeroContainer #aboutHeroText h1{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 700;
+    font-size: 90px;
+    color: #FFFFFA;
+    margin-top: 60px;
+}
+
+main #aboutHeroContainer #aboutHeroText p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    color: #FFFFFA;
+    width: 50%;
+    margin-top: 20px;
+}
+
+@media only screen and (max-width: 803px){
+    main #aboutHeroContainer #aboutHeroText h1{
+        font-size: 60px;
+    }
+    main #aboutHeroContainer #aboutHeroText p{
+        width: 85%;
+        font-size: 18px;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    /*main #aboutHeroContainer{
+        height: 60vh;
+    } */    
+    main #aboutHeroContainer #aboutHeroText h1{
+        font-size: 45px;
+    }
+    main #aboutHeroContainer #aboutHeroText p{
+        font-size: 16px;
+    }
+}
+
+/* --- Who We Are Section --- */
+
+main #aboutWhoSegment{
+    width: 82%;
+    margin: 80px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main #aboutWhoSegment #aboutWhoText{
+    width: 55%;
+}
+
+main #aboutWhoSegment #aboutWhoText h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+}
+
+main #aboutWhoSegment #aboutWhoText p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 20px;
+    color: #414040;
+    margin-top: 20px;
+}
+
+main #aboutWhoSegment #aboutWhoImage{
+    width: 40%;
+}
+
+main #aboutWhoSegment #aboutWhoImage img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+}
+
+@media only screen and (max-width: 1060px){
+    main #aboutWhoSegment #aboutWhoText h2{
+        font-size: 35px;
+    }
+    main #aboutWhoSegment #aboutWhoText p{
+        font-size: 18px;
+    }
+}
+
+@media only screen and (max-width: 803px){
+    main #aboutWhoSegment{
+        flex-direction: column;
+    }
+    main #aboutWhoSegment #aboutWhoText{
+        width: 100%;
+    }
+    main #aboutWhoSegment #aboutWhoImage{
+        width: 60%;
+        margin-top: 30px;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #aboutWhoSegment #aboutWhoText h2{
+        font-size: 28px;
+    }
+    main #aboutWhoSegment #aboutWhoText p{
+        font-size: 16px;
+    }
+    main #aboutWhoSegment #aboutWhoImage{
+        width: 80%;
+    }
+}
+
+/* --- Mission, Vision, Values Section --- */
+
+main #aboutValuesSegment{
+    width: 82%;
+    margin: 0 auto;
+    margin-bottom: 80px;
+}
+
+main #aboutValuesSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+main #aboutValuesSegment #aboutValuesContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+main #aboutValuesSegment #aboutValuesContainer .aboutValueCard{
+    width: 31%;
+    padding: 30px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    background-color: #e2ebf0;
+    border-top: 6px solid #2978A0;
+    border-radius: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+main #aboutValuesSegment #aboutValuesContainer .aboutValueCard h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 26px;
+    color: #043E5F;
+}
+
+main #aboutValuesSegment #aboutValuesContainer .aboutValueCard p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 18px;
+    color: #414040;
+    margin-top: 15px;
+}
+
+@media only screen and (max-width: 1060px){
+    main #aboutValuesSegment h2{
+        font-size: 35px;
+    }
+    main #aboutValuesSegment #aboutValuesContainer .aboutValueCard h3{
+        font-size: 22px;
+    }
+}
+
+@media only screen and (max-width: 803px){
+    main #aboutValuesSegment #aboutValuesContainer .aboutValueCard{
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #aboutValuesSegment h2{
+        font-size: 28px;
+    }
+    main #aboutValuesSegment #aboutValuesContainer .aboutValueCard p{
+        font-size: 16px;
+    }
+}
+
+/* --- Get Involved Section --- */
+
+main #aboutJoinSegment{
+    width: 82%;
+    margin: 0 auto;
+    margin-bottom: 100px;
+    padding: 60px 40px 60px 40px;
+    box-sizing: border-box;
+    background-color: #2978A0;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+main #aboutJoinSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #FFFFFA;
+}
+
+main #aboutJoinSegment p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 20px;
+    color: #FFFFFA;
+    width: 60%;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+main #aboutJoinSegment #aboutJoinButtons{
+    margin-top: 30px;
+}
+
+main #aboutJoinSegment #aboutJoinButtons .aboutJoinLink{
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 30px 10px 30px;
+    background-color: #FFFFFA;
+    color: #000000;
+    border: 2px solid #FFFFFA;
+    border-radius: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+main #aboutJoinSegment #aboutJoinButtons .aboutJoinLink:hover{
+    background-color: #043E5F;
+    border-color: #043E5F;
+    color: #FFFFFA;
+}
+
+main #aboutJoinSegment #aboutJoinButtons .aboutJoinLinkOutline{
+    background-color: transparent;
+    color: #FFFFFA;
+}
+
+main #aboutJoinSegment #aboutJoinButtons .aboutJoinLinkOutline:hover{
+    background-color: #FFFFFA;
+    border-color: #FFFFFA;
+    color: #000000;
+}
+
+@media only screen and (max-width: 1060px){
+    main #aboutJoinSegment h2{
+        font-size: 35px;
+    }
+}
+
+@media only screen and (max-width: 803px){
+    main #aboutJoinSegment{
+        padding: 40px 20px 40px 20px;
+    }
+    main #aboutJoinSegment p{
+        width: 90%;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #aboutJoinSegment h2{
+        font-size: 28px;
+    }
+    main #aboutJoinSegment p{
+        font-size: 16px;
+    }
+    main #aboutJoinSegment #aboutJoinButtons .aboutJoinLink{
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+        box-sizing: border-box;
+    }
+}
+
+
+
+
+#contactUsHomeSegment{
+    width: 80%;
+    height: auto;
+    margin-top: 100px;
+    margin-left:auto;
+    margin-right:auto; 
+    margin-bottom: 50px;
+    background-color: #2978A0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border:solid;
+    border-color:#fffefe;
+    border-width: 5px;
+    border-radius: 16px;
+}
+
+#contactUsHomeSegment h2{
+    
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 370;
+    font-size: 45px;
+    color: #FFFFFA;
+}
+
+#contactUsHomeSegment form{
+    width: 60%;
+}
+
+#contactUsHomeSegment form .contactInputLabel{
+    display: block;
+    margin-top: 45px;
+    margin-bottom: 7px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 18px;
+    color: #FFFFFA;
+}
+
+#contactUsHomeSegment form .oneLineContact{
+    width: 100%;
+    background-color: transparent;
+    border: 1.5px solid #FFFFFA;
+    border-radius: 10px;
+    height: 35px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 15px;
+    color: #FFFFFA;
+}
+
+#contactUsHomeSegment form .messageBoxContact{
+    width: 100%;
+    max-width: 100%;
+    min-width: 100%;
+    max-height: 700px;
+    min-height: 50px;
+    background-color: transparent;
+    border: 1.5px solid #FFFFFA;
+    border-radius: 10px;
+    height: 80px;
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 270;
+    font-size: 15px;
+    color: #FFFFFA;
+    padding: 5px;
+}
+
+#contactUsHomeSegment form #contactConfirmMessage{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 13px;
+    text-align: start;
+    font-style: italic; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #fffffac9;
+}
+
+#contactUsHomeSegment form .contactSubmit{
+    display: block;
+    margin: 20px auto 0;
+    padding: 5px 30px 5px 30px;
+    background-color: #FFFFFA;
+    border: none;
+    border-radius: 16px;
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000000;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+#FAQsegment{
+    width: 80%;
+    margin-left:auto;
+    margin-right:auto;
+    background-color: #FFFFFF;
+    align-items: center;
+    height:auto;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    border: solid;
+    border-color: #000000;
+    border-radius: 16px;
+}
+#FAQsegment h2{
+    margin-top: 30px;
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 370;
+    font-size: 45px;
+    color: #000000;
+    text-align: center;
+}
+.FAQbutton{
+    display: block;
+    width:80%;
+    height:20%;
+    padding: 5px 20px 5px 20px;
+    margin: 10px auto 0;
+    background-color: #e2ebf0;
+    border-color:#FFFFFA;
+    font-family: "Poppins", sans-serif;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    color: #000000;
+}
+
+
+
+
+
+/* --- Specific Goal Page Classes ---*/
+
+main .specificGoalMainImageContainer{
+    height: 105vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+    z-index: 0;
+
+}
+
+main .specificGoalMainImageContainer figure{
+    width: 100%;
+    height: 100%;
+    display: block;
+    width: max-content;
+}
+
+main .specificGoalMainImageContainer figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 105vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer h1{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: clamp(48px, 8vw, 100px);
+    color: #FFFFFA;
+    margin-top: 40px;
+    text-shadow: 0 0 50px #00000079;
+    margin-bottom: 40px;
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer{
+    width: 50vw;
+    height: auto;
+    border: 0;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 20px;
+    color: #FFFFFA;
+    background: rgba(38, 54, 65, 0.356);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    padding: 20px;
+}
+
+main .specificGoalPageContent{
+    z-index: 1;
+    height: auto;
+    width: 100%;
+    position: relative;
+    background-color: #FFFFFF;
+    padding-top: 80px;
+}
+
+
+
+/* --- Initial goals page --- */
+
+main #container {
+    width: 100%;
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main #container #titleContainer {
+    width: 600px;
+    height: 200px;
+
+    /* margin-left: auto;
+    margin-right: auto; */
+    margin-top: 200px;
+    
+    /* Glassmorphism from W3Schools */
+    /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
+    background: rgba(38, 54, 65, 0.356);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+main #container #titleContainer #title {
+    margin-top: 20px;
+    text-align: center;
+
+    font-family: "Inclusive Sans", sans-serif;
+    font-size: 40px;
+    color: #FFFFFF;
+}
+
+main #container #titleContainer #description {
+    margin: 20px;
+    text-align: center;
+
+    font-family: "Inclusive Sans", sans-serif;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+main #container #goalButtonsContainer {
+    width: 1100px;
+    height: 60%;
+    margin-top: 50px;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main #container #goalButtonsContainer .goalButton {
+    height: 90%;
+    width: 420px;
+    margin: 10px;
+
+    list-style: none;
+
+    transition: 0.3s;
+
+    position: relative;
+}
+
+main #container #goalButtonsContainer .goalButton:hover {
+    height: 100%;
+    width: 470px;
+}
+
+main #container #goalButtonsContainer .goalButton a img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+    -webkit-filter: brightness(1);
+    transition: 0.3s;
+}
+
+main #container #goalButtonsContainer:hover .goalButton a img {
+    -webkit-filter: brightness(0.5);
+}
+
+main #container #goalButtonsContainer .goalButton h2 {
+    text-align: center;
+    font-family: "Inclusive Sans", sans-serif;
+    font-size: 30px;
+    color: #ffffff;
+
+    /* Glassmorphism from W3Schools */
+    /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
+    background: rgba(38, 54, 65, 0.356);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+    position: absolute;
+    top: 0px;
+    left: 20px;
+    right: 20px;
+    margin: 0;
+    margin-top: 20px;
+    line-height: 2;
+}
+
+#bgContainer {
+    position: fixed;
+    top: 0;
+    margin: 0;
+    width: 100%;
+    height: 200%;
+    z-index: -1;
+    animation: parallax linear both;
+    animation-timeline: view();
+}
+
+@keyframes parallax {
+    from { transform: translateY(0%); }
+    to   { transform: translateY(-30%); }
+}
+
+#bgContainer .goalsbg {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    object-fit: cover;
+    position: absolute;
+}
+
+#bgContainer #sustainableCitiesImage {
+    opacity: 0;
+    transition: 0.5s;
+}
+
+:has(#sustainableCityButton:hover) #bgContainer #sustainableCitiesImage {
+    opacity: 1;
+}
+
+#bgContainer #lifeUnderwaterImage {
+    opacity: 0;
+    transition: 0.5s;
+}
+
+:has(#lifeUnderwaterButton:hover) #bgContainer #lifeUnderwaterImage {
+    opacity: 1;
+}
+
+#bgContainer #cleanEnergyImage {
+    opacity: 0;
+    transition: 0.5s;
+}
+
+:has(#cleanEnergyButton:hover) #bgContainer #cleanEnergyImage {
+    opacity: 1;
+}
+
+@media only screen and (max-width: 1127px) {
+    main #container #goalButtonsContainer {
+        width: 90vw;
+        height: 60%;
+        margin-top: 100px;
+        margin-bottom: 0;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 15px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    main #container #goalButtonsContainer .goalButton {
+        height: 200px;
+        width: 90%;
+        margin: 10px;
+
+        list-style: none;
+
+        transition: 0.3s;
+
+        position: relative;
+    }
+
+    main #container #goalButtonsContainer .goalButton:hover {
+        height: 250px;
+        width: 100%;
+    }
+
+    main #container #titleContainer {
+        width: 400px;
+        height: 300px;
+    }
+}
+
+/* ----- Sustainable Cities Page ----- */
+
+.specificGoalPageContent #sustainableCitiesAidDescription{
+    width: 80%;
+    /* background-color: #2978A0; */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.specificGoalPageContent #sustainableCitiesAidDescription h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 37px;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.specificGoalPageContent #sustainableCitiesAidDescription p{
+    font-family: "Inclusive-Sans", sans-serif;
+    font-weight: 500;
+    font-size: 23px;
+    color: #616060;
+    text-align: center;
+    margin-bottom: 110px
+}
+
+.specificGoalPageContent #sustainableCitiesImpact{
+    width: 100%;
+    height: 700px;
+    background-color: #F2F9F4;
+    display: flex;
+    flex-direction: row;
+    padding-top: 30px;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article{
+    width: 30%;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article h2{
+    font-family: "Inclusive-Sans", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: #77A38A;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 45px;
+    color: #104430;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #sustainableCitiesImpactDividerLine{
+    width: 100%;
+    height: 2px;
+    background-color: #A5A8A7;
+    margin-bottom: 50px;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats h4{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 35px;
+    color: #104430;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats p{
+    font-family: "Inclusive-Sans", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #77A38A;
+    margin-bottom: 60px;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower{
+    display: flex;
+    flex-direction: column;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower h4{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 35px;
+    color: #104430;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower p{
+    font-family: "Inclusive-Sans", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #77A38A;
+    margin-bottom: 60px;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact figure{
+    width: 700px;
+    height: 95%;
+    border-radius: 20px;
+    margin: 0 auto;
+}
+
+.specificGoalPageContent #sustainableCitiesImpact figure img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media only screen and (max-width: 3200px){
+    .specificGoalPageContent #sustainableCitiesImpact article{
+        margin-left: 50px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact figure{
+        width: 55%;
+    }
+}
+
+@media only screen and (max-width: 780px){
+    .specificGoalPageContent #sustainableCitiesImpact{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact figure{
+        width: 85%;
+        height: 200px;
+        margin-bottom: 40px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article{
+        width: 85%;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper{
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats{
+        margin-right: 25px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerUpper .impactStats p{
+        font-size: 15px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower{
+        flex-direction: row;
+        align-items: baseline;
+    }
+
+    .specificGoalPageContent #sustainableCitiesImpact article #impactStatsContainerLower h4{
+        flex-direction: row;
+        font-size: 50px;
+        margin-right: 25px;
+    }
+  
+}
+
+
+.specificGoalPageContent #sustainableCitiesTimeline{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 140px;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: #000000;
+    text-align: center;
+    margin-top: 150px;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #77A38A;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer{
+    height: 1100px;
+    width: 97%;
+    display: flex;
+    flex-direction: row;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo{
+    height: 100%;
+    width: 49%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard{
+    height: 19.5%;
+    width: 96%;
+    margin-top: 6px;
+    display: flex;
+    flex-direction: row;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCardEmpty{
+    height: 19.5%;
+    width: 96%;
+    margin-top: 6px;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard figure{
+    width: 45%;
+    height: 100%;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard .imageRight{
+    margin-left: auto;
+}
+
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard figure img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard .timelineCardText{
+    width: 52%;
+    height: 98%;
+    margin-top: 5px;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard .timelineCardText h4{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: #77A38A;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard .timelineCardText h5{
+    font-family: "Inclusive-Sans", sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: #000000;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard .timelineCardText p{
+    font-family: "Inclusive-Sans", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: #7E7E7E;
+    margin-left: 20px;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineBarContainer{
+    height: 100%;
+    width: 2%;
+    /* background-color: #F2F9F4; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineBarContainer #timelineBar{
+    width: 30%;
+    height: 100%;
+    border-radius: 50px;
+    background-color: #CBDCD0;
+    position: absolute;
+    top: 0;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineBarContainer #timelineDotsContainer{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineBarContainer #timelineDotsContainer .timelineDot{
+    width: 100%;
+    aspect-ratio: 1/1;
+    background-color: #CBDCD0;
+    border-radius: 100px;
+    margin-top: 60px;
+    margin-bottom: 135px;
+}
+
+@media only screen and (max-width: 1160px){
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineBarContainer{
+        display: none;
+        position: relative;
+    }
+
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo{
+        width: 100%;
+        position: absolute;
+        height: 1100px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCard{
+        height: 200px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineInfoLeft .timelineCard{
+        margin-bottom: 300px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineInfoRight .timelineCard{
+        margin-top: 250px;
+        margin-bottom: 50px;
+    }
+
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer .timelineInfo .timelineCardEmpty{
+        height: 0px;
+    }
+    
+    .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer{
+        margin-bottom: 100px;
+    }
+}
+
+
+.specificGoalPageContent #sustainableCitiesContact{
+    width: 100%;
+    height: 700px;
+    position: relative;
+}
+
+.specificGoalPageContent #sustainableCitiesContact #sustainableCitiesContactImage{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.specificGoalPageContent #sustainableCitiesContact #sustainableCitiesContactImage figure{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.specificGoalPageContent #sustainableCitiesContact #sustainableCitiesContactImage figure img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+}
+
+.specificGoalPageContent #sustainableCitiesContact #sustainableCitiesContactContainer{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    height: auto;
+    width: 830px;
+    padding: 25px;
+    background: rgba(26, 25, 25, 0.094);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter: blur(10px) saturate(100%);
+    border: 2px solid rgba(236, 232, 232, 0.3);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.specificGoalPageContent #sustainableCitiesContact #sustainableCitiesContactContainer h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: #FFFFFA;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.specificGoalPageContent #sustainableCitiesContact #sustainableCitiesContactContainer p{
+    font-family: "Inclusive-Sans", sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: #FFFFFA;
+    text-align: center;
+}
+
+.specificGoalPageContent #sustainableCitiesContact #sustainableCitiesContactContainer a{
+    padding: 5px 30px 5px 30px;
+    background-color: #FFFFFA;
+    border: none;
+    border-radius: 16px;
+    font-family: "Poppins", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000000;
+    cursor: pointer;
+    margin-top: 30px;
+    text-decoration: none;
+}
+
+@media only screen and (max-width: 1100px){
+    .specificGoalPageContent #sustainableCitiesContact #sustainableCitiesContactContainer{
+        width: 75%;
+    }
+}
+
+
+
+/* ----- Life Below Water Page ----- */
+
+main #lifeStatsSegment{
+    width: 82%;
+    margin: 0 auto;
+}
+
+main #lifeStatsSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+main #lifeStatsSegment #lifeStatsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+main #lifeStatsSegment #lifeStatsContainer .lifeStatCard{
+    width: 23%;
+    padding: 30px 10px 30px 10px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    border: 2px solid #2978A0;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+main #lifeStatsSegment #lifeStatsContainer .lifeStatCard h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 50px;
+    color: #043E5F;
+}
+
+main #lifeStatsSegment #lifeStatsContainer .lifeStatCard p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 18px;
+    color: #414040;
+    margin-top: 10px;
+}
+
+@media only screen and (max-width: 1060px){
+    main #lifeStatsSegment h2{
+        font-size: 35px;
+    }
+    main #lifeStatsSegment #lifeStatsContainer .lifeStatCard h3{
+        font-size: 40px;
+    }
+}
+
+@media only screen and (max-width: 803px){
+    main #lifeStatsSegment #lifeStatsContainer .lifeStatCard{
+        width: 48%;
+    }
+    main .specificGoalMainImageContainer .specificGoalMainContainer h1{
+        font-size: 70px;
+    }
+    main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer{
+        width: 85vw;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #lifeStatsSegment #lifeStatsContainer .lifeStatCard{
+        width: 100%;
+    }
+    main #lifeStatsSegment h2{
+        font-size: 28px;
+    }
+    main .specificGoalMainImageContainer .specificGoalMainContainer h1{
+        font-size: 50px;
+    }
+    main .specificGoalMainImageContainer .specificGoalMainContainer .specificGoalMainTextContainer p{
+        font-size: 16px;
+    }
+}
+
+/* --- Threats Section --- */
+
+main #lifeThreatsSegment{
+    width: 82%;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+main #lifeThreatsSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+main #lifeThreatsSegment .lifeThreatRow{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+main #lifeThreatsSegment .lifeThreatRowReverse{
+    flex-direction: row-reverse;
+}
+
+main #lifeThreatsSegment .lifeThreatRow figure{
+    width: 48%;
+    height: 350px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+main #lifeThreatsSegment .lifeThreatRow figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+main #lifeThreatsSegment .lifeThreatRow .lifeThreatText{
+    width: 48%;
+}
+
+main #lifeThreatsSegment .lifeThreatRow .lifeThreatText h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: #000000;
+}
+
+main #lifeThreatsSegment .lifeThreatRow .lifeThreatText p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 20px;
+    color: #414040;
+    margin-top: 15px;
+}
+
+@media only screen and (max-width: 1060px){
+    main #lifeThreatsSegment h2{
+        font-size: 35px;
+    }
+    main #lifeThreatsSegment .lifeThreatRow figure{
+        height: 280px;
+    }
+    main #lifeThreatsSegment .lifeThreatRow .lifeThreatText h3{
+        font-size: 26px;
+    }
+    main #lifeThreatsSegment .lifeThreatRow .lifeThreatText p{
+        font-size: 18px;
+    }
+}
+
+@media only screen and (max-width: 803px){
+    main #lifeThreatsSegment .lifeThreatRow{
+        flex-direction: column;
+    }
+    main #lifeThreatsSegment .lifeThreatRow figure{
+        width: 100%;
+        height: 250px;
+    }
+    main #lifeThreatsSegment .lifeThreatRow .lifeThreatText{
+        width: 100%;
+        margin-top: 20px;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #lifeThreatsSegment h2{
+        font-size: 28px;
+    }
+}
+
+/* --- Targets Section --- */
+
+main #lifeTargetsSegment{
+    width: 82%;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+main #lifeTargetsSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard{
+    width: 48%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    border: 2px solid #2978A0;
+    border-radius: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard summary{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: #043E5F;
+    cursor: pointer;
+    padding: 20px;
+    user-select: none;
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 18px;
+    color: #414040;
+    padding: 0px 20px 20px 20px;
+}
+
+main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard[open]{
+    background-color: #e2ebf0;
+}
+
+@media only screen and (max-width: 1060px){
+    main #lifeTargetsSegment h2{
+        font-size: 35px;
+    }
+    main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard summary{
+        font-size: 20px;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #lifeTargetsSegment h2{
+        font-size: 28px;
+    }
+    main #lifeTargetsSegment #lifeTargetsContainer .lifeTargetCard{
+        width: 100%;
+    }
+}
+
+/* --- Progress Timeline Section --- */
+
+main #lifeProgressSegment{
+    width: 82%;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+main #lifeProgressSegment h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+main #lifeProgressSegment #lifeTimeline{
+    border-left: 3px solid #2978A0;
+    margin-left: 10px;
+    padding-left: 30px;
+}
+
+main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry{
+    position: relative;
+    margin-bottom: 40px;
+}
+
+main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry::before{
+    content: "";
+    position: absolute;
+    left: -42px;
+    top: 7px;
+    width: 16px;
+    height: 16px;
+    background-color: #FFFFFF;
+    border: 3px solid #2978A0;
+    border-radius: 50%;
+}
+
+main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #043E5F;
+}
+
+main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 18px;
+    color: #414040;
+    margin-top: 5px;
+    width: 70%;
+}
+
+@media only screen and (max-width: 1060px){
+    main #lifeProgressSegment h2{
+        font-size: 35px;
+    }
+}
+
+@media only screen and (max-width: 803px){
+    main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 630px){
+    main #lifeProgressSegment h2{
+        font-size: 28px;
+    }
+    main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
+        font-size: 16px;
+    }
+}
+
+/* ----- Clean Energy Page ----- */
+.EnergyTargets{
+    width: 82%;
+    margin: 0 auto;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    border:solid;
+    border-width: 2px;
+    border-radius: 16px;
+    align-items: center;
+    padding: 20px;
+}
+.EnergyTargets h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.EnergyTargets #EnergyGoalsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+.EnergyGoal{
+    width: 45%;
+    padding: 20px;
+    min-height: 150px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    border: 2px solid #2978A0;
+    border-radius: 16px;
+}
+.EnergyGoal h4{
+    font-family:'Courier New', Courier, monospace;
+    font-weight:800;
+    padding:5px;
+    font-size: 20px
+}
+.EnergyGoal p{
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 350;
+    font-size: 18px;
+    color: #414040;
+    margin-top: 15px;
+}
+#EnergyStats{
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    align-items: center;
+    padding: 20px;
+    background-color: #f7f2d9;
+}
+#EnergyStats h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+    text-align: center;
+}
+#EnergyStatsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+#EnergyStatsContainer .EnergyStatComponent{
+    width: 30%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    margin-right: 30px;
+    border: solid;
+    border-width: 2px;
+    border-radius: 16px;
+    text-align: center;
+}
+#EnergyStatsContainer .EnergyStatComponent h4{
+    font-family:'Courier New', Courier, monospace;
+    font-weight:800;
+    padding:5px;
+    font-size: 35px;
+    color: #0f2278;
+}
+#EnergyStatsContainer .EnergyStatComponent p{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size:20px;
+    color: #414040;
+}
+#EnergyFuture {
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    align-items: center;
+    padding: 20px;
+}
+#EnergyFuture h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #000000;
+    margin-bottom: 30px;
+    text-align: center;
+}
+#EnergyFuture #EnergyFutureIntroduction{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 450;
+    font-size:20px;
+    text-align:center;
+    margin-bottom: 30px;
+}
+#EnergyFutureContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+
+}
+#EnergyFuture .EnergyFutureComponent{
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+#EnergyFuture .EnergyFutureImage{
+    width: 50%;
+    height: 400px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    margin-left:50px;
+}
+
+#EnergyFuture .EnergyFutureComponent p{
+    width: 50%;
+    margin-top: 60px;
+    margin-left: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size:20px;
+    color: #414040;
+}
+    
+@media only screen and (max-width: 730px){
+
+    #EnergyGoalsContainer {
+        flex-direction: column;
+    }
+    #EnergyGoalsContainer .EnergyGoal{
+        width:90%;
+    }
+}
+@media only screen and (max-width: 916px){
+    #EnergyStatsContainer {
+        flex-direction: column;
+    }
+    #EnergyStatsContainer .EnergyStatComponent{ 
+        width: 90%;
+    }
+    #EnergyStatsContainer .EnergyStatComponent{ 
+        margin-bottom: 15px;
+    }
+}
+@media only screen and (max-width: 980px){
+
+    #EnergyFuture .EnergyFutureComponent{
+        display:block;
+        text-align:center;
+    }
+    #EnergyFuture .EnergyFutureComponent p{
+        margin: auto;
+        width:80%;
+    }
+    #EnergyFuture .EnergyFutureComponent .EnergyFutureImage{
+        width:80%;
+    }
+}
+
+
+
+
+/* ----- Page Footer ----- */
+
+footer {
+    background-color: #2978A0;
+
+    width: 100%;
+    height: 300px;
+
+    margin-bottom: 0;
+    padding-bottom: 0;
+    position: absolute;
+
+    z-index: 5;
+}
+
+#sustainableCitiesFooter{
+    background-color: #104430;
+}
+
+#footerTitle{
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 70px;
+
+    position: absolute;
+
+    top: 20px;
+    left: 20px;
+}
+
+/* #footerLinks{
+    display: inline;
+    float: right;
+    margin-right: 5vw;
+    margin-top: 30px;
+    margin-left: 40px;
+} */
+
+#footerLinks{
+    display: absolute;
+    float: right;
+
+    margin-right: 20px;
+    margin-top: 20px;
+    width: calc(100% - 400px);
+}
+
+footer #footerLinks section {
+    display: inline-block;
+    margin-right: 10vw;
+    padding-bottom: 50px;
+    vertical-align: text-top;
+}
+
+footer #footerLinks section p{
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+footer #footerLinks section ul li {
+    text-decoration: none;
+    list-style-type: none;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+footer #footerLinks section ul li a {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    text-decoration: none;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 350;
+    font-size: 15px;
+}
+
+/* footer figure img {
+    margin-top: 110px;
+    display: block;
+    margin-left: 40px;
+    margin-top: 120px;
+}
+
+footer #footerLine {
+    width: 95%;
+    margin: 0 auto;
+    height: 1.5px;
+    background-color: #FFFFFA;
+    margin-top: 20px;
+}
+
+footer #footerCopyright {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 12px;
+    margin-top: 5px;
+    margin-left: 37px;
+}*/
+
+footer figure img {
+    position: absolute;
+
+    bottom: 70px;
+    left: 20px;
+}
+
+footer #footerLine {
+    width: 100%;
+    height: 1.5px;
+    background-color: #FFFFFA;
+
+    left: 20px;
+    right: 20px;
+    bottom: 50px;
+
+    position: absolute;
+}
+
+footer #footerCopyright {
+    font-family: "Inclusive Sans", sans-serif;
+    color: #FFFFFA;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 12px;
+
+    bottom: 20px;
+    left: 20px;
+
+    position: absolute;
+}
+
+@media only screen and (max-width: 1523px) {
+    footer #footerLinks section {
+        margin-right: 5vw;
+    }
+
+    #footerLinks{
+        width: calc(100% - 250px);
+    }
+}
+
+
+@media only screen and (max-width: 954px) {
+    footer {
+        height: 409px;
+    }
+}
+
+@media only screen and (max-width: 549px) {
+    footer {
+        height: 700px;
+    }
+}
+
+@media only screen and (max-width: 606px) {
+    #footerLinks {
+        width: calc(100% - 200px);
+        margin-right: 0;
+    }
+}
+
+
