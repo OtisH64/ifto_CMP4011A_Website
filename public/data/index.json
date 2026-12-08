@@ -4,7 +4,7 @@
     },
     "hero": {
         "title": "if.to",
-        "subtitle": "Investing for\nTommorow's Outcome",
+        "subtitle": "Investing for\nTomorrow's Outcome",
         "goalsLinkLabel": "See Our Goals >",
         "goalsLinkSrc": "/goals",
         "videoSrc": "resources/videos/iftoHeaderVideo.mp4"
@@ -27,7 +27,7 @@
         {
             "title": "About Us",
             "imageSrc": "resources/images/pexels_turtle_1866808.jpg", 
-            "imageAlt": "An image of a tutrle underwater",
+            "imageAlt": "An image of a turtle underwater",
             "text": "Find out more about if.to, including our journey as a non-profit organisation.",
             "linkLabel": "Read More ->",
             "linkHref": "/about"
