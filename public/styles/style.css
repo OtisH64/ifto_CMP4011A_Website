@@ -36,7 +36,6 @@ nav{
     left: 0;
     width: 100%;
     z-index: 100;
-    /* height: auto; */
     transition: 0.5s;
 
 }
@@ -74,7 +73,6 @@ nav #navBar ul {
     margin-top: 40px;
 }
 
-/* Need a second backup font: */
 nav #navBar ul li {
     display: inline;
     padding-left: 1.5vw;
@@ -132,8 +130,6 @@ nav #navBarFlyout ul{
     width: 40%;
     height: 100%;
     right: 0px;
-    /* margin-left: auto;
-    margin-right: 0; */
 }
 nav #navBarFlyout ul li{
     line-height: 70px;
@@ -395,8 +391,6 @@ main section section .homeBoxSmall figure #homeTeamMembersSmallImage{
     width: 100%;
     height: auto;
     flex-shrink: 0;
-    /* min-width: 100%;
-    min-height: 100%; */
 }
 
 main section section .homeBoxSmall p{
@@ -518,7 +512,6 @@ main section section .homeBoxSmall a{
     background-color: #2978A0;
     display: flex;
     flex-direction: row;
-    /* padding: 80px 10vw 80px 10vw; */
     padding: 80px 0px 80px 0px;
 
 }
@@ -526,7 +519,6 @@ main section section .homeBoxSmall a{
 #contactUsFAQHomeSegment article{ 
     width: 40%;
     height: auto;
-    /* background-color: #216E45; */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -732,7 +724,7 @@ main #newsletterHomeSegment article#newsletterDetails form #newsletterName .news
     font-size: 15px;
     padding: 0px 5px 0px 5px;
 }
-/* width: 85%; */
+
 main #newsletterHomeSegment article#newsletterDetails form #newsletterConfirmContainer{
     width: 85%;
     height: auto;
@@ -1146,10 +1138,7 @@ main #aboutHeroContainer #aboutHeroText p{
     }
 }
 
-@media only screen and (max-width: 630px){
-    /*main #aboutHeroContainer{
-        height: 60vh;
-    } */    
+@media only screen and (max-width: 630px){  
     main #aboutHeroContainer #aboutHeroText h1{
         font-size: 45px;
     }
@@ -1644,13 +1633,8 @@ main #container {
 main #container #titleContainer {
     width: 600px;
     height: 200px;
-
-    /* margin-left: auto;
-    margin-right: auto; */
     margin-top: 200px;
     
-    /* Glassmorphism from W3Schools */
-    /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
     background: rgba(38, 54, 65, 0.356);
     backdrop-filter: blur(10px) saturate(180%);
     -webkit-backdrop-filter: blur(10px) saturate(180%);
@@ -1731,8 +1715,6 @@ main #container #goalButtonsContainer .goalButton h2 {
     font-size: 30px;
     color: #ffffff;
 
-    /* Glassmorphism from W3Schools */
-    /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
     background: rgba(38, 54, 65, 0.356);
     backdrop-filter: blur(10px) saturate(180%);
     -webkit-backdrop-filter: blur(10px) saturate(180%);
@@ -1843,7 +1825,6 @@ main #container #goalButtonsContainer .goalButton h2 {
 
 .specificGoalPageContent #sustainableCitiesAidDescription{
     width: 80%;
-    /* background-color: #2978A0; */
     margin: 0 auto;
     display: flex;
     flex-direction: column;
@@ -2137,7 +2118,6 @@ main #container #goalButtonsContainer .goalButton h2 {
 .specificGoalPageContent #sustainableCitiesTimeline #timelineContainer #timelineBarContainer{
     height: 100%;
     width: 2%;
-    /* background-color: #F2F9F4; */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -2846,13 +2826,6 @@ footer {
     left: 20px;
 }
 
-/* #footerLinks{
-    display: inline;
-    float: right;
-    margin-right: 5vw;
-    margin-top: 30px;
-    margin-left: 40px;
-} */
 
 #footerLinks{
     float: right;
@@ -2893,31 +2866,6 @@ footer #footerLinks section ul li a {
     font-weight: 350;
     font-size: 15px;
 }
-
-/* footer figure img {
-    margin-top: 110px;
-    display: block;
-    margin-left: 40px;
-    margin-top: 120px;
-}
-
-footer #footerLine {
-    width: 95%;
-    margin: 0 auto;
-    height: 1.5px;
-    background-color: #FFFFFA;
-    margin-top: 20px;
-}
-
-footer #footerCopyright {
-    font-family: "Inclusive Sans", sans-serif;
-    color: #FFFFFA;
-    font-optical-sizing: auto;
-    font-weight: 600;
-    font-size: 12px;
-    margin-top: 5px;
-    margin-left: 37px;
-}*/
 
 footer figure img {
     position: absolute;
