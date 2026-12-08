@@ -65,7 +65,7 @@
             "links": [
                 {
                     "linkLabel": "Newsletter Sign Up",
-                    "linkHref": "/"
+                    "linkHref": "/#newsletterHomeSegment"
                 }
             ]
         },
@@ -78,7 +78,7 @@
                 },
                 {
                     "linkLabel": "Sitemap",
-                    "linkHref": "/sitemap"
+                    "linkHref": ""
                 }
             ]
         }

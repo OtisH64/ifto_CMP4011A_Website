@@ -648,40 +648,6 @@ async function loadCleanEnergyPageContent() {
 }
 
 
-// --- Sitemap Page ---
-
-async function loadSitemapPageContent() {
-    const response = await fetch("data/sitemap.json");
-    if(!response.ok){
-        throw new Error ("Error: could not load JSON")
-    }
-    const data = await response.json();
-
-    //Page metadata
-    document.title = data.meta.title;
-
-    //Sitemap List
-    document.querySelector("#sitemapMain h1").textContent = data.sitemap.title;
-
-    const allSitemapLinks = document.querySelectorAll("#sitemapMain li");
-    let index = 0;
-    for (const item of data.sitemapContent){
-        if (index == 8)
-        {
-            break;
-        }
-        const sitemapLink = allSitemapLinks[index];
-        sitemapLink.querySelector("a").textContent = item.linkLabel;
-        sitemapLink.querySelector("a").href = item.linkHref;
-
-        index++;
-    }
-
-}
-
-
-
-
 
 
 loadNavbarContent();

@@ -841,9 +841,10 @@ main #newsletterHomeSegment article#newsletterDetails form #tosAgreement a{
 
 
 
+/* --- Team Page --- */
 
 main #teamImageContainer {
-    height: 100vh;
+    height: 105vh;
     width: 100vw;
 
     position: fixed;
@@ -1553,14 +1554,12 @@ main .specificGoalMainImageContainer{
     position: sticky;
     top: 0;
     z-index: 0;
-
 }
 
 main .specificGoalMainImageContainer figure{
     width: 100%;
     height: 100%;
     display: block;
-    width: max-content;
 }
 
 main .specificGoalMainImageContainer figure img{
@@ -1703,8 +1702,6 @@ main #container #goalButtonsContainer .goalButton {
 main #container #goalButtonsContainer .goalButton:hover {
     height: 100%;
     width: 470px;
-    -webkit-filter: brightness(0.5);
-
 }
 
 main #container #goalButtonsContainer .goalButton a img {
@@ -1720,8 +1717,8 @@ main #container #goalButtonsContainer .goalButton a img {
     transition: 0.3s;
 }
 
-main #container #goalButtonsContainer.goalButton a img:hover  {
-    -webkit-filter: brightness(1);
+main #container #goalButtonsContainer:hover .goalButton a img {
+    -webkit-filter: brightness(0.5);
 }
 
 main #container #goalButtonsContainer .goalButton h2 {
@@ -2813,7 +2810,6 @@ main #lifeProgressSegment #lifeTimeline .lifeTimelineEntry p{
 
 
 
-
 /* ----- Page Footer ----- */
 
 footer {
@@ -2855,7 +2851,6 @@ footer {
 } */
 
 #footerLinks{
-    display: absolute;
     float: right;
 
     margin-right: 20px;
