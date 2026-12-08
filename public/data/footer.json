@@ -39,6 +39,10 @@
                     "linkHref": "/team"
                 },
                 {
+                    "linkLabel": "About Us",
+                    "linkHref": "/about"
+                },
+                {
                     "linkLabel": "Goals",
                     "linkHref": "/goals"
                 },
